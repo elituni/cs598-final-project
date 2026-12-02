@@ -1,0 +1,66 @@
+{
+  "lpvr": {
+    "role": "source",
+    "original": {
+      "Keep": 78,
+      "Drop": 1237
+    },
+    "eligible": {
+      "Keep": 78,
+      "Drop": 1152
+    },
+    "sampled": {
+      "Drop": 36,
+      "Keep": 78
+    },
+    "filtered_count": 85
+  },
+  "ivm": {
+    "role": "target",
+    "original": {
+      "Keep": 31,
+      "Drop": 227
+    },
+    "eligible": {
+      "Keep": 30,
+      "Drop": 183
+    },
+    "sampled": {
+      "Drop": 36,
+      "Keep": 30
+    },
+    "filtered_count": 45
+  },
+  "raynauds": {
+    "role": "target",
+    "original": {
+      "Keep": 6,
+      "Drop": 843
+    },
+    "eligible": {
+      "Keep": 4,
+      "Drop": 784
+    },
+    "sampled": {
+      "Drop": 36,
+      "Keep": 4
+    },
+    "filtered_count": 61
+  },
+  "ssri": {
+    "role": "iteration_target",
+    "original": {
+      "Keep": 25,
+      "Drop": 3196
+    },
+    "eligible": {
+      "Keep": 25,
+      "Drop": 3129
+    },
+    "sampled": {
+      "Keep": 25,
+      "Drop": 36
+    },
+    "filtered_count": 67
+  }
+}

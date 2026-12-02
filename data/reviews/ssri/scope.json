@@ -1,0 +1,11 @@
+{
+  "review": "ssri",
+  "review_title": "Efficacy and safety of selective serotonin reuptake inhibitors in COVID-19 management: a systematic review and meta-analysis [30]",
+  "role": "iteration_target",
+  "archive": "https://zenodo.org/records/13998429",
+  "criteria_source": "https://www.jmir.org/2024/1/e48996#app1",
+  "label_column": "TiAb Tag",
+  "label_provenance": "expert dual screening with consensus",
+  "eligible_archive": "records in the public export with title and abstract, after overlap filtering",
+  "criteria_sha256": "a70be8388e85b2444a976d1593afd71b9a9aae4b5f49cdd07f6ba1a6934a2724"
+}

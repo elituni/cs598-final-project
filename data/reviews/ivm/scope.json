@@ -1,0 +1,11 @@
+{
+  "review": "ivm",
+  "review_title": "Efficacy and safety of ivermectin for the treatment of COVID-19: a systematic review and meta-analysis [29]",
+  "role": "target",
+  "archive": "https://zenodo.org/records/13998429",
+  "criteria_source": "https://www.jmir.org/2024/1/e48996#app1",
+  "label_column": "TiAb Tag",
+  "label_provenance": "expert dual screening with consensus",
+  "eligible_archive": "records in the public export with title and abstract, after overlap filtering",
+  "criteria_sha256": "a9c12c08b9f9595752cb642561d225a61958d0ede63b4b50dc98b32b8cdbeeaf"
+}

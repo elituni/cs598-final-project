@@ -1,0 +1,11 @@
+{
+  "review": "raynauds",
+  "review_title": "The use of acupuncture in patients with Raynaud’s syndrome: A systematic review and meta-analysis of randomized controlled trials [32]",
+  "role": "target",
+  "archive": "https://zenodo.org/records/13998429",
+  "criteria_source": "https://www.jmir.org/2024/1/e48996#app1",
+  "label_column": "TiAb Tag",
+  "label_provenance": "expert dual screening with consensus",
+  "eligible_archive": "records in the public export with title and abstract, after overlap filtering",
+  "criteria_sha256": "002486f18c580aec47882918a8ba0595bc51f6cc35cb721bfa9ae7c13374247f"
+}

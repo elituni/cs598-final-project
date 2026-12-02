@@ -1,0 +1,14 @@
+{
+  "model": "Qwen3.5-4B",
+  "weight_repo": "bartowski/Qwen_Qwen3.5-4B-GGUF",
+  "revision": "ba06320255db2dbec194dad738d066be90dabf29",
+  "quantization": "Q4_K_M",
+  "weight_sha256": "13c16f426047e2de38cd075bdade4a7bcbc8c774384876f677740cda65f8a983",
+  "runtime": "llama.cpp b12377",
+  "backend": "cpu",
+  "context": 4096,
+  "parallel_slots": 1,
+  "threads": 10,
+  "batch_threads": 16,
+  "gpu_layers": 0
+}

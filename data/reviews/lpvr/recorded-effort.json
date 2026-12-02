@@ -1,0 +1,14 @@
+{
+  "new_expert_screening_labels": 0,
+  "reference_labels_joined": 114,
+  "qwen_record_calls": 114,
+  "luna_successful_packets": 15,
+  "luna_record_decisions": 114,
+  "qwen_prompt_tokens": 74820,
+  "qwen_output_tokens": 114,
+  "qwen_elapsed_seconds_sum": 712.5403769419863,
+  "luna_input_tokens_all_recorded_attempts": 282007,
+  "luna_output_tokens_all_recorded_attempts": 9581,
+  "paid_api_usd": 0,
+  "staff_minutes": null
+}

@@ -1,0 +1,32 @@
+{
+  "scope": "Exploratory comparison on the previously used 64-record Wilson development split.",
+  "threshold": 0.15,
+  "qwen9b": {
+    "policies": {
+      "r1_native": {
+        "misses": 0,
+        "keeps": 32,
+        "correct_drops": 1,
+        "drops": 32,
+        "upper_95_count": 4,
+        "upper_95_risk": 0.05714285714285714,
+        "weighted_workload_reduction": 0.02993222891566265,
+        "weighted_correct_only_reduction": 0.02993222891566265
+      }
+    }
+  },
+  "qwen27b": {
+    "policies": {
+      "r1_native": {
+        "misses": 0,
+        "keeps": 32,
+        "correct_drops": 13,
+        "drops": 32,
+        "upper_95_count": 4,
+        "upper_95_risk": 0.05714285714285714,
+        "weighted_workload_reduction": 0.38911897590361444,
+        "weighted_correct_only_reduction": 0.38911897590361444
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "review": "lpvr",
+  "review_title": "Efficacy of lopinavir–ritonavir combination therapy for the treatment of hospitalized COVID-19 patients: a meta-analysis [31]",
+  "role": "source",
+  "archive": "https://zenodo.org/records/13998429",
+  "criteria_source": "https://www.jmir.org/2024/1/e48996#app1",
+  "label_column": "TiAb Tag",
+  "label_provenance": "expert dual screening with consensus",
+  "eligible_archive": "records in the public export with title and abstract, after overlap filtering",
+  "criteria_sha256": "d16634a85752b482cb2dfe96025f8e3b5e757dcd33864151c4ccb7b0d7388751"
+}

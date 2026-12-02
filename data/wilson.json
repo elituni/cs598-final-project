@@ -1,0 +1,672 @@
+{
+  "frame": {
+    "Keep": 6,
+    "Drop": 1510
+  },
+  "paired_cells": {
+    "Keep": {
+      "both_drop": 1,
+      "r1_only_drop": 0,
+      "r2_only_drop": 4,
+      "both_keep": 1
+    },
+    "Drop": {
+      "both_drop": 40,
+      "r1_only_drop": 0,
+      "r2_only_drop": 24,
+      "both_keep": 0
+    }
+  },
+  "conditional_minus_marginal": 0.16666666666666663,
+  "luna_calibration": {
+    "intercept": -0.2960151577936806,
+    "slope": 0.9559652951452137,
+    "valid": 48
+  },
+  "t8_cutoff": 0.8,
+  "qwen_drop_threshold": 0.15,
+  "policies": {
+    "r1_native": {
+      "misses": 0,
+      "keeps": 6,
+      "correct_drops": 0,
+      "drops": 64,
+      "upper_95_count": 0,
+      "upper_95_risk": 0.0,
+      "weighted_workload_reduction": 0.0,
+      "weighted_correct_only_reduction": 0.0
+    },
+    "r1": {
+      "misses": 1,
+      "keeps": 6,
+      "correct_drops": 40,
+      "drops": 64,
+      "upper_95_count": 1,
+      "upper_95_risk": 0.16666666666666666,
+      "weighted_workload_reduction": 0.6231860158311345,
+      "weighted_correct_only_reduction": 0.6225263852242744
+    },
+    "r2": {
+      "misses": 5,
+      "keeps": 6,
+      "correct_drops": 64,
+      "drops": 64,
+      "upper_95_count": 5,
+      "upper_95_risk": 0.8333333333333334,
+      "weighted_workload_reduction": 0.9993403693931399,
+      "weighted_correct_only_reduction": 0.996042216358839
+    },
+    "agreement": {
+      "misses": 1,
+      "keeps": 6,
+      "correct_drops": 40,
+      "drops": 64,
+      "upper_95_count": 1,
+      "upper_95_risk": 0.16666666666666666,
+      "weighted_workload_reduction": 0.6231860158311345,
+      "weighted_correct_only_reduction": 0.6225263852242744
+    },
+    "agreement_quote": {
+      "misses": 1,
+      "keeps": 6,
+      "correct_drops": 39,
+      "drops": 64,
+      "upper_95_count": 1,
+      "upper_95_risk": 0.16666666666666666,
+      "weighted_workload_reduction": 0.6076228562005277,
+      "weighted_correct_only_reduction": 0.6069632255936676
+    },
+    "t8": {
+      "misses": 1,
+      "keeps": 6,
+      "correct_drops": 39,
+      "drops": 64,
+      "upper_95_count": 1,
+      "upper_95_risk": 0.16666666666666666,
+      "weighted_workload_reduction": 0.6076228562005277,
+      "weighted_correct_only_reduction": 0.6069632255936676
+    },
+    "explicit": {
+      "misses": 0,
+      "keeps": 6,
+      "correct_drops": 1,
+      "drops": 64,
+      "upper_95_count": 0,
+      "upper_95_risk": 0.0,
+      "weighted_workload_reduction": 0.01556315963060686,
+      "weighted_correct_only_reduction": 0.01556315963060686
+    },
+    "luna_explicit": {
+      "misses": 0,
+      "keeps": 6,
+      "correct_drops": 1,
+      "drops": 64,
+      "upper_95_count": 0,
+      "upper_95_risk": 0.0,
+      "weighted_workload_reduction": 0.01556315963060686,
+      "weighted_correct_only_reduction": 0.01556315963060686
+    }
+  },
+  "records": [
+    {
+      "id": "F001",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F002",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F003",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F004",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F005",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F006",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F007",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F008",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F009",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F010",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F011",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F012",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F013",
+      "label": "Keep",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F014",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F015",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F016",
+      "label": "Keep",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F017",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F018",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F019",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F020",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F021",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F022",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F023",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F024",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F025",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F026",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F027",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F028",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F029",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F030",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F031",
+      "label": "Keep",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F032",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F033",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F034",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F035",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F036",
+      "label": "Keep",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F037",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F038",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F039",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F040",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F041",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F042",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F043",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F044",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F045",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F046",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F047",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F048",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F049",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F050",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F051",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F052",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F053",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F054",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F055",
+      "label": "Keep",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F056",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F057",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F058",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F059",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F060",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F061",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F062",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F063",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F064",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F065",
+      "label": "Keep",
+      "policies": {
+        "r1": false,
+        "r2": false
+      }
+    },
+    {
+      "id": "F066",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F067",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F068",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    },
+    {
+      "id": "F069",
+      "label": "Drop",
+      "policies": {
+        "r1": true,
+        "r2": true
+      }
+    },
+    {
+      "id": "F070",
+      "label": "Drop",
+      "policies": {
+        "r1": false,
+        "r2": true
+      }
+    }
+  ]
+}
