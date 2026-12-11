@@ -145,7 +145,7 @@ def main():
               [("Method", "Exact risk and dependence intervals"), ("Evaluation", "Random family draw and matched budget"),
                ("Transfer", "Nine pairs on 36 new review families"), ("Limitations", "Archive validity and transfer are separate")],
               "The paper includes T7 related work and the T10-to-T11 iteration.",
-              "Certifying Paired AI Screeners with a Stratified Audit presents both complete studies, signed dependence and admission outcomes, and the finite-population scope of each confidence bound."),
+              "Pre-Use Certification of Paired AI Screeners with Stratified Audits presents the validated audit and tests where its guarantee stops."),
         slide("replay", "C11.4  Reproduce the evidence", "Replay all frozen votes and interval calculations offline.",
               [("Splits", "Original labels, pinned archives and seeds"), ("Inference", f"{stats['TransferPackets']} replayed transfer requests"),
                ("API spend", f"USD {stats['TransferSpend']} for transfer"), ("Staff time", f"{staff.replace('--', '–')} min estimated per prepared archive")],
