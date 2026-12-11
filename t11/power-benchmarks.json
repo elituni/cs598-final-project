@@ -1,0 +1,33 @@
+{
+  "independence_advances_at_80_percent_power": {
+    "reviewer1_misses_10_percent": 11675,
+    "reviewer1_misses_5_percent": 22121
+  },
+  "one_certificate_confirmation": {
+    "cutoff": 49,
+    "power": 0.8194293888300748,
+    "sample": 60,
+    "size": 0.029475243571418657
+  },
+  "paired_family_transfer": [
+    {
+      "effect_pp_at_60_families": 7.233661928488265,
+      "families_for_10pp": 32,
+      "families_for_5pp": 126,
+      "paired_sd": 0.2
+    },
+    {
+      "effect_pp_at_60_families": 10.850492892732397,
+      "families_for_10pp": 71,
+      "families_for_5pp": 283,
+      "paired_sd": 0.3
+    }
+  ],
+  "scope": "Approximate normal benchmarks for the gap and paired family transfer. The paired variance scenarios do not come from the two pilot reviews.",
+  "shared_miss_rate": {
+    "cutoff": 8,
+    "power": 0.8493328973898044,
+    "sample": 300,
+    "size": 0.034065813521506116
+  }
+}

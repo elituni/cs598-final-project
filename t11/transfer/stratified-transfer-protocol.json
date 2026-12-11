@@ -1,0 +1,12 @@
+{
+  "purpose": "Assess prospective transfer of the original T11 balanced-audit method at matched Reviewer 2 workload. This secondary experiment is frozen before any expanded source certificates or fresh target votes are examined. The main transfer design and all scoring calls stay fixed.",
+  "source_subframe": "The 600 expert Advances and 120 expert Drops in the scored historical anchor subframe. The certificate is scoped to that subframe.",
+  "advances_per_audit": [60, 300],
+  "drop_audit": "The same 120 expert Drops in each arm and for each budget, to preserve matched total work.",
+  "seed": 811037,
+  "arms": {
+    "uniform": "Simple random sample of expert Advances in the scored anchor subframe.",
+    "balanced": "The primary study's balanced allocation on the expert Advances, using an exact first-reviewer census of the anchor subframe. Sample without replacement from each first-reviewer vote stratum."
+  },
+  "analysis": "Compare issued decisions to the same 30 held-out family census decisions and six follow-up families for the same nine ordered pairs. Use family-level finite-bank exact limits for each fixed pair, budget and arm. Regard repeated pair comparisons as secondary sensitivity estimates, with no simultaneous inference across them."
+}

@@ -1,0 +1,5410 @@
+{
+  "scope": "Already examined development families. Exact actions for small archived subsets.",
+  "actions": {
+    "reject": 294,
+    "admit": 111,
+    "abstain": 135
+  },
+  "comparisons": [
+    {
+      "family": "vembye/TF",
+      "pair": "BD",
+      "action": "reject",
+      "gap": 0.09523809523809523,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.34375,
+      "expert_drop_savings": 0.8,
+      "first_misses": 11
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "BE",
+      "action": "reject",
+      "gap": 0.19480519480519476,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.3125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 11
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "BF",
+      "action": "reject",
+      "gap": 0.3896103896103897,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.28125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 11
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "BG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 11
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "BH",
+      "action": "reject",
+      "gap": 0.4502164502164502,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.1875,
+      "expert_drop_savings": 0.8,
+      "first_misses": 11
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "BJ",
+      "action": "reject",
+      "gap": 0.24675324675324684,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.28125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 11
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "BL",
+      "action": "reject",
+      "gap": 0.19480519480519476,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.3125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 11
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "BP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 11
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "BQ",
+      "action": "reject",
+      "gap": 0.09090909090909091,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 11
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "DB",
+      "action": "reject",
+      "gap": 0.36666666666666664,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.34375,
+      "expert_drop_savings": 0.8,
+      "first_misses": 30
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "DE",
+      "action": "reject",
+      "gap": 0.30000000000000004,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.75,
+      "expert_drop_savings": 1.0,
+      "first_misses": 30
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "DF",
+      "action": "reject",
+      "gap": 0.6,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.5625,
+      "expert_drop_savings": 0.8,
+      "first_misses": 30
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "DG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 30
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "DH",
+      "action": "reject",
+      "gap": 0.26666666666666666,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.25,
+      "expert_drop_savings": 0.8,
+      "first_misses": 30
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "DJ",
+      "action": "reject",
+      "gap": 0.7,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.65625,
+      "expert_drop_savings": 1.0,
+      "first_misses": 30
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "DL",
+      "action": "reject",
+      "gap": 0.8333333333333334,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.78125,
+      "expert_drop_savings": 1.0,
+      "first_misses": 30
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "DP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 30
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "DQ",
+      "action": "reject",
+      "gap": 0.03333333333333333,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 30
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "EB",
+      "action": "reject",
+      "gap": 0.2571428571428572,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.3125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 25
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "ED",
+      "action": "reject",
+      "gap": 0.10285714285714287,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.75,
+      "expert_drop_savings": 1.0,
+      "first_misses": 25
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "EF",
+      "action": "reject",
+      "gap": 0.5371428571428571,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.53125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 25
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "EG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 25
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "EH",
+      "action": "reject",
+      "gap": 0.32,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.25,
+      "expert_drop_savings": 0.8,
+      "first_misses": 25
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "EJ",
+      "action": "reject",
+      "gap": 0.2914285714285714,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.5625,
+      "expert_drop_savings": 1.0,
+      "first_misses": 25
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "EL",
+      "action": "reject",
+      "gap": 0.08571428571428574,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.625,
+      "expert_drop_savings": 1.0,
+      "first_misses": 25
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "EP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 25
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "EQ",
+      "action": "reject",
+      "gap": 0.04,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 25
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "FB",
+      "action": "reject",
+      "gap": 0.35714285714285715,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.28125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 18
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "FD",
+      "action": "reject",
+      "gap": 0.1428571428571429,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.5625,
+      "expert_drop_savings": 0.8,
+      "first_misses": 18
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "FE",
+      "action": "reject",
+      "gap": 0.373015873015873,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.53125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 18
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "FG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 18
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "FH",
+      "action": "reject",
+      "gap": 0.4444444444444444,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.25,
+      "expert_drop_savings": 0.7,
+      "first_misses": 18
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "FJ",
+      "action": "reject",
+      "gap": 0.6587301587301587,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.53125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 18
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "FL",
+      "action": "reject",
+      "gap": 0.11904761904761907,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.46875,
+      "expert_drop_savings": 0.8,
+      "first_misses": 18
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "FP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 18
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "FQ",
+      "action": "reject",
+      "gap": 0.05555555555555555,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 18
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "GB",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "GD",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "GE",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "GF",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "GH",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "GJ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "GL",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "GP",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "GQ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "HB",
+      "action": "reject",
+      "gap": 0.5416666666666666,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.1875,
+      "expert_drop_savings": 0.8,
+      "first_misses": 8
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "HD",
+      "action": "reject",
+      "gap": 0.08333333333333337,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.25,
+      "expert_drop_savings": 0.8,
+      "first_misses": 8
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "HE",
+      "action": "reject",
+      "gap": 0.29166666666666663,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.25,
+      "expert_drop_savings": 0.8,
+      "first_misses": 8
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "HF",
+      "action": "reject",
+      "gap": 0.5833333333333333,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.25,
+      "expert_drop_savings": 0.7,
+      "first_misses": 8
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "HG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 8
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "HJ",
+      "action": "reject",
+      "gap": 0.45833333333333337,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.25,
+      "expert_drop_savings": 0.8,
+      "first_misses": 8
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "HL",
+      "action": "reject",
+      "gap": 0.29166666666666663,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.25,
+      "expert_drop_savings": 0.8,
+      "first_misses": 8
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "HP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 8
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "HQ",
+      "action": "reject",
+      "gap": 0.125,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 8
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "JB",
+      "action": "reject",
+      "gap": 0.24675324675324672,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.28125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 21
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "JD",
+      "action": "reject",
+      "gap": 0.18181818181818177,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.65625,
+      "expert_drop_savings": 1.0,
+      "first_misses": 21
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "JE",
+      "action": "reject",
+      "gap": 0.22077922077922074,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.5625,
+      "expert_drop_savings": 1.0,
+      "first_misses": 21
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "JF",
+      "action": "reject",
+      "gap": 0.7186147186147186,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.53125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 21
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "JG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 21
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "JH",
+      "action": "reject",
+      "gap": 0.38095238095238093,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.25,
+      "expert_drop_savings": 0.8,
+      "first_misses": 21
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "JL",
+      "action": "reject",
+      "gap": 0.22077922077922074,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.5625,
+      "expert_drop_savings": 1.0,
+      "first_misses": 21
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "JP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 21
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "JQ",
+      "action": "reject",
+      "gap": 0.047619047619047616,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 21
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "LB",
+      "action": "reject",
+      "gap": 0.2571428571428572,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.3125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 25
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "LD",
+      "action": "reject",
+      "gap": 0.2857142857142857,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.78125,
+      "expert_drop_savings": 1.0,
+      "first_misses": 25
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "LE",
+      "action": "reject",
+      "gap": 0.08571428571428574,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.625,
+      "expert_drop_savings": 1.0,
+      "first_misses": 25
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "LF",
+      "action": "reject",
+      "gap": 0.17142857142857143,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.46875,
+      "expert_drop_savings": 0.8,
+      "first_misses": 25
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "LG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 25
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "LH",
+      "action": "reject",
+      "gap": 0.32,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.25,
+      "expert_drop_savings": 0.8,
+      "first_misses": 25
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "LJ",
+      "action": "reject",
+      "gap": 0.2914285714285714,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.5625,
+      "expert_drop_savings": 1.0,
+      "first_misses": 25
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "LP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 25
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "LQ",
+      "action": "reject",
+      "gap": 0.04,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 25
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "PB",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "PD",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "PE",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "PF",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "PG",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "PH",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "PJ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "PL",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "PQ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "QB",
+      "action": "reject",
+      "gap": 0.6774193548387097,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 1
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "QD",
+      "action": "reject",
+      "gap": 0.06451612903225812,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 1
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "QE",
+      "action": "reject",
+      "gap": 0.22580645161290325,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 1
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "QF",
+      "action": "reject",
+      "gap": 0.4516129032258065,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 1
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "QG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 1
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "QH",
+      "action": "reject",
+      "gap": 0.7741935483870968,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 1
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "QJ",
+      "action": "reject",
+      "gap": 0.3548387096774194,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 1
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "QL",
+      "action": "reject",
+      "gap": 0.22580645161290325,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 1
+    },
+    {
+      "family": "vembye/TF",
+      "pair": "QP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 1
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "BD",
+      "action": "reject",
+      "gap": 0.4666666666666667,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.90625,
+      "expert_drop_savings": 1.0,
+      "first_misses": 30
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "BE",
+      "action": "reject",
+      "gap": 0.5,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.9375,
+      "expert_drop_savings": 1.0,
+      "first_misses": 30
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "BF",
+      "action": "reject",
+      "gap": 0.8333333333333334,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.78125,
+      "expert_drop_savings": 0.9,
+      "first_misses": 30
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "BG",
+      "action": "reject",
+      "gap": 0.03333333333333333,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 30
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "BH",
+      "action": "reject",
+      "gap": 0.4666666666666667,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.4375,
+      "expert_drop_savings": 0.8,
+      "first_misses": 30
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "BJ",
+      "action": "reject",
+      "gap": 0.9,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.84375,
+      "expert_drop_savings": 0.9,
+      "first_misses": 30
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "BL",
+      "action": "reject",
+      "gap": 0.9333333333333333,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.875,
+      "expert_drop_savings": 1.0,
+      "first_misses": 30
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "BP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 30
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "BQ",
+      "action": "reject",
+      "gap": 0.5,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.46875,
+      "expert_drop_savings": 0.5,
+      "first_misses": 30
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "DB",
+      "action": "reject",
+      "gap": 0.4666666666666667,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.90625,
+      "expert_drop_savings": 1.0,
+      "first_misses": 30
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "DE",
+      "action": "reject",
+      "gap": 0.5,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.9375,
+      "expert_drop_savings": 1.0,
+      "first_misses": 30
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "DF",
+      "action": "reject",
+      "gap": 0.30000000000000004,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.75,
+      "expert_drop_savings": 0.9,
+      "first_misses": 30
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "DG",
+      "action": "reject",
+      "gap": 0.03333333333333333,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 30
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "DH",
+      "action": "reject",
+      "gap": 0.4666666666666667,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.4375,
+      "expert_drop_savings": 0.8,
+      "first_misses": 30
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "DJ",
+      "action": "reject",
+      "gap": 0.9,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.84375,
+      "expert_drop_savings": 0.9,
+      "first_misses": 30
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "DL",
+      "action": "reject",
+      "gap": 0.9333333333333333,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.875,
+      "expert_drop_savings": 1.0,
+      "first_misses": 30
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "DP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 30
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "DQ",
+      "action": "reject",
+      "gap": 0.5,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.46875,
+      "expert_drop_savings": 0.5,
+      "first_misses": 30
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "EB",
+      "action": "reject",
+      "gap": 0.967741935483871,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.9375,
+      "expert_drop_savings": 1.0,
+      "first_misses": 31
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "ED",
+      "action": "reject",
+      "gap": 0.967741935483871,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.9375,
+      "expert_drop_savings": 1.0,
+      "first_misses": 31
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "EF",
+      "action": "reject",
+      "gap": 0.8064516129032258,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.78125,
+      "expert_drop_savings": 0.9,
+      "first_misses": 31
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "EG",
+      "action": "reject",
+      "gap": 0.03225806451612903,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 31
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "EH",
+      "action": "reject",
+      "gap": 0.45161290322580644,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.4375,
+      "expert_drop_savings": 0.8,
+      "first_misses": 31
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "EJ",
+      "action": "reject",
+      "gap": 0.8709677419354839,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.84375,
+      "expert_drop_savings": 0.9,
+      "first_misses": 31
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "EL",
+      "action": "reject",
+      "gap": 0.9032258064516129,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.875,
+      "expert_drop_savings": 1.0,
+      "first_misses": 31
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "EP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 31
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "EQ",
+      "action": "reject",
+      "gap": 0.4838709677419355,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.46875,
+      "expert_drop_savings": 0.5,
+      "first_misses": 31
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "FB",
+      "action": "reject",
+      "gap": 0.2857142857142857,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.78125,
+      "expert_drop_savings": 0.9,
+      "first_misses": 25
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "FD",
+      "action": "reject",
+      "gap": 0.10285714285714287,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.75,
+      "expert_drop_savings": 0.9,
+      "first_misses": 25
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "FE",
+      "action": "reject",
+      "gap": 0.1428571428571429,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.78125,
+      "expert_drop_savings": 0.9,
+      "first_misses": 25
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "FG",
+      "action": "reject",
+      "gap": 0.04,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 25
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "FH",
+      "action": "reject",
+      "gap": 0.56,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.4375,
+      "expert_drop_savings": 0.8,
+      "first_misses": 25
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "FJ",
+      "action": "reject",
+      "gap": 0.1657142857142857,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.6875,
+      "expert_drop_savings": 0.9,
+      "first_misses": 25
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "FL",
+      "action": "reject",
+      "gap": 0.38857142857142857,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.75,
+      "expert_drop_savings": 0.9,
+      "first_misses": 25
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "FP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 25
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "FQ",
+      "action": "reject",
+      "gap": 0.23428571428571432,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.40625,
+      "expert_drop_savings": 0.5,
+      "first_misses": 25
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "GB",
+      "action": "reject",
+      "gap": 0.06451612903225812,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 1
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "GD",
+      "action": "reject",
+      "gap": 0.06451612903225812,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 1
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "GE",
+      "action": "reject",
+      "gap": 0.032258064516129004,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 1
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "GF",
+      "action": "reject",
+      "gap": 0.22580645161290325,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 1
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "GH",
+      "action": "reject",
+      "gap": 0.5806451612903225,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 1
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "GJ",
+      "action": "reject",
+      "gap": 0.16129032258064513,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 1
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "GL",
+      "action": "reject",
+      "gap": 0.12903225806451613,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 1
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "GP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 1
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "GQ",
+      "action": "reject",
+      "gap": 0.5483870967741935,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 1
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "HB",
+      "action": "reject",
+      "gap": 0.11111111111111116,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.4375,
+      "expert_drop_savings": 0.8,
+      "first_misses": 14
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "HD",
+      "action": "reject",
+      "gap": 0.11111111111111116,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.4375,
+      "expert_drop_savings": 0.8,
+      "first_misses": 14
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "HE",
+      "action": "reject",
+      "gap": 0.05555555555555558,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.4375,
+      "expert_drop_savings": 0.8,
+      "first_misses": 14
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "HF",
+      "action": "reject",
+      "gap": 0.38888888888888884,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.4375,
+      "expert_drop_savings": 0.8,
+      "first_misses": 14
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "HG",
+      "action": "reject",
+      "gap": 0.07142857142857142,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 14
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "HJ",
+      "action": "reject",
+      "gap": 0.2777777777777778,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.4375,
+      "expert_drop_savings": 0.8,
+      "first_misses": 14
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "HL",
+      "action": "reject",
+      "gap": 0.2222222222222222,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.4375,
+      "expert_drop_savings": 0.8,
+      "first_misses": 14
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "HP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 14
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "HQ",
+      "action": "reject",
+      "gap": 0.3095238095238096,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.28125,
+      "expert_drop_savings": 0.5,
+      "first_misses": 14
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "JB",
+      "action": "reject",
+      "gap": 0.4,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.84375,
+      "expert_drop_savings": 0.9,
+      "first_misses": 27
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "JD",
+      "action": "reject",
+      "gap": 0.4,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.84375,
+      "expert_drop_savings": 0.9,
+      "first_misses": 27
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "JE",
+      "action": "reject",
+      "gap": 0.19999999999999996,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.84375,
+      "expert_drop_savings": 0.9,
+      "first_misses": 27
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "JF",
+      "action": "reject",
+      "gap": 0.2148148148148148,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.6875,
+      "expert_drop_savings": 0.9,
+      "first_misses": 27
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "JG",
+      "action": "reject",
+      "gap": 0.037037037037037035,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 27
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "JH",
+      "action": "reject",
+      "gap": 0.5185185185185185,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.4375,
+      "expert_drop_savings": 0.8,
+      "first_misses": 27
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "JL",
+      "action": "reject",
+      "gap": 0.5629629629629629,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.8125,
+      "expert_drop_savings": 0.9,
+      "first_misses": 27
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "JP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 27
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "JQ",
+      "action": "reject",
+      "gap": 0.5555555555555556,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.46875,
+      "expert_drop_savings": 0.5,
+      "first_misses": 27
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "LB",
+      "action": "reject",
+      "gap": 0.5,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.875,
+      "expert_drop_savings": 1.0,
+      "first_misses": 28
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "LD",
+      "action": "reject",
+      "gap": 0.5,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.875,
+      "expert_drop_savings": 1.0,
+      "first_misses": 28
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "LE",
+      "action": "reject",
+      "gap": 0.25,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.875,
+      "expert_drop_savings": 1.0,
+      "first_misses": 28
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "LF",
+      "action": "reject",
+      "gap": 0.6071428571428571,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.75,
+      "expert_drop_savings": 0.9,
+      "first_misses": 28
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "LG",
+      "action": "reject",
+      "gap": 0.03571428571428571,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 28
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "LH",
+      "action": "reject",
+      "gap": 0.5,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.4375,
+      "expert_drop_savings": 0.8,
+      "first_misses": 28
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "LJ",
+      "action": "reject",
+      "gap": 0.6785714285714286,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.8125,
+      "expert_drop_savings": 0.9,
+      "first_misses": 28
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "LP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 28
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "LQ",
+      "action": "reject",
+      "gap": 0.5357142857142857,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.46875,
+      "expert_drop_savings": 0.5,
+      "first_misses": 28
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "PB",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "PD",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "PE",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "PF",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "PG",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "PH",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "PJ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "PL",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "PQ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "QB",
+      "action": "reject",
+      "gap": 0.11764705882352944,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.46875,
+      "expert_drop_savings": 0.5,
+      "first_misses": 15
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "QD",
+      "action": "reject",
+      "gap": 0.11764705882352944,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.46875,
+      "expert_drop_savings": 0.5,
+      "first_misses": 15
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "QE",
+      "action": "reject",
+      "gap": 0.05882352941176472,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.46875,
+      "expert_drop_savings": 0.5,
+      "first_misses": 15
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "QF",
+      "action": "reject",
+      "gap": 0.16078431372549018,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.40625,
+      "expert_drop_savings": 0.5,
+      "first_misses": 15
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "QG",
+      "action": "reject",
+      "gap": 0.06666666666666667,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 15
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "QH",
+      "action": "reject",
+      "gap": 0.30588235294117644,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.28125,
+      "expert_drop_savings": 0.5,
+      "first_misses": 15
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "QJ",
+      "action": "reject",
+      "gap": 0.2941176470588235,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.46875,
+      "expert_drop_savings": 0.5,
+      "first_misses": 15
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "QL",
+      "action": "reject",
+      "gap": 0.23529411764705888,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.46875,
+      "expert_drop_savings": 0.5,
+      "first_misses": 15
+    },
+    {
+      "family": "synergy/van_Hoorn_2020",
+      "pair": "QP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 15
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "BD",
+      "action": "reject",
+      "gap": 0.18181818181818177,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.3125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 10
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "BE",
+      "action": "reject",
+      "gap": 0.2727272727272727,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.3125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 10
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "BF",
+      "action": "reject",
+      "gap": 0.6545454545454545,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.21875,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 10
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "BG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 10
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "BH",
+      "action": "reject",
+      "gap": 0.4,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 10
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "BJ",
+      "action": "reject",
+      "gap": 0.48181818181818187,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.25,
+      "expert_drop_savings": 0.7,
+      "first_misses": 10
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "BL",
+      "action": "reject",
+      "gap": 0.29090909090909084,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.21875,
+      "expert_drop_savings": 0.7,
+      "first_misses": 10
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "BP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 10
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "BQ",
+      "action": "reject",
+      "gap": 0.05454545454545455,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 10
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "DB",
+      "action": "reject",
+      "gap": 0.35714285714285715,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.3125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 28
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "DE",
+      "action": "reject",
+      "gap": 0.6428571428571429,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.78125,
+      "expert_drop_savings": 0.9,
+      "first_misses": 28
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "DF",
+      "action": "reject",
+      "gap": 0.2857142857142857,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.25,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 28
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "DG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 28
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "DH",
+      "action": "reject",
+      "gap": 0.14285714285714285,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 28
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "DJ",
+      "action": "reject",
+      "gap": 0.25,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.4375,
+      "expert_drop_savings": 0.9,
+      "first_misses": 28
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "DL",
+      "action": "reject",
+      "gap": 0.2857142857142857,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.46875,
+      "expert_drop_savings": 0.9,
+      "first_misses": 28
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "DP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 28
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "DQ",
+      "action": "reject",
+      "gap": 0.07142857142857142,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.0625,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 28
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "EB",
+      "action": "reject",
+      "gap": 0.38461538461538464,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.3125,
+      "expert_drop_savings": 0.7,
+      "first_misses": 26
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "ED",
+      "action": "reject",
+      "gap": 0.46153846153846156,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.78125,
+      "expert_drop_savings": 0.9,
+      "first_misses": 26
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "EF",
+      "action": "reject",
+      "gap": 0.3076923076923077,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.25,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 26
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "EG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 26
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "EH",
+      "action": "reject",
+      "gap": 0.15384615384615385,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 26
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "EJ",
+      "action": "reject",
+      "gap": 0.3717948717948718,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.4375,
+      "expert_drop_savings": 0.9,
+      "first_misses": 26
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "EL",
+      "action": "reject",
+      "gap": 0.41025641025641024,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.46875,
+      "expert_drop_savings": 0.9,
+      "first_misses": 26
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "EP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 26
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "EQ",
+      "action": "reject",
+      "gap": 0.07692307692307693,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.0625,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 26
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "FB",
+      "action": "reject",
+      "gap": 0.75,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.21875,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 8
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "FD",
+      "action": "reject",
+      "gap": 0.16666666666666663,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.25,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 8
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "FE",
+      "action": "reject",
+      "gap": 0.25,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.25,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 8
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "FG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 8
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "FH",
+      "action": "reject",
+      "gap": 0.3333333333333333,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.19999999999999996,
+      "first_misses": 8
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "FJ",
+      "action": "reject",
+      "gap": 0.5416666666666667,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.21875,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 8
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "FL",
+      "action": "reject",
+      "gap": 0.3333333333333333,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.1875,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 8
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "FP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 8
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "FQ",
+      "action": "reject",
+      "gap": 0.08333333333333334,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.19999999999999996,
+      "first_misses": 8
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "GB",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "GD",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "GE",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "GF",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "GH",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "GJ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "GL",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "GP",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "GQ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "HB",
+      "action": "reject",
+      "gap": 0.7857142857142857,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 4
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "HD",
+      "action": "reject",
+      "gap": 0.1428571428571429,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 4
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "HE",
+      "action": "reject",
+      "gap": 0.2142857142857143,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 4
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "HF",
+      "action": "reject",
+      "gap": 0.5714285714285714,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.19999999999999996,
+      "first_misses": 4
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "HG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 4
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "HJ",
+      "action": "reject",
+      "gap": 0.6071428571428572,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 4
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "HL",
+      "action": "reject",
+      "gap": 0.5714285714285714,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 4
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "HP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 4
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "HQ",
+      "action": "reject",
+      "gap": 0.2142857142857143,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 4
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "JB",
+      "action": "reject",
+      "gap": 0.4156862745098039,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.25,
+      "expert_drop_savings": 0.7,
+      "first_misses": 15
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "JD",
+      "action": "reject",
+      "gap": 0.1098039215686275,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.4375,
+      "expert_drop_savings": 0.9,
+      "first_misses": 15
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "JE",
+      "action": "reject",
+      "gap": 0.22745098039215683,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.4375,
+      "expert_drop_savings": 0.9,
+      "first_misses": 15
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "JF",
+      "action": "reject",
+      "gap": 0.40784313725490196,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.21875,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 15
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "JG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 15
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "JH",
+      "action": "reject",
+      "gap": 0.26666666666666666,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 15
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "JL",
+      "action": "reject",
+      "gap": 0.5647058823529412,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.375,
+      "expert_drop_savings": 0.9,
+      "first_misses": 15
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "JP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 15
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "JQ",
+      "action": "reject",
+      "gap": 0.13333333333333333,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.0625,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 15
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "LB",
+      "action": "reject",
+      "gap": 0.25,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.21875,
+      "expert_drop_savings": 0.7,
+      "first_misses": 16
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "LD",
+      "action": "reject",
+      "gap": 0.125,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.46875,
+      "expert_drop_savings": 0.9,
+      "first_misses": 16
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "LE",
+      "action": "reject",
+      "gap": 0.25,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.46875,
+      "expert_drop_savings": 0.9,
+      "first_misses": 16
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "LF",
+      "action": "reject",
+      "gap": 0.25,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.1875,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 16
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "LG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 16
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "LH",
+      "action": "reject",
+      "gap": 0.25,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 16
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "LJ",
+      "action": "reject",
+      "gap": 0.5625,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.375,
+      "expert_drop_savings": 0.9,
+      "first_misses": 16
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "LP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 16
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "LQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 16
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "PB",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "PD",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "PE",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "PF",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "PG",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "PH",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "PJ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "PL",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "PQ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "QB",
+      "action": "reject",
+      "gap": 0.2,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 2
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "QD",
+      "action": "reject",
+      "gap": 0.1333333333333333,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.0625,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 2
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "QE",
+      "action": "reject",
+      "gap": 0.19999999999999996,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.0625,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 2
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "QF",
+      "action": "reject",
+      "gap": 0.26666666666666666,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.19999999999999996,
+      "first_misses": 2
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "QG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 2
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "QH",
+      "action": "reject",
+      "gap": 0.4,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 2
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "QJ",
+      "action": "reject",
+      "gap": 0.5666666666666667,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.0625,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 2
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "QL",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 2
+    },
+    {
+      "family": "synergy/Taschner_2024",
+      "pair": "QP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 2
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "BD",
+      "action": "reject",
+      "gap": 0.4,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 2
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "BE",
+      "action": "reject",
+      "gap": 0.33333333333333337,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.0625,
+      "expert_drop_savings": 0.9,
+      "first_misses": 2
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "BF",
+      "action": "reject",
+      "gap": 0.7666666666666666,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.0625,
+      "expert_drop_savings": 0.9,
+      "first_misses": 2
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "BG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 2
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "BH",
+      "action": "reject",
+      "gap": 0.43333333333333335,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.6,
+      "first_misses": 2
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "BJ",
+      "action": "reject",
+      "gap": 0.5,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 2
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "BL",
+      "action": "reject",
+      "gap": 0.7333333333333334,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.0625,
+      "expert_drop_savings": 0.9,
+      "first_misses": 2
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "BP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 2
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "BQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 2
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "DB",
+      "action": "reject",
+      "gap": 0.2142857142857143,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 4
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "DE",
+      "action": "reject",
+      "gap": 0.3571428571428571,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 4
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "DF",
+      "action": "reject",
+      "gap": 0.5357142857142857,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.8,
+      "first_misses": 4
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "DG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 4
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "DH",
+      "action": "reject",
+      "gap": 0.75,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.6,
+      "first_misses": 4
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "DJ",
+      "action": "reject",
+      "gap": 0.25,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 4
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "DL",
+      "action": "reject",
+      "gap": 0.2142857142857143,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.0625,
+      "expert_drop_savings": 0.8,
+      "first_misses": 4
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "DP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 4
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "DQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 4
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "EB",
+      "action": "reject",
+      "gap": 0.09090909090909091,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.0625,
+      "expert_drop_savings": 0.9,
+      "first_misses": 22
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "ED",
+      "action": "reject",
+      "gap": 0.18181818181818182,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 22
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "EF",
+      "action": "reject",
+      "gap": 0.26363636363636367,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.25,
+      "expert_drop_savings": 1.0,
+      "first_misses": 22
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "EG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 22
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "EH",
+      "action": "reject",
+      "gap": 0.13636363636363635,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.6,
+      "first_misses": 22
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "EJ",
+      "action": "reject",
+      "gap": 0.045454545454545456,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 22
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "EL",
+      "action": "reject",
+      "gap": 0.45454545454545453,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.3125,
+      "expert_drop_savings": 1.0,
+      "first_misses": 22
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "EP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 22
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "EQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 22
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "FB",
+      "action": "reject",
+      "gap": 0.2222222222222222,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.0625,
+      "expert_drop_savings": 0.9,
+      "first_misses": 9
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "FD",
+      "action": "reject",
+      "gap": 0.28985507246376807,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.8,
+      "first_misses": 9
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "FE",
+      "action": "reject",
+      "gap": 0.28019323671497576,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.25,
+      "expert_drop_savings": 1.0,
+      "first_misses": 9
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "FG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 9
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "FH",
+      "action": "reject",
+      "gap": 0.178743961352657,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.0625,
+      "expert_drop_savings": 0.6,
+      "first_misses": 9
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "FJ",
+      "action": "reject",
+      "gap": 0.1111111111111111,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 9
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "FL",
+      "action": "reject",
+      "gap": 0.49275362318840576,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.1875,
+      "expert_drop_savings": 1.0,
+      "first_misses": 9
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "FP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 9
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "FQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 9
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "GB",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "GD",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "GE",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "GF",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "GH",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "GJ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "GL",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "GP",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "GQ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "HB",
+      "action": "reject",
+      "gap": 0.29885057471264365,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.6,
+      "first_misses": 3
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "HD",
+      "action": "reject",
+      "gap": 0.9655172413793104,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.6,
+      "first_misses": 3
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "HE",
+      "action": "reject",
+      "gap": 0.3448275862068966,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.6,
+      "first_misses": 3
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "HF",
+      "action": "reject",
+      "gap": 0.425287356321839,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.0625,
+      "expert_drop_savings": 0.6,
+      "first_misses": 3
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "HG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 3
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "HJ",
+      "action": "reject",
+      "gap": 0.3333333333333333,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.6,
+      "first_misses": 3
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "HL",
+      "action": "admit",
+      "gap": 0.02298850574712641,
+      "dependence": "practically_independent",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.6,
+      "first_misses": 3
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "HP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 3
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "HQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 3
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "JB",
+      "action": "reject",
+      "gap": 0.967741935483871,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 1
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "JD",
+      "action": "reject",
+      "gap": 0.9032258064516129,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 1
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "JE",
+      "action": "reject",
+      "gap": 0.32258064516129037,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 1
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "JF",
+      "action": "reject",
+      "gap": 0.7419354838709677,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 1
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "JG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 1
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "JH",
+      "action": "reject",
+      "gap": 0.935483870967742,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.6,
+      "first_misses": 1
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "JL",
+      "action": "reject",
+      "gap": 0.7096774193548387,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 1
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "JP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 1
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "JQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 1
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "LB",
+      "action": "reject",
+      "gap": 0.2,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.0625,
+      "expert_drop_savings": 0.9,
+      "first_misses": 10
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "LD",
+      "action": "reject",
+      "gap": 0.1090909090909091,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.0625,
+      "expert_drop_savings": 0.8,
+      "first_misses": 10
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "LE",
+      "action": "reject",
+      "gap": 0.4545454545454546,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.3125,
+      "expert_drop_savings": 1.0,
+      "first_misses": 10
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "LF",
+      "action": "reject",
+      "gap": 0.4636363636363636,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.1875,
+      "expert_drop_savings": 1.0,
+      "first_misses": 10
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "LG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 10
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "LH",
+      "action": "admit",
+      "gap": 0.009090909090909094,
+      "dependence": "practically_independent",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.6,
+      "first_misses": 10
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "LJ",
+      "action": "reject",
+      "gap": 0.1,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.8,
+      "first_misses": 10
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "LP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 10
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "LQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 10
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "PB",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "PD",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "PE",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "PF",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "PG",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "PH",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "PJ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "PL",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "PQ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "QB",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "QD",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "QE",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "QF",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "QG",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "QH",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "QJ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "QL",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "pair": "QP",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "BD",
+      "action": "reject",
+      "gap": 0.4296296296296297,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 1.0,
+      "first_misses": 5
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "BE",
+      "action": "reject",
+      "gap": 0.28148148148148155,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 1.0,
+      "first_misses": 5
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "BF",
+      "action": "reject",
+      "gap": 0.05185185185185187,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.9,
+      "first_misses": 5
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "BG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 5
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "BH",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 5
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "BJ",
+      "action": "reject",
+      "gap": -0.14814814814814814,
+      "dependence": "meaningful_negative_dependence",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 1.0,
+      "first_misses": 5
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "BL",
+      "action": "reject",
+      "gap": 0.4888888888888889,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 1.0,
+      "first_misses": 5
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "BP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 5
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "BQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.7,
+      "first_misses": 5
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "DB",
+      "action": "reject",
+      "gap": 0.23015873015873015,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 1.0,
+      "first_misses": 14
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "DE",
+      "action": "reject",
+      "gap": 0.7777777777777778,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.4375,
+      "expert_drop_savings": 1.0,
+      "first_misses": 14
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "DF",
+      "action": "reject",
+      "gap": 0.35714285714285715,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.15625,
+      "expert_drop_savings": 0.9,
+      "first_misses": 14
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "DG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 14
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "DH",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 14
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "DJ",
+      "action": "reject",
+      "gap": 0.2857142857142857,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 1.0,
+      "first_misses": 14
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "DL",
+      "action": "reject",
+      "gap": 0.42857142857142855,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.1875,
+      "expert_drop_savings": 1.0,
+      "first_misses": 14
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "DP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 14
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "DQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.7,
+      "first_misses": 14
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "EB",
+      "action": "reject",
+      "gap": 0.15079365079365079,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 1.0,
+      "first_misses": 18
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "ED",
+      "action": "reject",
+      "gap": 0.7777777777777778,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.4375,
+      "expert_drop_savings": 1.0,
+      "first_misses": 18
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "EF",
+      "action": "reject",
+      "gap": 0.2777777777777778,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.15625,
+      "expert_drop_savings": 0.9,
+      "first_misses": 18
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "EG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 18
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "EH",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 18
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "EJ",
+      "action": "reject",
+      "gap": 0.2222222222222222,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 1.0,
+      "first_misses": 18
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "EL",
+      "action": "reject",
+      "gap": 0.3333333333333333,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.1875,
+      "expert_drop_savings": 1.0,
+      "first_misses": 18
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "EP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 18
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "EQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.7,
+      "first_misses": 18
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "FB",
+      "action": "reject",
+      "gap": 0.05185185185185187,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.03125,
+      "expert_drop_savings": 0.9,
+      "first_misses": 5
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "FD",
+      "action": "reject",
+      "gap": 0.6666666666666667,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.15625,
+      "expert_drop_savings": 0.9,
+      "first_misses": 5
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "FE",
+      "action": "reject",
+      "gap": 0.5185185185185186,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.15625,
+      "expert_drop_savings": 0.9,
+      "first_misses": 5
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "FG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 5
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "FH",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 5
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "FJ",
+      "action": "reject",
+      "gap": 0.32592592592592595,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.0625,
+      "expert_drop_savings": 0.9,
+      "first_misses": 5
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "FL",
+      "action": "reject",
+      "gap": 0.4888888888888889,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.9,
+      "first_misses": 5
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "FP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 5
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "FQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.6,
+      "first_misses": 5
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "GB",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "GD",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "GE",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "GF",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "GH",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "GJ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "GL",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "GP",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "GQ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "HB",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "HD",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "HE",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "HF",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "HG",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "HJ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "HL",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "HP",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "HQ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "JB",
+      "action": "reject",
+      "gap": -0.17857142857142858,
+      "dependence": "meaningful_negative_dependence",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 1.0,
+      "first_misses": 4
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "JD",
+      "action": "reject",
+      "gap": 0.6428571428571428,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 1.0,
+      "first_misses": 4
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "JE",
+      "action": "reject",
+      "gap": 0.5,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 1.0,
+      "first_misses": 4
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "JF",
+      "action": "reject",
+      "gap": 0.39285714285714285,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.0625,
+      "expert_drop_savings": 0.9,
+      "first_misses": 4
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "JG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 4
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "JH",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 4
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "JL",
+      "action": "reject",
+      "gap": 0.6428571428571429,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 1.0,
+      "first_misses": 4
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "JP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 4
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "JQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.7,
+      "first_misses": 4
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "LB",
+      "action": "reject",
+      "gap": 0.4230769230769231,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 1.0,
+      "first_misses": 6
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "LD",
+      "action": "reject",
+      "gap": 0.6923076923076923,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.1875,
+      "expert_drop_savings": 1.0,
+      "first_misses": 6
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "LE",
+      "action": "reject",
+      "gap": 0.5384615384615384,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.1875,
+      "expert_drop_savings": 1.0,
+      "first_misses": 6
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "LF",
+      "action": "reject",
+      "gap": 0.4230769230769231,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.9,
+      "first_misses": 6
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "LG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 6
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "LH",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 6
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "LJ",
+      "action": "reject",
+      "gap": 0.46153846153846156,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 1.0,
+      "first_misses": 6
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "LP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 6
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "LQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.7,
+      "first_misses": 6
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "PB",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "PD",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "PE",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "PF",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "PG",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "PH",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "PJ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "PL",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "PQ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "QB",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.7,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "QD",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.7,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "QE",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.7,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "QF",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.6,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "QG",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "QH",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "QJ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.7,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "QL",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.7,
+      "first_misses": 0
+    },
+    {
+      "family": "synergy/Viguie_2020",
+      "pair": "QP",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "BD",
+      "action": "reject",
+      "gap": 0.8,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.21875,
+      "expert_drop_savings": 0.4,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "BE",
+      "action": "reject",
+      "gap": 0.4,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.21875,
+      "expert_drop_savings": 0.4,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "BF",
+      "action": "reject",
+      "gap": 0.42857142857142855,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "BG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "BH",
+      "action": "reject",
+      "gap": 0.4914285714285714,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "BJ",
+      "action": "reject",
+      "gap": 0.8171428571428571,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.1875,
+      "expert_drop_savings": 0.4,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "BL",
+      "action": "reject",
+      "gap": 0.6342857142857143,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.15625,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "BP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "BQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "DB",
+      "action": "reject",
+      "gap": 0.5833333333333334,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.21875,
+      "expert_drop_savings": 0.4,
+      "first_misses": 12
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "DE",
+      "action": "reject",
+      "gap": 0.5,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.375,
+      "expert_drop_savings": 0.6,
+      "first_misses": 12
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "DF",
+      "action": "reject",
+      "gap": 0.25,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 12
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "DG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 12
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "DH",
+      "action": "reject",
+      "gap": 0.3666666666666667,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.15625,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 12
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "DJ",
+      "action": "reject",
+      "gap": 0.5833333333333334,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.21875,
+      "expert_drop_savings": 0.5,
+      "first_misses": 12
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "DL",
+      "action": "reject",
+      "gap": 0.45,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.1875,
+      "expert_drop_savings": 0.5,
+      "first_misses": 12
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "DP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 12
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "DQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 12
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "EB",
+      "action": "reject",
+      "gap": 0.3181818181818182,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.21875,
+      "expert_drop_savings": 0.4,
+      "first_misses": 22
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "ED",
+      "action": "reject",
+      "gap": 0.5454545454545454,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.375,
+      "expert_drop_savings": 0.6,
+      "first_misses": 22
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "EF",
+      "action": "reject",
+      "gap": 0.13636363636363635,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 22
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "EG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 22
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "EH",
+      "action": "reject",
+      "gap": 0.2727272727272727,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.1875,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 22
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "EJ",
+      "action": "reject",
+      "gap": 0.3181818181818182,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.21875,
+      "expert_drop_savings": 0.5,
+      "first_misses": 22
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "EL",
+      "action": "reject",
+      "gap": 0.3181818181818182,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.21875,
+      "expert_drop_savings": 0.6,
+      "first_misses": 22
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "EP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 22
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "EQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 22
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "FB",
+      "action": "reject",
+      "gap": 0.8620689655172413,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 3
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "FD",
+      "action": "reject",
+      "gap": 0.6896551724137931,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 3
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "FE",
+      "action": "reject",
+      "gap": 0.3448275862068966,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 3
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "FG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 3
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "FH",
+      "action": "reject",
+      "gap": 0.896551724137931,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 3
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "FJ",
+      "action": "reject",
+      "gap": 0.8620689655172413,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 3
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "FL",
+      "action": "reject",
+      "gap": 0.8620689655172413,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 3
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "FP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 3
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "FQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 3
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "GB",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "GD",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "GE",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "GF",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "GH",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "GJ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "GL",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "GP",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "GQ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "HB",
+      "action": "reject",
+      "gap": 0.5512820512820512,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 6
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "HD",
+      "action": "reject",
+      "gap": 0.5641025641025641,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.15625,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 6
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "HE",
+      "action": "reject",
+      "gap": 0.3846153846153846,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.1875,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 6
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "HF",
+      "action": "reject",
+      "gap": 0.5,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 6
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "HG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 6
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "HJ",
+      "action": "reject",
+      "gap": 0.5512820512820512,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 6
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "HL",
+      "action": "reject",
+      "gap": 0.5512820512820512,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 6
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "HP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 6
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "HQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 6
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "JB",
+      "action": "reject",
+      "gap": 0.8171428571428571,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.1875,
+      "expert_drop_savings": 0.4,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "JD",
+      "action": "reject",
+      "gap": 0.8,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.21875,
+      "expert_drop_savings": 0.5,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "JE",
+      "action": "reject",
+      "gap": 0.4,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.21875,
+      "expert_drop_savings": 0.5,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "JF",
+      "action": "reject",
+      "gap": 0.42857142857142855,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "JG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "JH",
+      "action": "reject",
+      "gap": 0.4914285714285714,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "JL",
+      "action": "reject",
+      "gap": 0.8171428571428571,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.1875,
+      "expert_drop_savings": 0.4,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "JP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "JQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "LB",
+      "action": "reject",
+      "gap": 0.6342857142857143,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.15625,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "LD",
+      "action": "reject",
+      "gap": 0.6171428571428571,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.1875,
+      "expert_drop_savings": 0.5,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "LE",
+      "action": "reject",
+      "gap": 0.4,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.21875,
+      "expert_drop_savings": 0.6,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "LF",
+      "action": "reject",
+      "gap": 0.42857142857142855,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.09375,
+      "expert_drop_savings": 0.09999999999999998,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "LG",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "LH",
+      "action": "reject",
+      "gap": 0.4914285714285714,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.125,
+      "expert_drop_savings": 0.30000000000000004,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "LJ",
+      "action": "reject",
+      "gap": 0.8171428571428571,
+      "dependence": "meaningful_positive_dependence",
+      "joint_miss": 0.1875,
+      "expert_drop_savings": 0.4,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "LP",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "LQ",
+      "action": "admit",
+      "gap": 0.0,
+      "dependence": "practically_independent",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 7
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "PB",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "PD",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "PE",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "PF",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "PG",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "PH",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "PJ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "PL",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "PQ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "QB",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "QD",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "QE",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "QF",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "QG",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "QH",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "QJ",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "QL",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    },
+    {
+      "family": "vembye/Service learning",
+      "pair": "QP",
+      "action": "abstain",
+      "gap": null,
+      "dependence": "inconclusive",
+      "joint_miss": 0.0,
+      "expert_drop_savings": 0.0,
+      "first_misses": 0
+    }
+  ]
+}

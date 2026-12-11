@@ -1,0 +1,729 @@
+{
+  "paired_text_frame_candidates": 60,
+  "advances_in_candidates": 17728,
+  "candidate_counts_by_archive": {
+    "synergy": 36,
+    "vembye": 24
+  },
+  "candidate_screen": "30 distinct title-and-abstract records per human class. Counts before scope, licensing, family grouping, prior use and per-study provenance review.",
+  "entries": {
+    "synergy/Abgaz_2023": {
+      "title": "Decomposition of Monolith Applications Into Microservices Architectures: A Systematic Review",
+      "doi": "https://doi.org/10.1109/tse.2023.3287297",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 20,
+      "drop": 223,
+      "title_conflicts": 0
+    },
+    "synergy/Ali_2024": {
+      "title": "Data-Driven Identification and Analysis of Waiting Times in Business Processes",
+      "doi": "https://doi.org/10.1007/s12599-024-00868-5",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 41,
+      "drop": 398,
+      "title_conflicts": 0
+    },
+    "synergy/Anmarkrud_2021": {
+      "title": "The Role of Individual Differences in Sourcing: a Systematic Review",
+      "doi": "https://doi.org/10.1007/s10648-021-09640-7",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 36,
+      "drop": 431,
+      "title_conflicts": 0
+    },
+    "synergy/Appenzeller-Herzog_2019": {
+      "title": "Comparative effectiveness of common therapies for Wilson disease: A systematic review and meta‐analysis of controlled studies",
+      "doi": "https://doi.org/10.1111/liv.14179",
+      "topic_screen": "intervention_topic_candidate",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 24,
+      "drop": 445,
+      "title_conflicts": 2
+    },
+    "synergy/Bakker-Jacobs_2022": {
+      "title": "Overview of Wound Care Interventions for Hospital and Community Care Nurses: A Systematic Scoping Review",
+      "doi": "https://doi.org/10.29011/2688-9501.101268",
+      "topic_screen": "borderline_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 29,
+      "drop": 414,
+      "title_conflicts": 0
+    },
+    "synergy/Boersma-van_Dam_2024": {
+      "title": "The prevalence of posttraumatic stress disorder symptomatology and diagnosis in burn survivors: a systematic review and meta-analysis",
+      "doi": "https://doi.org/10.1080/17437199.2024.2423725",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 52,
+      "drop": 412,
+      "title_conflicts": 0
+    },
+    "synergy/Brons_2024": {
+      "title": "Machine Learning Methods to Personalize Persuasive Strategies in mHealth Interventions That Promote Physical Activity: Scoping Review and Categorization Overview",
+      "doi": "https://doi.org/10.2196/47774",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 61,
+      "drop": 85,
+      "title_conflicts": 0
+    },
+    "synergy/Burska_2023": {
+      "title": "Type I interferon pathway assays in studies of rheumatic and musculoskeletal diseases: a systematic literature review informing EULAR points to consider",
+      "doi": "https://doi.org/10.1136/rmdopen-2022-002876",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 159,
+      "drop": 2080,
+      "title_conflicts": 0
+    },
+    "synergy/Butink_2023": {
+      "title": "Non-pharmacological interventions to promote work participation in people with rheumatic and musculoskeletal diseases: a systematic review and meta-analysis from the EULAR taskforce on healthy and sustainable work participation",
+      "doi": "https://doi.org/10.1136/rmdopen-2022-002903",
+      "topic_screen": "intervention_topic_candidate",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 52,
+      "drop": 2266,
+      "title_conflicts": 0
+    },
+    "synergy/Chakraborty_2023": {
+      "title": "Modelling guidance in software engineering: a systematic literature review",
+      "doi": "https://doi.org/10.1007/s10270-023-01117-1",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 31,
+      "drop": 1802,
+      "title_conflicts": 0
+    },
+    "synergy/Chou_2003": {
+      "title": "Comparative efficacy and safety of long-acting oral opioids for chronic non-cancer pain: a systematic review",
+      "doi": "https://doi.org/10.1016/j.jpainsymman.2003.03.003",
+      "topic_screen": "intervention_topic_candidate",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 5,
+      "drop": 204,
+      "title_conflicts": 0
+    },
+    "synergy/Chueca_2023": {
+      "title": "The consolidation of game software engineering: A systematic literature review of software engineering for industry-scale computer games",
+      "doi": "https://doi.org/10.1016/j.infsof.2023.107330",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 25,
+      "drop": 458,
+      "title_conflicts": 0
+    },
+    "synergy/Cinquin_2018": {
+      "title": "Online e-learning and cognitive disabilities: A systematic review",
+      "doi": "https://doi.org/10.1016/j.compedu.2018.12.004",
+      "topic_screen": "borderline_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 27,
+      "drop": 175,
+      "title_conflicts": 0
+    },
+    "synergy/Clark_2021": {
+      "title": "Orthographic Support for Word Learning in Clinical Populations: A Systematic Review",
+      "doi": "https://doi.org/10.1044/2021_lshss-20-00123",
+      "topic_screen": "intervention_topic_candidate",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 3,
+      "drop": 142,
+      "title_conflicts": 0
+    },
+    "synergy/Deckers_2022": {
+      "title": "Systematic literature review of domain-oriented specification techniques",
+      "doi": "https://doi.org/10.1016/j.jss.2022.111415",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 9,
+      "drop": 89,
+      "title_conflicts": 0
+    },
+    "synergy/Dolinska_2022": {
+      "title": "Accuracy and utility of blood and urine biomarkers for the noninvasive diagnosis of endometriosis: a systematic literature review and meta-analysis",
+      "doi": "https://doi.org/10.1016/j.xfnr.2022.12.001",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 61,
+      "drop": 2582,
+      "title_conflicts": 0
+    },
+    "synergy/Endedijk_2021": {
+      "title": "The Teacher’s Invisible Hand: A Meta-Analysis of the Relevance of Teacher–Student Relationship Quality for Peer Relationships and the Contribution of Student Behavior",
+      "doi": "https://doi.org/10.3102/00346543211051428",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 81,
+      "drop": 834,
+      "title_conflicts": 0
+    },
+    "synergy/Filges_2018": {
+      "title": "Small class sizes for improving student achievement in primary and secondary schools: a systematic review",
+      "doi": "https://doi.org/10.4073/csr.2018.10",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 37,
+      "drop": 709,
+      "title_conflicts": 0
+    },
+    "synergy/Filges_2022": {
+      "title": "Service learning for improving academic success in students in grade K to 12: A systematic review",
+      "doi": "https://doi.org/10.1002/cl2.1210",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 62,
+      "drop": 610,
+      "title_conflicts": 0
+    },
+    "synergy/Fong_2021": {
+      "title": "LASSI's great adventure: A meta-analysis of the Learning and Study Strategies Inventory and academic outcomes",
+      "doi": "https://doi.org/10.1016/j.edurev.2021.100407",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 52,
+      "drop": 328,
+      "title_conflicts": 0
+    },
+    "synergy/Giesen_2021": {
+      "title": "Overview of Pain Interventions for Hospital and Community Care Nurses: A Systematic Scoping Review",
+      "doi": "https://doi.org/10.29011/26889501.101265",
+      "topic_screen": "borderline_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 64,
+      "drop": 907,
+      "title_conflicts": 0
+    },
+    "synergy/Hanlon_2022": {
+      "title": "Frailty in people with rheumatoid arthritis: a systematic review of observational studies",
+      "doi": "https://doi.org/10.12688/wellcomeopenres.17208.2",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 10,
+      "drop": 42,
+      "title_conflicts": 0
+    },
+    "synergy/Harms_2024": {
+      "title": "Planning cities with nature for sustainability transformations — a systematic review",
+      "doi": "https://doi.org/10.1186/s42854-024-00066-2",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 79,
+      "drop": 656,
+      "title_conflicts": 0
+    },
+    "synergy/Kapuka_2021": {
+      "title": "Climate change impacts on ecosystems and adaptation options in nine countries in southern Africa: What do we know?",
+      "doi": "https://doi.org/10.1002/ecs2.3860",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 36,
+      "drop": 85,
+      "title_conflicts": 0
+    },
+    "synergy/Lewowski_2021": {
+      "title": "How far are we from reproducible research on code smell detection? A systematic literature review",
+      "doi": "https://doi.org/10.1016/j.infsof.2021.106783",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 21,
+      "drop": 216,
+      "title_conflicts": 0
+    },
+    "synergy/Maciel_2024": {
+      "title": "Adult insecure attachment styles and suicidality: A meta-analysis",
+      "doi": "https://doi.org/10.1080/07481187.2024.2419605",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 51,
+      "drop": 169,
+      "title_conflicts": 0
+    },
+    "synergy/Mejean_2024": {
+      "title": "Climate change impacts increase economic inequality: evidence from a systematic literature review",
+      "doi": "https://doi.org/10.1088/1748-9326/ad376e",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 77,
+      "drop": 308,
+      "title_conflicts": 0
+    },
+    "synergy/Monschau_2025": {
+      "title": "Data from the IMPROVE Project: Labelling Decisions and Metadata from an Umbrella Review on Patient-Generated Health Data in Digital Health",
+      "doi": "https://doi.org/10.31234/osf.io/zg3sw_v1",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 59,
+      "drop": 5644,
+      "title_conflicts": 0
+    },
+    "synergy/Moran_2020": {
+      "title": "Poor nutritional condition promotes high‐risk behaviours: a systematic review and meta‐analysis",
+      "doi": "https://doi.org/10.1111/brv.12655",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 141,
+      "drop": 1312,
+      "title_conflicts": 0
+    },
+    "synergy/Noetel_2021": {
+      "title": "Multimedia Design for Learning: An Overview of Reviews With Meta-Meta-Analysis",
+      "doi": "https://doi.org/10.3102/00346543211052329",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 14,
+      "drop": 333,
+      "title_conflicts": 0
+    },
+    "synergy/Oliveira_2021": {
+      "title": "Impacts of Social and Emotional Learning Interventions for Teachers on Teachers' Outcomes: A Systematic Review With Meta-Analysis",
+      "doi": "https://doi.org/10.3389/fpsyg.2021.677217",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 28,
+      "drop": 135,
+      "title_conflicts": 0
+    },
+    "synergy/Quevedo_2023": {
+      "title": "Legal Natural Language Processing From 2015 to 2022: A Comprehensive Systematic Mapping Study of Advances and Applications",
+      "doi": "https://doi.org/10.1109/access.2023.3333946",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 28,
+      "drop": 128,
+      "title_conflicts": 0
+    },
+    "synergy/Roberts_2021": {
+      "title": "Understanding the Dynamics of Dosage Response: A Nonlinear Meta-Analysis of Recent Reading Interventions",
+      "doi": "https://doi.org/10.3102/00346543211051423",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 12,
+      "drop": 750,
+      "title_conflicts": 0
+    },
+    "synergy/Ruggeri_2019": {
+      "title": "The effect of motor and physical activity intervention on motor outcomes of children with autism spectrum disorder: A systematic review",
+      "doi": "https://doi.org/10.1177/1362361319885215",
+      "topic_screen": "intervention_topic_candidate",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 19,
+      "drop": 1509,
+      "title_conflicts": 0
+    },
+    "synergy/Sanchez-Acedo_2023": {
+      "title": "Metaverse and Extended Realities in Immersive Journalism: A Systematic Literature Review",
+      "doi": "https://doi.org/10.3390/mti7100096",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 102,
+      "drop": 212,
+      "title_conflicts": 0
+    },
+    "synergy/Sanchez-Gomez_2024": {
+      "title": "How to Assess Oral Narrative Skills of Children and Adolescents with Intellectual Disabilities: A Systematic Review",
+      "doi": "https://doi.org/10.3390/bs14040308",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 134,
+      "drop": 185,
+      "title_conflicts": 0
+    },
+    "synergy/Taschner_2024": {
+      "title": "“Yes, I Can!” A Systematic Review and Meta-Analysis of Intervention Studies Promoting Teacher Self-Efficacy",
+      "doi": "https://doi.org/10.3102/00346543231221499",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 208,
+      "drop": 926,
+      "title_conflicts": 0
+    },
+    "synergy/Theobald_2021": {
+      "title": "Self-regulated learning training programs enhance university students’ academic performance, self-regulated learning strategies, and motivation: A meta-analysis",
+      "doi": "https://doi.org/10.1016/j.cedpsych.2021.101976",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 31,
+      "drop": 30,
+      "title_conflicts": 0
+    },
+    "synergy/Toffalini_2021": {
+      "title": "Dyslexia treatment studies: A systematic review and suggestions on testing treatment efficacy with small effects and small samples",
+      "doi": "https://doi.org/10.3758/s13428-021-01549-x",
+      "topic_screen": "intervention_topic_candidate",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 72,
+      "drop": 192,
+      "title_conflicts": 0
+    },
+    "synergy/Tumkaya_2018": {
+      "title": "A systematic review of Drosophila short-term-memory genetics: Meta-analysis reveals robust reproducibility",
+      "doi": "https://doi.org/10.1016/j.neubiorev.2018.07.016",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 68,
+      "drop": 286,
+      "title_conflicts": 0
+    },
+    "synergy/Viguie_2020": {
+      "title": "When adaptation increases energy demand: A systematic map of the literature",
+      "doi": "https://doi.org/10.1088/1748-9326/abc044",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 123,
+      "drop": 1428,
+      "title_conflicts": 0
+    },
+    "synergy/Walker_2018": {
+      "title": "Human and animal evidence of potential transgenerational inheritance of health effects: An evidence map and state-of-the-science evaluation",
+      "doi": "https://doi.org/10.1016/j.envint.2017.12.032",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 176,
+      "drop": 9497,
+      "title_conflicts": 0
+    },
+    "synergy/Ward_2020": {
+      "title": "The Effects of ADHD Teacher Training Programs on Teachers and Pupils: A Systematic Review and Meta-Analysis",
+      "doi": "https://doi.org/10.1177/1087054720972801",
+      "topic_screen": "intervention_topic_candidate",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 10,
+      "drop": 279,
+      "title_conflicts": 0
+    },
+    "synergy/Wijnen_2024": {
+      "title": "Evaluating the impact of climate communication activities by scientists: what is known and necessary?",
+      "doi": "https://doi.org/10.5194/gc-7-91-2024",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 27,
+      "drop": 313,
+      "title_conflicts": 0
+    },
+    "synergy/Xu_2022": {
+      "title": "A conducive learning environment in international higher education: A systematic review of research on students’ perspectives",
+      "doi": "https://doi.org/10.1016/j.edurev.2022.100474",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 77,
+      "drop": 801,
+      "title_conflicts": 0
+    },
+    "synergy/Zakeri-Nasrabadi_2023a": {
+      "title": "A Systematic Literature Review on the Code Smells Datasets and Validation Mechanisms",
+      "doi": "https://doi.org/10.1145/3596908",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 68,
+      "drop": 301,
+      "title_conflicts": 0
+    },
+    "synergy/Zakeri-Nasrabadi_2023b": {
+      "title": "A systematic literature review on source code similarity measurement and clone detection: Techniques, applications, and challenges",
+      "doi": "https://doi.org/10.1016/j.jss.2023.111796",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 69,
+      "drop": 1318,
+      "title_conflicts": 0
+    },
+    "synergy/Zanframundo_2022": {
+      "title": "Defining anti-synthetase syndrome: a systematic literature review",
+      "doi": "https://doi.org/10.55563/clinexprheumatol/8xj0b9",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 113,
+      "drop": 870,
+      "title_conflicts": 3
+    },
+    "synergy/Zinsser_2022": {
+      "title": "A Systematic Review of Early Childhood Exclusionary Discipline",
+      "doi": "https://doi.org/10.3102/00346543211070047",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 9,
+      "drop": 79,
+      "title_conflicts": 0
+    },
+    "synergy/van_Ballegooijen_2024": {
+      "title": "Suicidal Ideation and Suicide Attempts After Direct or Indirect Psychotherapy",
+      "doi": "https://doi.org/10.1001/jamapsychiatry.2024.2854",
+      "topic_screen": "intervention_topic_candidate",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 247,
+      "drop": 2190,
+      "title_conflicts": 1
+    },
+    "synergy/van_Dis_2019": {
+      "title": "Long-term Outcomes of Cognitive Behavioral Therapy for Anxiety-Related Disorders",
+      "doi": "https://doi.org/10.1001/jamapsychiatry.2019.3986",
+      "topic_screen": "intervention_topic_candidate",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 170,
+      "drop": 1923,
+      "title_conflicts": 0
+    },
+    "synergy/van_Hoorn_2020": {
+      "title": "Risk factors in early life for developmental coordination disorder: a scoping review",
+      "doi": "https://doi.org/10.1111/dmcn.14781",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 137,
+      "drop": 718,
+      "title_conflicts": 0
+    },
+    "synergy/van_de_Schoot_2025": {
+      "title": "The hunt for the last relevant paper: blending the best of humans and AI",
+      "doi": "https://doi.org/10.1080/20008066.2025.2546214",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 189,
+      "drop": 4921,
+      "title_conflicts": 0
+    },
+    "synergy/van_der_Valk_2021": {
+      "title": "Cross‐sectional relation of long‐term glucocorticoids in hair with anthropometric measurements and their possible determinants: A systematic review and meta‐analysis",
+      "doi": "https://doi.org/10.1111/obr.13376",
+      "topic_screen": "outside_topic_scope",
+      "text_provenance": "released raw OA abstracts",
+      "advance": 111,
+      "drop": 160,
+      "title_conflicts": 0
+    },
+    "vembye/12-step": {
+      "title": "12-step",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 87,
+      "drop": 4073,
+      "title_conflicts": 0
+    },
+    "vembye/Adult child ratio": {
+      "title": "Adult child ratio",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 240,
+      "drop": 3468,
+      "title_conflicts": 17
+    },
+    "vembye/Adult child ratio qualitative": {
+      "title": "Adult child ratio qualitative",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 65,
+      "drop": 1030,
+      "title_conflicts": 0
+    },
+    "vembye/Asylum": {
+      "title": "Asylum",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 268,
+      "drop": 7843,
+      "title_conflicts": 26
+    },
+    "vembye/Class size special edu": {
+      "title": "Class size special edu",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 248,
+      "drop": 11822,
+      "title_conflicts": 2
+    },
+    "vembye/Foster adoptive": {
+      "title": "Foster adoptive",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 399,
+      "drop": 12061,
+      "title_conflicts": 17
+    },
+    "vembye/Group-based": {
+      "title": "Group-based",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 605,
+      "drop": 18002,
+      "title_conflicts": 3
+    },
+    "vembye/NIPH/First episode psychosis": {
+      "title": "NIPH/First episode psychosis",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 75,
+      "drop": 4590,
+      "title_conflicts": 3
+    },
+    "vembye/NIPH/Joint custody": {
+      "title": "NIPH/Joint custody",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 179,
+      "drop": 1998,
+      "title_conflicts": 1
+    },
+    "vembye/NIPH/Psychological debriefing": {
+      "title": "NIPH/Psychological debriefing",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 18,
+      "drop": 7690,
+      "title_conflicts": 6
+    },
+    "vembye/NIPH/Rotator cuff tears": {
+      "title": "NIPH/Rotator cuff tears",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 440,
+      "drop": 3382,
+      "title_conflicts": 2
+    },
+    "vembye/NIPH/Self help apps": {
+      "title": "NIPH/Self help apps",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 793,
+      "drop": 7189,
+      "title_conflicts": 5
+    },
+    "vembye/NIPH/WHO QES Chronic Pain": {
+      "title": "NIPH/WHO QES Chronic Pain",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 180,
+      "drop": 750,
+      "title_conflicts": 0
+    },
+    "vembye/NIPH/Womens health": {
+      "title": "NIPH/Womens health",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 4479,
+      "drop": 15850,
+      "title_conflicts": 8
+    },
+    "vembye/Outreach": {
+      "title": "Outreach",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 361,
+      "drop": 4401,
+      "title_conflicts": 10
+    },
+    "vembye/Service learning": {
+      "title": "Service learning",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 561,
+      "drop": 5398,
+      "title_conflicts": 20
+    },
+    "vembye/Sport": {
+      "title": "Sport",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 162,
+      "drop": 7429,
+      "title_conflicts": 1
+    },
+    "vembye/TF": {
+      "title": "TF",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 829,
+      "drop": 7381,
+      "title_conflicts": 80
+    },
+    "vembye/Voluntary": {
+      "title": "Voluntary",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 90,
+      "drop": 14430,
+      "title_conflicts": 1
+    },
+    "vembye/class size": {
+      "title": "class size",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 275,
+      "drop": 7228,
+      "title_conflicts": 16
+    },
+    "vembye/deployment": {
+      "title": "deployment",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 92,
+      "drop": 2453,
+      "title_conflicts": 11
+    },
+    "vembye/development training": {
+      "title": "development training",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 287,
+      "drop": 4736,
+      "title_conflicts": 2
+    },
+    "vembye/friends": {
+      "title": "friends",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 63,
+      "drop": 2543,
+      "title_conflicts": 2
+    },
+    "vembye/inclusion": {
+      "title": "inclusion",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 326,
+      "drop": 13665,
+      "title_conflicts": 21
+    },
+    "vembye/school reviews": {
+      "title": "school reviews",
+      "paired_source_files": true,
+      "text_provenance": "original stage-specific RIS. Rights review remains pending.",
+      "advance": 3297,
+      "drop": 13798,
+      "title_conflicts": 76
+    }
+  },
+  "overlap_flags": [
+    {
+      "first": "synergy/Filges_2018",
+      "second": "vembye/class size",
+      "shared_advances": 33,
+      "share_of_smaller": 0.892
+    },
+    {
+      "first": "synergy/Filges_2022",
+      "second": "vembye/Service learning",
+      "shared_advances": 59,
+      "share_of_smaller": 0.952
+    },
+    {
+      "first": "synergy/Lewowski_2021",
+      "second": "synergy/Zakeri-Nasrabadi_2023a",
+      "shared_advances": 9,
+      "share_of_smaller": 0.429
+    },
+    {
+      "first": "synergy/Monschau_2025",
+      "second": "vembye/NIPH/Womens health",
+      "shared_advances": 6,
+      "share_of_smaller": 0.102
+    },
+    {
+      "first": "vembye/Adult child ratio",
+      "second": "vembye/Adult child ratio qualitative",
+      "shared_advances": 8,
+      "share_of_smaller": 0.123
+    }
+  ]
+}

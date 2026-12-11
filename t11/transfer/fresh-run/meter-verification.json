@@ -1,0 +1,19 @@
+{
+  "raw_project_cost_usd": "9.69535724464",
+  "openrouter_meter_usd": "9.695357119",
+  "pre_target_meter_usd": "2.558906904",
+  "target_receipt_cost_usd": "7.136450215",
+  "readings": [
+    {
+      "time_unix_ns": 1797003999207242253,
+      "usage_usd": "9.695357119",
+      "key_limit_usd": "20"
+    },
+    {
+      "time_unix_ns": 1797004009259412270,
+      "usage_usd": "9.695357119",
+      "key_limit_usd": "20"
+    }
+  ],
+  "verified_receipts_sha256": "cd453cf6c4a976502fbe0a00c5d99665f4ca36616e1cab0bef387ce5e67baea7"
+}

@@ -1,0 +1,684 @@
+{
+  "mahidol": {
+    "SR1_abs_data.csv": {
+      "sha256": "a9d2773437f809d22874fcec6c9d23fd3bf66b0c653f956dd5d5542c81a03a5e",
+      "colliding_record_ids": 0,
+      "published_eligible": {
+        "references": 20,
+        "with_title_and_abstract": 20,
+        "unique_titles_with_text": 20,
+        "repeated_title_keys": 0
+      },
+      "published_ineligible": {
+        "references": 3946,
+        "with_title_and_abstract": 3946,
+        "unique_titles_with_text": 3904,
+        "repeated_title_keys": 20
+      }
+    },
+    "SR2_abs_data.csv": {
+      "sha256": "4979323ba8c279bfdb712344eea31eed2b794e9129ad6621ab7796a31691ebdc",
+      "colliding_record_ids": 3,
+      "published_eligible": {
+        "references": 24,
+        "with_title_and_abstract": 21,
+        "unique_titles_with_text": 21,
+        "repeated_title_keys": 0
+      },
+      "published_ineligible": {
+        "references": 3123,
+        "with_title_and_abstract": 3123,
+        "unique_titles_with_text": 3037,
+        "repeated_title_keys": 43
+      }
+    },
+    "OSR1_abs_data.csv": {
+      "sha256": "f00a2e6eb79cb63877402a419722eb8e143a006d5831f5795b7af95917f45347",
+      "colliding_record_ids": 0,
+      "published_eligible": {
+        "references": 46,
+        "with_title_and_abstract": 46,
+        "unique_titles_with_text": 46,
+        "repeated_title_keys": 0
+      },
+      "published_ineligible": {
+        "references": 649,
+        "with_title_and_abstract": 632,
+        "unique_titles_with_text": 623,
+        "repeated_title_keys": 4
+      }
+    },
+    "OSR2_abs_data.csv": {
+      "sha256": "94dcf3cdd9b1acfcf6a26884482c77219175bc7ea38093bffba214936c26c5f1",
+      "colliding_record_ids": 0,
+      "published_eligible": {
+        "references": 32,
+        "with_title_and_abstract": 32,
+        "unique_titles_with_text": 32,
+        "repeated_title_keys": 0
+      },
+      "published_ineligible": {
+        "references": 3064,
+        "with_title_and_abstract": 3013,
+        "unique_titles_with_text": 3009,
+        "repeated_title_keys": 2
+      }
+    },
+    "OSR3_abs_data.csv": {
+      "sha256": "8c651b165186d09c1ccf2c315f05f11a7ff5f4e94f505cdaeef170b96c1ec84f",
+      "colliding_record_ids": 0,
+      "published_eligible": {
+        "references": 70,
+        "with_title_and_abstract": 70,
+        "unique_titles_with_text": 70,
+        "repeated_title_keys": 0
+      },
+      "published_ineligible": {
+        "references": 415,
+        "with_title_and_abstract": 301,
+        "unique_titles_with_text": 299,
+        "repeated_title_keys": 1
+      }
+    }
+  },
+  "vembye": {
+    "git_tree": "321aad01b6c2ebe3fcdeb7e069a008c39060869f",
+    "files": {
+      "12-step/12step_excl1.ris": {
+        "git_blob": "d198d0230d0af0481a1f551e8f354892640ff059",
+        "references": 4000,
+        "with_title_and_abstract": 3930,
+        "unique_titles_with_text": 3908,
+        "repeated_title_keys": 11
+      },
+      "12-step/12step_excl2.ris": {
+        "git_blob": "99c35b4dc3b2b9b9e70416fd59319eea3ee86f8f",
+        "references": 156,
+        "with_title_and_abstract": 155,
+        "unique_titles_with_text": 153,
+        "repeated_title_keys": 1
+      },
+      "12-step/12step_incl.ris": {
+        "git_blob": "eb32a0bc1eef962883c80d0f68167378d8e48d47",
+        "references": 103,
+        "with_title_and_abstract": 87,
+        "unique_titles_with_text": 87,
+        "repeated_title_keys": 0
+      },
+      "Adult child ratio qualitative/excluded_on_title_abstract.ris": {
+        "git_blob": "07808f312500b3ffa4fed5a4b35e7b59fa6790af",
+        "references": 1080,
+        "with_title_and_abstract": 1037,
+        "unique_titles_with_text": 1023,
+        "repeated_title_keys": 8
+      },
+      "Adult child ratio qualitative/included_on_title_abstract.ris": {
+        "git_blob": "382135e9e77337ff56be12b0c62640b252d02c5a",
+        "references": 86,
+        "with_title_and_abstract": 68,
+        "unique_titles_with_text": 62,
+        "repeated_title_keys": 3
+      },
+      "Adult child ratio/excluded_on_title_abstract.ris": {
+        "git_blob": "64ac431fdc693c41028bbb305c88607ff67b8038",
+        "references": 3699,
+        "with_title_and_abstract": 3671,
+        "unique_titles_with_text": 3144,
+        "repeated_title_keys": 249
+      },
+      "Adult child ratio/excluded_on_title_abstract_qualitative.ris": {
+        "git_blob": "72268df343d820601eec5d5e9203e73257d0102c",
+        "references": 62,
+        "with_title_and_abstract": 62,
+        "unique_titles_with_text": 54,
+        "repeated_title_keys": 4
+      },
+      "Adult child ratio/excluded_on_title_abstract_reviews.ris": {
+        "git_blob": "59b1ef0e273563e7188e41f6532237f2dcf7cb83",
+        "references": 43,
+        "with_title_and_abstract": 43,
+        "unique_titles_with_text": 41,
+        "repeated_title_keys": 1
+      },
+      "Adult child ratio/included_on_title_abstract.ris": {
+        "git_blob": "e57fa0423682f0b7cdf67a54e4d2e172757ab241",
+        "references": 307,
+        "with_title_and_abstract": 293,
+        "unique_titles_with_text": 231,
+        "repeated_title_keys": 26
+      },
+      "Asylum/asylum_excl1.ris": {
+        "git_blob": "3823fddd2cbd73c81aff6ae4ca800a5d1c4b4cee",
+        "references": 1566,
+        "with_title_and_abstract": 1377,
+        "unique_titles_with_text": 1243,
+        "repeated_title_keys": 66
+      },
+      "Asylum/asylum_excl2.ris": {
+        "git_blob": "1704a34ef15465365aab189cbaac2907f4927212",
+        "references": 4000,
+        "with_title_and_abstract": 3531,
+        "unique_titles_with_text": 3180,
+        "repeated_title_keys": 178
+      },
+      "Asylum/asylum_excl3.ris": {
+        "git_blob": "c7e90dbb3e90a587a3657adeef516f9a0a0a8bb5",
+        "references": 4000,
+        "with_title_and_abstract": 3561,
+        "unique_titles_with_text": 3180,
+        "repeated_title_keys": 176
+      },
+      "Asylum/asylum_incl.ris": {
+        "git_blob": "209faa9af78be438a743dbb60dec8cfd1328d075",
+        "references": 589,
+        "with_title_and_abstract": 335,
+        "unique_titles_with_text": 251,
+        "repeated_title_keys": 48
+      },
+      "Class size special edu/Excludetitleabstract1.ris": {
+        "git_blob": "c96ff50c76e1b4b544a813e981231826478b9f1d",
+        "references": 4000,
+        "with_title_and_abstract": 3999,
+        "unique_titles_with_text": 3878,
+        "repeated_title_keys": 54
+      },
+      "Class size special edu/Excludetitleabstract2.ris": {
+        "git_blob": "b5d4cdd053aaad05a791dbf3f7c193fd05e2d3ec",
+        "references": 4000,
+        "with_title_and_abstract": 4000,
+        "unique_titles_with_text": 3877,
+        "repeated_title_keys": 55
+      },
+      "Class size special edu/Excludetitleabstract3.ris": {
+        "git_blob": "ca56f6d497e781c9d2f07b179a8c91be5a63dc2b",
+        "references": 4000,
+        "with_title_and_abstract": 4000,
+        "unique_titles_with_text": 3890,
+        "repeated_title_keys": 51
+      },
+      "Class size special edu/Excludetitleabstract4.ris": {
+        "git_blob": "0f3a0828f8c20a8d5f21ba69d46a12f9940341ec",
+        "references": 60,
+        "with_title_and_abstract": 60,
+        "unique_titles_with_text": 60,
+        "repeated_title_keys": 0
+      },
+      "Class size special edu/Includetitleabstract.ris": {
+        "git_blob": "9eaa803bc8145679237d762677c17e4e673e9cd0",
+        "references": 253,
+        "with_title_and_abstract": 251,
+        "unique_titles_with_text": 249,
+        "repeated_title_keys": 1
+      },
+      "Foster adoptive/excluded_title_abstract.1.ris": {
+        "git_blob": "38d001d1a060c53426fcdf0c34392051f53312cc",
+        "references": 4000,
+        "with_title_and_abstract": 3998,
+        "unique_titles_with_text": 3587,
+        "repeated_title_keys": 194
+      },
+      "Foster adoptive/excluded_title_abstract.2.ris": {
+        "git_blob": "db7fe4e0f90d93de7d14ca994557e34bbdd0226b",
+        "references": 4000,
+        "with_title_and_abstract": 3997,
+        "unique_titles_with_text": 3506,
+        "repeated_title_keys": 233
+      },
+      "Foster adoptive/excluded_title_abstract.3.ris": {
+        "git_blob": "b3c9633224a2daa241ca6979933d16012e2db52c",
+        "references": 4000,
+        "with_title_and_abstract": 3999,
+        "unique_titles_with_text": 3541,
+        "repeated_title_keys": 214
+      },
+      "Foster adoptive/excluded_title_abstract.4.ris": {
+        "git_blob": "2c6079ef103ced75cc820391fb00b055f35df321",
+        "references": 895,
+        "with_title_and_abstract": 895,
+        "unique_titles_with_text": 771,
+        "repeated_title_keys": 55
+      },
+      "Foster adoptive/excluded_title_abstract.review.ris": {
+        "git_blob": "94dbdbc5fd5ff3984c3880e0f6dafa751f00d6e7",
+        "references": 121,
+        "with_title_and_abstract": 121,
+        "unique_titles_with_text": 104,
+        "repeated_title_keys": 7
+      },
+      "Foster adoptive/included_on_title_abstract.ris": {
+        "git_blob": "2be4b17d4740ca569d67a86eabc464fd2eb3c748",
+        "references": 441,
+        "with_title_and_abstract": 433,
+        "unique_titles_with_text": 401,
+        "repeated_title_keys": 15
+      },
+      "Group-based/group_based_excl1.ris": {
+        "git_blob": "1a2bbf56882d11b5b268c16f79b36c1fd5bef036",
+        "references": 4000,
+        "with_title_and_abstract": 3945,
+        "unique_titles_with_text": 3939,
+        "repeated_title_keys": 3
+      },
+      "Group-based/group_based_excl2.ris": {
+        "git_blob": "3d6c66b8af6a072c8571e45278a8dfab5182d8ee",
+        "references": 4000,
+        "with_title_and_abstract": 3956,
+        "unique_titles_with_text": 3948,
+        "repeated_title_keys": 4
+      },
+      "Group-based/group_based_excl3.ris": {
+        "git_blob": "42ca50a73435bf1082875b61f71f83698fdc8f94",
+        "references": 4000,
+        "with_title_and_abstract": 3952,
+        "unique_titles_with_text": 3946,
+        "repeated_title_keys": 3
+      },
+      "Group-based/group_based_excl4.ris": {
+        "git_blob": "d524e2d27c1d34938b885d3645328b12934c5284",
+        "references": 4000,
+        "with_title_and_abstract": 3958,
+        "unique_titles_with_text": 3946,
+        "repeated_title_keys": 6
+      },
+      "Group-based/group_based_excl5.ris": {
+        "git_blob": "02cf44111a76a1a8071770483ae7214edf63ac5d",
+        "references": 2263,
+        "with_title_and_abstract": 2239,
+        "unique_titles_with_text": 2228,
+        "repeated_title_keys": 5
+      },
+      "Group-based/group_based_incl.ris": {
+        "git_blob": "d15592ae47514c3f2891f7b24adfe45678f0ff25",
+        "references": 620,
+        "with_title_and_abstract": 612,
+        "unique_titles_with_text": 604,
+        "repeated_title_keys": 4
+      },
+      "NIPH/First episode psychosis/Excluded_T&A_First_Episode_Psychosis_direct_from_EPPI.ris": {
+        "git_blob": "87ecf8b7ed5e1e86e293d0d8a3a5c79c1da5010b",
+        "references": 4917,
+        "with_title_and_abstract": 4641,
+        "unique_titles_with_text": 4544,
+        "repeated_title_keys": 49
+      },
+      "NIPH/First episode psychosis/Included_T&A_First_Episode_Psychosis_direct_from_EPPI.ris": {
+        "git_blob": "710c940f8868454ac5ea4c2e815f2a324132352b",
+        "references": 86,
+        "with_title_and_abstract": 79,
+        "unique_titles_with_text": 77,
+        "repeated_title_keys": 1
+      },
+      "NIPH/Joint custody/Excludes T&A _joint custody.ris": {
+        "git_blob": "ddd74f46bcd55f729075be12e2bc8911456b0dcd",
+        "references": 2488,
+        "with_title_and_abstract": 2025,
+        "unique_titles_with_text": 1975,
+        "repeated_title_keys": 28
+      },
+      "NIPH/Joint custody/Includes T&A _joint custody.ris": {
+        "git_blob": "eaf20f7e9a86890d8297a574e4c7e888565f29f4",
+        "references": 187,
+        "with_title_and_abstract": 183,
+        "unique_titles_with_text": 176,
+        "repeated_title_keys": 4
+      },
+      "NIPH/Psychological debriefing/ExcludesT&A_Psychologicaldebriefing_n8179.ris": {
+        "git_blob": "3ffcacb56394c6e7178df79e4061a881d6d430d9",
+        "references": 8179,
+        "with_title_and_abstract": 7810,
+        "unique_titles_with_text": 7594,
+        "repeated_title_keys": 105
+      },
+      "NIPH/Psychological debriefing/IncludesT&A_Psychologicaldebriefing_n57.ris": {
+        "git_blob": "4e3d414d56e96a23f4c942c8ee82e0b55a9cf3e3",
+        "references": 57,
+        "with_title_and_abstract": 24,
+        "unique_titles_with_text": 24,
+        "repeated_title_keys": 0
+      },
+      "NIPH/Rotator cuff tears/ExcludesT&A-rotator cuff.ris": {
+        "git_blob": "5fb8be14d41bd27b434b703862da94c6a1f541aa",
+        "references": 3530,
+        "with_title_and_abstract": 3420,
+        "unique_titles_with_text": 3348,
+        "repeated_title_keys": 37
+      },
+      "NIPH/Rotator cuff tears/IncludesT&A-rotator cuff.ris": {
+        "git_blob": "dc4867cb20a9bbbfda149697a60074459c9f06a7",
+        "references": 445,
+        "with_title_and_abstract": 445,
+        "unique_titles_with_text": 439,
+        "repeated_title_keys": 3
+      },
+      "NIPH/Self help apps/ExcludesT&A_Selfhelpapps_n7427.ris": {
+        "git_blob": "ae3fd32bbaa13bd3613e9eac589ce7a4ef86592c",
+        "references": 7427,
+        "with_title_and_abstract": 7234,
+        "unique_titles_with_text": 7152,
+        "repeated_title_keys": 44
+      },
+      "NIPH/Self help apps/IncludesT&A_Selfhelpapps_n802.ris": {
+        "git_blob": "86323847eac0f565803cf4906dc66222aad5f99d",
+        "references": 802,
+        "with_title_and_abstract": 802,
+        "unique_titles_with_text": 794,
+        "repeated_title_keys": 4
+      },
+      "NIPH/WHO QES Chronic Pain/ExcludesT&A_WHOchronicpain_n801.ris": {
+        "git_blob": "b02d1b1566239ac69b7306fbe6a63387a1d39ff6",
+        "references": 801,
+        "with_title_and_abstract": 751,
+        "unique_titles_with_text": 749,
+        "repeated_title_keys": 2
+      },
+      "NIPH/WHO QES Chronic Pain/IncludesT&A_WHO_QES_Chronic_Pain_n187.ris": {
+        "git_blob": "3c3ffae49cad777f2a5596faff2a0ca8ca6dbc1d",
+        "references": 187,
+        "with_title_and_abstract": 180,
+        "unique_titles_with_text": 180,
+        "repeated_title_keys": 0
+      },
+      "NIPH/Womens health/ExcludesT&A_Womenshealth_n16028.ris": {
+        "git_blob": "e7aa7d7a1852d4331354e3f8c76f952698a302f8",
+        "references": 16028,
+        "with_title_and_abstract": 15903,
+        "unique_titles_with_text": 15823,
+        "repeated_title_keys": 38
+      },
+      "NIPH/Womens health/IncludesT&A_Womenshealth_n4605.ris": {
+        "git_blob": "5ee85dcdaa50987fe4e202fe96be0b4219c0a638",
+        "references": 4605,
+        "with_title_and_abstract": 4499,
+        "unique_titles_with_text": 4483,
+        "repeated_title_keys": 4
+      },
+      "Outreach/outreach_exclude1.ris": {
+        "git_blob": "7ed94518d3963871300f5a7c099e637b5cee8d85",
+        "references": 4000,
+        "with_title_and_abstract": 3926,
+        "unique_titles_with_text": 3714,
+        "repeated_title_keys": 108
+      },
+      "Outreach/outreach_exclude2.ris": {
+        "git_blob": "bee89f0f362fd826ad84e0244ef09c3006484434",
+        "references": 621,
+        "with_title_and_abstract": 607,
+        "unique_titles_with_text": 578,
+        "repeated_title_keys": 15
+      },
+      "Outreach/outreach_include.ris": {
+        "git_blob": "30569d59ad36f17f4add6f63380e4852a29bde28",
+        "references": 399,
+        "with_title_and_abstract": 375,
+        "unique_titles_with_text": 366,
+        "repeated_title_keys": 6
+      },
+      "Service learning/excludedTA.ris": {
+        "git_blob": "31c75a3cda8836c8d753a4e4754512906c8f326d",
+        "references": 4000,
+        "with_title_and_abstract": 3900,
+        "unique_titles_with_text": 3660,
+        "repeated_title_keys": 113
+      },
+      "Service learning/excludedTA2.ris": {
+        "git_blob": "467b74f44bf3c509878c23b250a961d9fc429c37",
+        "references": 1770,
+        "with_title_and_abstract": 1710,
+        "unique_titles_with_text": 1635,
+        "repeated_title_keys": 35
+      },
+      "Service learning/includeTA.ris": {
+        "git_blob": "e609dd6bda02c6f561c2ec7dd1dad14fb2af07cf",
+        "references": 637,
+        "with_title_and_abstract": 611,
+        "unique_titles_with_text": 554,
+        "repeated_title_keys": 27
+      },
+      "Service learning/reviewTA.ris": {
+        "git_blob": "73c0945620a1926e0086c8574b4ef344da0d289c",
+        "references": 17,
+        "with_title_and_abstract": 17,
+        "unique_titles_with_text": 15,
+        "repeated_title_keys": 1
+      },
+      "Sport/excludeTA.ris": {
+        "git_blob": "55aed79b53eac0f28606c068d5526a84b5929cd3",
+        "references": 4000,
+        "with_title_and_abstract": 3914,
+        "unique_titles_with_text": 3898,
+        "repeated_title_keys": 11
+      },
+      "Sport/excludeTA2.ris": {
+        "git_blob": "88f7b3178a343747a0fd1f701c1d57c239380304",
+        "references": 3628,
+        "with_title_and_abstract": 3535,
+        "unique_titles_with_text": 3521,
+        "repeated_title_keys": 7
+      },
+      "Sport/includeTA.ris": {
+        "git_blob": "186908ae6f477954c950f4c7fa0d0fa081d3913d",
+        "references": 169,
+        "with_title_and_abstract": 164,
+        "unique_titles_with_text": 162,
+        "repeated_title_keys": 1
+      },
+      "TF/TF excluded 0-4000.ris": {
+        "git_blob": "58a2511972185ee065a7c7bb134e8aa3cafb8a42",
+        "references": 4000,
+        "with_title_and_abstract": 3995,
+        "unique_titles_with_text": 3658,
+        "repeated_title_keys": 168
+      },
+      "TF/TF excluded 4001-7832.ris": {
+        "git_blob": "8d964c045fe09b1a70cb2a74c91e814eb67266a0",
+        "references": 3832,
+        "with_title_and_abstract": 3822,
+        "unique_titles_with_text": 3490,
+        "repeated_title_keys": 164
+      },
+      "TF/TF included.ris": {
+        "git_blob": "8a00086c5b865dd984bc2dbbc33cc9af4ed905bc",
+        "references": 979,
+        "with_title_and_abstract": 953,
+        "unique_titles_with_text": 865,
+        "repeated_title_keys": 44
+      },
+      "Voluntary/duplicateTA.ris": {
+        "git_blob": "69d079c431a61d8b95408ec5a28d81b075763118",
+        "references": 1,
+        "with_title_and_abstract": 1,
+        "unique_titles_with_text": 1,
+        "repeated_title_keys": 0
+      },
+      "Voluntary/excludeTA1.ris": {
+        "git_blob": "e0a3815da50e2c8ec1aa9e52ecb403a727f517e4",
+        "references": 4000,
+        "with_title_and_abstract": 3860,
+        "unique_titles_with_text": 3795,
+        "repeated_title_keys": 35
+      },
+      "Voluntary/excludeTA2.ris": {
+        "git_blob": "71e25c931ea278c35c7d7148e3959b572e7b7d6e",
+        "references": 4000,
+        "with_title_and_abstract": 3835,
+        "unique_titles_with_text": 3788,
+        "repeated_title_keys": 23
+      },
+      "Voluntary/excludeTA3.ris": {
+        "git_blob": "59c863c8242b33cca5630811349de0fbadba5767",
+        "references": 4000,
+        "with_title_and_abstract": 3822,
+        "unique_titles_with_text": 3749,
+        "repeated_title_keys": 38
+      },
+      "Voluntary/excludeTA4.ris": {
+        "git_blob": "c00ccaaf104385e43e1852fd0e009a52e4a32d1e",
+        "references": 3188,
+        "with_title_and_abstract": 3064,
+        "unique_titles_with_text": 3015,
+        "repeated_title_keys": 28
+      },
+      "Voluntary/includeTA.ris": {
+        "git_blob": "4ac6a6987b9f102552f875d1def255aaf47dc041",
+        "references": 99,
+        "with_title_and_abstract": 93,
+        "unique_titles_with_text": 89,
+        "repeated_title_keys": 3
+      },
+      "Voluntary/uncertainTA.ris": {
+        "git_blob": "cfd633ae240bf431e3fbd9d1b4fdd9bd807ff381",
+        "references": 249,
+        "with_title_and_abstract": 235,
+        "unique_titles_with_text": 233,
+        "repeated_title_keys": 1
+      },
+      "class size/class_size_excl1.ris": {
+        "git_blob": "cdb8421f216d8dddc6aef367309e0c6f149f7461",
+        "references": 3691,
+        "with_title_and_abstract": 3535,
+        "unique_titles_with_text": 3455,
+        "repeated_title_keys": 41
+      },
+      "class size/class_size_excl2.ris": {
+        "git_blob": "73cf80dc71f180eb6fba29adbc8af3247fd0b09c",
+        "references": 4000,
+        "with_title_and_abstract": 3829,
+        "unique_titles_with_text": 3716,
+        "repeated_title_keys": 58
+      },
+      "class size/class_size_incl.ris": {
+        "git_blob": "1ccdbb492dce9adbd26521e744d80396326fc98e",
+        "references": 374,
+        "with_title_and_abstract": 327,
+        "unique_titles_with_text": 260,
+        "repeated_title_keys": 32
+      },
+      "deployment/deploy_excl.ris": {
+        "git_blob": "275d4569321a1fed4dc1c2b41065bded377e9878",
+        "references": 2869,
+        "with_title_and_abstract": 2656,
+        "unique_titles_with_text": 2272,
+        "repeated_title_keys": 194
+      },
+      "deployment/deploy_incl.ris": {
+        "git_blob": "12c95202fab8de16d2bdd4cb9c1c56b7c9eceab3",
+        "references": 112,
+        "with_title_and_abstract": 107,
+        "unique_titles_with_text": 99,
+        "repeated_title_keys": 4
+      },
+      "development training/dev_train_excl1.ris": {
+        "git_blob": "e4e3b4aa5d3c4b6e590918e9b1d06fd3cf6f8017",
+        "references": 4000,
+        "with_title_and_abstract": 3922,
+        "unique_titles_with_text": 3891,
+        "repeated_title_keys": 16
+      },
+      "development training/dev_train_excl2.ris": {
+        "git_blob": "76bb809ee4ed222759a13968c353c97f9522ee87",
+        "references": 850,
+        "with_title_and_abstract": 832,
+        "unique_titles_with_text": 832,
+        "repeated_title_keys": 0
+      },
+      "development training/dev_train_incl.ris": {
+        "git_blob": "75d4191f714902974f9f13584ee6d449a9266b3b",
+        "references": 298,
+        "with_title_and_abstract": 289,
+        "unique_titles_with_text": 289,
+        "repeated_title_keys": 0
+      },
+      "friends/friends_excl.ris": {
+        "git_blob": "1aa68de81e5806fa083ec71106ee3e37508bf493",
+        "references": 2765,
+        "with_title_and_abstract": 2554,
+        "unique_titles_with_text": 2530,
+        "repeated_title_keys": 16
+      },
+      "friends/friends_incl.ris": {
+        "git_blob": "55f75ebebeffa99ea14528d25b977219cbd87ac9",
+        "references": 97,
+        "with_title_and_abstract": 65,
+        "unique_titles_with_text": 65,
+        "repeated_title_keys": 0
+      },
+      "inclusion/excludeTA1.ris": {
+        "git_blob": "cc34e0b79f0c4540e8250792d5ecee8d20d45f39",
+        "references": 4000,
+        "with_title_and_abstract": 3999,
+        "unique_titles_with_text": 3772,
+        "repeated_title_keys": 105
+      },
+      "inclusion/excludeTA2.ris": {
+        "git_blob": "65b2b4693b3746532143b20a8c179381dff91846",
+        "references": 4000,
+        "with_title_and_abstract": 4000,
+        "unique_titles_with_text": 3764,
+        "repeated_title_keys": 109
+      },
+      "inclusion/excludeTA3.ris": {
+        "git_blob": "8073e0bdfea25119c875b692f9cabffe4fcf3c4b",
+        "references": 4000,
+        "with_title_and_abstract": 3999,
+        "unique_titles_with_text": 3767,
+        "repeated_title_keys": 105
+      },
+      "inclusion/excludeTA4.ris": {
+        "git_blob": "533c20ee1ecc30c12b1f7793b0565efe016f7551",
+        "references": 2094,
+        "with_title_and_abstract": 2092,
+        "unique_titles_with_text": 1974,
+        "repeated_title_keys": 57
+      },
+      "inclusion/excludereviewTA.ris": {
+        "git_blob": "d783c009fcb3524d7eeedb968942a9261bae5cad",
+        "references": 57,
+        "with_title_and_abstract": 57,
+        "unique_titles_with_text": 55,
+        "repeated_title_keys": 1
+      },
+      "inclusion/includeTA.ris": {
+        "git_blob": "5699b583b51f99c27b00d63b0b1d9cdbee2aa36b",
+        "references": 378,
+        "with_title_and_abstract": 375,
+        "unique_titles_with_text": 323,
+        "repeated_title_keys": 24
+      },
+      "school reviews/sch_rev_excl1.ris": {
+        "git_blob": "522d632346ffc9e674f473c9e7ef58168eb81ece",
+        "references": 2150,
+        "with_title_and_abstract": 2137,
+        "unique_titles_with_text": 2100,
+        "repeated_title_keys": 17
+      },
+      "school reviews/sch_rev_excl2.ris": {
+        "git_blob": "f0aa9a6350dcbfa6fb140666f16a1d94aff0b9ab",
+        "references": 4000,
+        "with_title_and_abstract": 3977,
+        "unique_titles_with_text": 3898,
+        "repeated_title_keys": 38
+      },
+      "school reviews/sch_rev_excl3.ris": {
+        "git_blob": "387718dc2a02ce7d6a904f9637bb759a3ee4c8aa",
+        "references": 4000,
+        "with_title_and_abstract": 3945,
+        "unique_titles_with_text": 3870,
+        "repeated_title_keys": 39
+      },
+      "school reviews/sch_rev_excl4.ris": {
+        "git_blob": "e87c410d072ce83212d8f06d412d7630216eae4f",
+        "references": 4000,
+        "with_title_and_abstract": 3979,
+        "unique_titles_with_text": 3897,
+        "repeated_title_keys": 40
+      },
+      "school reviews/sch_rev_incl.ris": {
+        "git_blob": "9c2c3cf6e58bd76e95454f13fe461b709964cfda",
+        "references": 3476,
+        "with_title_and_abstract": 3409,
+        "unique_titles_with_text": 3337,
+        "repeated_title_keys": 36
+      }
+    }
+  }
+}

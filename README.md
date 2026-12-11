@@ -1,3 +1,5 @@
+The [Task 11 paper, study code, and offline replay](t11/README.md) are included on this branch.
+
 # Task 10 reviewer certifier
 
 When two AI reviewers screen the same reports, do they tend to miss the same ones? The certifier uses archived expert screening decisions and paired model votes to report each model’s errors, shared misses, and evidence about practical independence. The replay then checks the source findings on separate review archives.

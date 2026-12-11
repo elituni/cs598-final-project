@@ -1,0 +1,22 @@
+{
+  "scope": "Retrospective replay on four public intervention review exports. Whole reviews were assigned to source, initial target, or iteration target before any target inference.",
+  "source_review": "lpvr",
+  "target_reviews": ["ivm", "raynauds"],
+  "iteration_target": "ssri",
+  "alpha": 0.05,
+  "independence_tolerance": 0.03,
+  "tolerance_rationale": "Illustrative three-percentage-point conditional gap from the proposal. At any Reviewer 1 miss rate it corresponds to at most 0.75 extra joint misses per 100 expert Advances. This research benchmark has not been endorsed by a deployment team.",
+  "rate_limits": {
+    "reviewer2": {"false_exclusion": 0.10, "false_advance": 0.20},
+    "both_drop": {"false_exclusion": 0.05, "false_advance": 0.30}
+  },
+  "rate_limit_rationale": "The proposal's 5% policy false-exclusion benchmark is primary. The Reviewer 2 false-exclusion limit and both false-advance limits are illustrative project benchmarks. None is a deployment authorization.",
+  "exclusion_fraction_benchmark": 0.20,
+  "pair": {
+    "reviewer1": "Qwen3.5-4B Q4_K_M, ba06320255db2dbec194dad738d066be90dabf29, llama.cpp b12377 CPU, stateless native non-thinking K/D argmax",
+    "reviewer2": "GPT-6 Luna, low reasoning, standard Codex allowance, fresh context per packet of up to 8 records",
+    "common_prompt": "Frozen screening instruction and published eligibility criteria for each review",
+    "primary_screening_rule_for_evaluation": "Both reviewers return D"
+  },
+  "iteration_budget": {"expert_advances": 12, "expert_drops": 12, "replicates": 250, "seed": 20261201}
+}

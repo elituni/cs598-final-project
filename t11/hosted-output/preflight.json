@@ -1,0 +1,47 @@
+{
+  "checks": {
+    "A": {
+      "paired_checks": 8,
+      "records_batched": 40,
+      "repeat_disagreements": 0,
+      "single_disagreements": 4
+    },
+    "B": {
+      "paired_checks": 8,
+      "records_batched": 40,
+      "repeat_disagreements": 1,
+      "single_disagreements": 2
+    },
+    "C": {
+      "paired_checks": 8,
+      "records_batched": 40,
+      "repeat_disagreements": 0,
+      "single_disagreements": 0
+    },
+    "D": {
+      "paired_checks": 8,
+      "records_batched": 40,
+      "repeat_disagreements": 0,
+      "single_disagreements": 2
+    }
+  },
+  "development_sha256": "d5bb2cfdafa809a6bb055fe5e1bf41655d1bf5c497b9ba28140085bb4fe7f883",
+  "endpoint_tags": {
+    "A": "darkbloom/fp4",
+    "B": "deepinfra/fp8",
+    "C": "deepinfra/turbo",
+    "D": "deepinfra/fp8"
+  },
+  "forecast_usd": "0.365732525",
+  "runner_sha256": "8b0271df649c01889ca7aea6b26e6b33ae826a7cc725016b72b2e5a9a02f536e",
+  "source_lock_sha256": "fe58e23f7685db58060dfed7aec081a3c8c6e2a070e0b89177794640b4033b9f",
+  "targets_lock_sha256": "9b26bcd6b1569e73db043a5fa16fcf20c26ac5c7909e1fd739055757f726e4ed",
+  "usage_through_preflight": {
+    "billed_responses": 80,
+    "completion_tokens": 304,
+    "cost_usd": "0.008743625",
+    "prompt_tokens": 108189,
+    "reasoning_tokens": 0,
+    "validated_responses": 80
+  }
+}

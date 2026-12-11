@@ -1,0 +1,43 @@
+{
+  "checks": {
+    "A": {
+      "records_scored": 40,
+      "repeat_disagreements": 0,
+      "repeated_records": 8
+    },
+    "B": {
+      "records_scored": 40,
+      "repeat_disagreements": 0,
+      "repeated_records": 8
+    },
+    "C": {
+      "records_scored": 40,
+      "repeat_disagreements": 0,
+      "repeated_records": 8
+    },
+    "D": {
+      "records_scored": 40,
+      "repeat_disagreements": 0,
+      "repeated_records": 8
+    }
+  },
+  "development_sha256": "d5bb2cfdafa809a6bb055fe5e1bf41655d1bf5c497b9ba28140085bb4fe7f883",
+  "endpoint_tags": {
+    "A": "darkbloom/fp4",
+    "B": "deepinfra/fp8",
+    "C": "deepinfra/turbo",
+    "D": "deepinfra/fp8"
+  },
+  "forecast_usd": "0.735942145",
+  "runner_sha256": "e7dab94ad601a73e7b6ca5efe4fb0cfeae32f5517cfe355c1bd62d10b81780a7",
+  "source_lock_sha256": "ed0f2fd0bb4161bd4b87454b9357ab457f685376a34a406d9649befebf6743f6",
+  "targets_lock_sha256": "9b26bcd6b1569e73db043a5fa16fcf20c26ac5c7909e1fd739055757f726e4ed",
+  "usage_through_preflight": {
+    "billed_responses": 240,
+    "completion_tokens": 624,
+    "cost_usd": "0.016408570",
+    "prompt_tokens": 202765,
+    "reasoning_tokens": 0,
+    "validated_responses": 240
+  }
+}

@@ -2,3 +2,7 @@ __pycache__/
 *.py[cod]
 .venv/
 results/
+
+# Local provider credentials
+OPENROUTER_API_KEY
+.env

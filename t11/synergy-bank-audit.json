@@ -1,0 +1,847 @@
+{
+  "candidates": {
+    "Abgaz_2023": {
+      "both_classes_complete": true,
+      "labels_git_blob": "3a1b4f276500b31dc17b204b1d9a8fb914fdd8e3",
+      "missing_abstract_labels": 0,
+      "released_advances": 85,
+      "released_drops": 648
+    },
+    "Adamo_2021": {
+      "both_classes_complete": false,
+      "labels_git_blob": "28df52980aef15e9c7de40e9b8eb7a20ff4c5587",
+      "missing_abstract_labels": 4522,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Ali_2024": {
+      "both_classes_complete": true,
+      "labels_git_blob": "a900104560c14c981dbba35a347f3aec408a7d73",
+      "missing_abstract_labels": 0,
+      "released_advances": 234,
+      "released_drops": 1906
+    },
+    "Alunno_2020": {
+      "both_classes_complete": false,
+      "labels_git_blob": "150d4cad09a10d757a930b4823e9feb123a50171",
+      "missing_abstract_labels": 5868,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Anmarkrud_2021": {
+      "both_classes_complete": true,
+      "labels_git_blob": "ed603ce47a6bef184175e5ec13a6ab208aee6aef",
+      "missing_abstract_labels": 0,
+      "released_advances": 228,
+      "released_drops": 2056
+    },
+    "Aouad_2024": {
+      "both_classes_complete": false,
+      "labels_git_blob": "02890c4b6fb9c68bc6fc85880fef7b479756473c",
+      "missing_abstract_labels": 1009,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Appenzeller-Herzog_2019": {
+      "both_classes_complete": true,
+      "labels_git_blob": "f8df2d6afdeda7ee82f6123cbedd7fa74477c903",
+      "missing_abstract_labels": 0,
+      "released_advances": 146,
+      "released_drops": 2750
+    },
+    "Attai_2022": {
+      "both_classes_complete": false,
+      "labels_git_blob": "9d70488c2a7c610fe6fa148905c4411a670515ac",
+      "missing_abstract_labels": 3798,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Bakker-Jacobs_2022": {
+      "both_classes_complete": true,
+      "labels_git_blob": "c3b9a79286d3a1cdbeee4b02b2579a0a2c207c50",
+      "missing_abstract_labels": 0,
+      "released_advances": 184,
+      "released_drops": 2052
+    },
+    "Bech_2019": {
+      "both_classes_complete": false,
+      "labels_git_blob": "2a921b9e759afbb869df4eb7b2284e1b5e3fc9c9",
+      "missing_abstract_labels": 1633,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Bindoli_2024a": {
+      "both_classes_complete": false,
+      "labels_git_blob": "3578ad5f99aedf385e0b35e7c6f5c8abfe072870",
+      "missing_abstract_labels": 3370,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Bindoli_2024b": {
+      "both_classes_complete": false,
+      "labels_git_blob": "fc35713e79cbfb84090d6a727bf405c46c66b1eb",
+      "missing_abstract_labels": 675,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Boersma-van_Dam_2024": {
+      "both_classes_complete": true,
+      "labels_git_blob": "8503c135486797f52828dba4751a31a85f196ccf",
+      "missing_abstract_labels": 0,
+      "released_advances": 226,
+      "released_drops": 1735
+    },
+    "Bos_2018": {
+      "both_classes_complete": false,
+      "labels_git_blob": "533525b58008a37f5417139c5a121fd6ae808084",
+      "missing_abstract_labels": 5072,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Bosch_2021": {
+      "both_classes_complete": false,
+      "labels_git_blob": "ca208831651ea8e5c70a4ab152ad7987bf116c35",
+      "missing_abstract_labels": 5299,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Bosch_2023": {
+      "both_classes_complete": false,
+      "labels_git_blob": "af6dbfc760dec8cc8992ad6b9f1fb472a69816cd",
+      "missing_abstract_labels": 4372,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Brons_2024": {
+      "both_classes_complete": true,
+      "labels_git_blob": "956d4213774378d6293f8cad96744faf5ced2f39",
+      "missing_abstract_labels": 0,
+      "released_advances": 128,
+      "released_drops": 147
+    },
+    "Brouwer_2019": {
+      "both_classes_complete": false,
+      "labels_git_blob": "4bd803c8aec6f5ab19eeeb1d814d9247a8d4ed6a",
+      "missing_abstract_labels": 40087,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Burska_2023": {
+      "both_classes_complete": true,
+      "labels_git_blob": "fe8361227d4b2e6fef934d8b72886ebe546c5077",
+      "missing_abstract_labels": 0,
+      "released_advances": 362,
+      "released_drops": 8323
+    },
+    "Butink_2023": {
+      "both_classes_complete": true,
+      "labels_git_blob": "9bccacb07bcd3336978d789e1611033162729853",
+      "missing_abstract_labels": 0,
+      "released_advances": 161,
+      "released_drops": 7928
+    },
+    "Chakraborty_2023": {
+      "both_classes_complete": true,
+      "labels_git_blob": "f508212280fa098f00c64a7075bdea74d2b9ce02",
+      "missing_abstract_labels": 0,
+      "released_advances": 200,
+      "released_drops": 10571
+    },
+    "Chou_2003": {
+      "both_classes_complete": true,
+      "labels_git_blob": "d4ee82330a3114a56cf31bac92a5f71856b7baae",
+      "missing_abstract_labels": 0,
+      "released_advances": 47,
+      "released_drops": 1819
+    },
+    "Chueca_2023": {
+      "both_classes_complete": true,
+      "labels_git_blob": "e59bb17d851dc0618ca7eb42dbd2f99e0613e3dd",
+      "missing_abstract_labels": 0,
+      "released_advances": 245,
+      "released_drops": 2518
+    },
+    "Cinquin_2018": {
+      "both_classes_complete": true,
+      "labels_git_blob": "a607c2b88e86410f6a2986a08b8abbba635a7409",
+      "missing_abstract_labels": 0,
+      "released_advances": 83,
+      "released_drops": 825
+    },
+    "Clarinval_2021": {
+      "both_classes_complete": false,
+      "labels_git_blob": "3f8b9aaaa7aaed684f56254250e91f3f2c400401",
+      "missing_abstract_labels": 2126,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Clark_2021": {
+      "both_classes_complete": true,
+      "labels_git_blob": "0d344ad6381b4a305994058a551de48613a81eea",
+      "missing_abstract_labels": 0,
+      "released_advances": 11,
+      "released_drops": 790
+    },
+    "Cozim-Melges_2024": {
+      "both_classes_complete": false,
+      "labels_git_blob": "fb8df425607371c3d661ef686228291c5feec978",
+      "missing_abstract_labels": 1786,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Deckers_2022": {
+      "both_classes_complete": true,
+      "labels_git_blob": "f056a7dcc78425f1a757c1c003ea837eb63b414e",
+      "missing_abstract_labels": 0,
+      "released_advances": 35,
+      "released_drops": 460
+    },
+    "Demirkaya_2015": {
+      "both_classes_complete": false,
+      "labels_git_blob": "42f2131fabb2982c5db1741f54f60f97429d8cbd",
+      "missing_abstract_labels": 1032,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Dolinska_2022": {
+      "both_classes_complete": true,
+      "labels_git_blob": "e3b4d9e46b57a28e9afdafa4cb53bd5f41fb8601",
+      "missing_abstract_labels": 0,
+      "released_advances": 168,
+      "released_drops": 7665
+    },
+    "Donners_2021": {
+      "both_classes_complete": false,
+      "labels_git_blob": "def1ac4b72679435d2f29d5492479cf7f357ab9d",
+      "missing_abstract_labels": 260,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Dornauer_2023": {
+      "both_classes_complete": false,
+      "labels_git_blob": "9953b22fbea10606e158437810eebcfaf6e0f9c3",
+      "missing_abstract_labels": 868,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Eggmann_2023": {
+      "both_classes_complete": false,
+      "labels_git_blob": "be0ed13fbc08a0c39280047895e57d0f88c2c674",
+      "missing_abstract_labels": 828,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Endedijk_2021": {
+      "both_classes_complete": true,
+      "labels_git_blob": "6176e6a804635f26216649dbdf5568dd0a7d17d8",
+      "missing_abstract_labels": 0,
+      "released_advances": 357,
+      "released_drops": 3548
+    },
+    "Erer_2015": {
+      "both_classes_complete": false,
+      "labels_git_blob": "e8da2f5fd2e9c0dfc94d99c8db1b98600e03638b",
+      "missing_abstract_labels": 1249,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Farisogullari_2023": {
+      "both_classes_complete": false,
+      "labels_git_blob": "b4a310beac40e1d19ad038aac935043cb20c8c2f",
+      "missing_abstract_labels": 3268,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Fejza_2023": {
+      "both_classes_complete": false,
+      "labels_git_blob": "e26153067acdad1237e21a8595a774be73dec10b",
+      "missing_abstract_labels": 2506,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Ferreira_2022": {
+      "both_classes_complete": false,
+      "labels_git_blob": "e3387a1848f5b2207c2f9e3097bd53c80ba061a1",
+      "missing_abstract_labels": 866,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Filges_2018": {
+      "both_classes_complete": true,
+      "labels_git_blob": "35ccfd0752143fc576a0b84539283f5e96d09a61",
+      "missing_abstract_labels": 0,
+      "released_advances": 267,
+      "released_drops": 5780
+    },
+    "Filges_2022": {
+      "both_classes_complete": true,
+      "labels_git_blob": "e15f8acd6361a2840292eee96f957771894467fe",
+      "missing_abstract_labels": 0,
+      "released_advances": 439,
+      "released_drops": 4116
+    },
+    "Fong_2021": {
+      "both_classes_complete": true,
+      "labels_git_blob": "8fa410a026299b3d0d401e95e3a29f46ab04c368",
+      "missing_abstract_labels": 0,
+      "released_advances": 196,
+      "released_drops": 1103
+    },
+    "Giesen_2021": {
+      "both_classes_complete": true,
+      "labels_git_blob": "69c6d41433f99c332f925f15b5d845b9f271ccc4",
+      "missing_abstract_labels": 0,
+      "released_advances": 248,
+      "released_drops": 3949
+    },
+    "Greca_2023": {
+      "both_classes_complete": false,
+      "labels_git_blob": "01f0a5c9bdfd01edbd57f127fab0b696d25d92c0",
+      "missing_abstract_labels": 1162,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Hall_2011": {
+      "both_classes_complete": false,
+      "labels_git_blob": "64d26b530135fa05ebe93b9b582cfb72dfa7d6ad",
+      "missing_abstract_labels": 8669,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Hamaker_2022": {
+      "both_classes_complete": false,
+      "labels_git_blob": "4f3502f4e0bbdcf67138f0e1163c3d4289112311",
+      "missing_abstract_labels": 3132,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Hanlon_2022": {
+      "both_classes_complete": true,
+      "labels_git_blob": "53cfd709a9302e6b42f165283c84ad925bc22e1b",
+      "missing_abstract_labels": 0,
+      "released_advances": 38,
+      "released_drops": 168
+    },
+    "Harms_2024": {
+      "both_classes_complete": true,
+      "labels_git_blob": "e4a54196f136bfcbea7be6470562f493c8e6a80d",
+      "missing_abstract_labels": 0,
+      "released_advances": 142,
+      "released_drops": 1406
+    },
+    "Hilfiker_2017": {
+      "both_classes_complete": false,
+      "labels_git_blob": "6fae7a75db2ec137b369ef571a7e3ffc775cf6f9",
+      "missing_abstract_labels": 20483,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Kapuka_2021": {
+      "both_classes_complete": true,
+      "labels_git_blob": "068040d1f76a33d4343bc16a648969784e5f478d",
+      "missing_abstract_labels": 0,
+      "released_advances": 116,
+      "released_drops": 311
+    },
+    "Kerschbaumer_2022": {
+      "both_classes_complete": false,
+      "labels_git_blob": "dfe68eb6a78a75b6131b74f3bd0985ab6276d16a",
+      "missing_abstract_labels": 4544,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Kerschbaumer_2024a": {
+      "both_classes_complete": false,
+      "labels_git_blob": "7fc730026d37ed3f543560b6168e3b2015b75b5b",
+      "missing_abstract_labels": 3241,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Kerschbaumer_2024b": {
+      "both_classes_complete": false,
+      "labels_git_blob": "d8ba2b6964012f8631d963e7cc79c88412d13f9c",
+      "missing_abstract_labels": 1691,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Lauper_2021": {
+      "both_classes_complete": false,
+      "labels_git_blob": "2a5ac29ea051231bf57f355cd266021fab94b30a",
+      "missing_abstract_labels": 9520,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Leenaars_2019": {
+      "both_classes_complete": false,
+      "labels_git_blob": "ebff436de720b022573dd1e3f8e9caf8cc48d2de",
+      "missing_abstract_labels": 5872,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Leenaars_2020": {
+      "both_classes_complete": false,
+      "labels_git_blob": "098a3318dbc92862c48046c3f9becd35f381eb26",
+      "missing_abstract_labels": 7389,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Lewowski_2021": {
+      "both_classes_complete": true,
+      "labels_git_blob": "4a8ee09571e43e8ec89dd992d75dec2d79d191ff",
+      "missing_abstract_labels": 0,
+      "released_advances": 163,
+      "released_drops": 1479
+    },
+    "Low_2023": {
+      "both_classes_complete": false,
+      "labels_git_blob": "28f2d010409584505b6c31c427535ee641d9c5a0",
+      "missing_abstract_labels": 1273,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Maciel_2024": {
+      "both_classes_complete": true,
+      "labels_git_blob": "b9e3e0fb492b9d485ccdaf092c5e77d5e5295111",
+      "missing_abstract_labels": 0,
+      "released_advances": 189,
+      "released_drops": 798
+    },
+    "Marques_2021": {
+      "both_classes_complete": false,
+      "labels_git_blob": "edf6660b5d7b5b0c5d399f4a43e4496e0c69103d",
+      "missing_abstract_labels": 1498,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Meijboom_2021": {
+      "both_classes_complete": false,
+      "labels_git_blob": "af6fabe16da3c777ba621c790561e217b2cc3984",
+      "missing_abstract_labels": 891,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Mejean_2024": {
+      "both_classes_complete": true,
+      "labels_git_blob": "d4abf57d6b1f42cf6c9430e5ae7460161491d846",
+      "missing_abstract_labels": 0,
+      "released_advances": 198,
+      "released_drops": 807
+    },
+    "Menon_2022": {
+      "both_classes_complete": false,
+      "labels_git_blob": "11b0a1aec9c6f8533f50a9e343fbb8f02516abb2",
+      "missing_abstract_labels": 950,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Mohamed_2023": {
+      "both_classes_complete": false,
+      "labels_git_blob": "eeb09d0e8048b385d6c35e8a27a87d6671fe9f17",
+      "missing_abstract_labels": 5539,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Monschau_2025": {
+      "both_classes_complete": true,
+      "labels_git_blob": "1ee6cf017bfa2011f7550ca856c6769a6416ca9d",
+      "missing_abstract_labels": 0,
+      "released_advances": 118,
+      "released_drops": 11110
+    },
+    "Moran_2020": {
+      "both_classes_complete": true,
+      "labels_git_blob": "2d086648885845d55f7f36f6d6b4b0cde1dd1f13",
+      "missing_abstract_labels": 0,
+      "released_advances": 619,
+      "released_drops": 4625
+    },
+    "Moseng_2024": {
+      "both_classes_complete": false,
+      "labels_git_blob": "96e105d77d7cb3e5ad7cd53de3822b366a98ec2b",
+      "missing_abstract_labels": 6508,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Muthu_2020": {
+      "both_classes_complete": false,
+      "labels_git_blob": "8d5a0c8a36883d26fc730fd806cd7e09ebd9b744",
+      "missing_abstract_labels": 2710,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Nobrega-Dos_Santos_2023": {
+      "both_classes_complete": false,
+      "labels_git_blob": "b8a10c7e0be1fec25964a4940ab3674b0febabd5",
+      "missing_abstract_labels": 982,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Noetel_2021": {
+      "both_classes_complete": true,
+      "labels_git_blob": "a262cba76bb86750756d5c705397c24059eba689",
+      "missing_abstract_labels": 0,
+      "released_advances": 68,
+      "released_drops": 1009
+    },
+    "Oliveira_2021": {
+      "both_classes_complete": true,
+      "labels_git_blob": "f1edc9b6719fce69720c458757a8129839ff9c8a",
+      "missing_abstract_labels": 0,
+      "released_advances": 88,
+      "released_drops": 479
+    },
+    "Oud_2018": {
+      "both_classes_complete": false,
+      "labels_git_blob": "5f5fc5c0f7230a00acb83500264d6e738b3027b9",
+      "missing_abstract_labels": 973,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Parodis_2023a": {
+      "both_classes_complete": false,
+      "labels_git_blob": "38f591836a916881f12cbceac573f50c358e252d",
+      "missing_abstract_labels": 9559,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Parodis_2023b": {
+      "both_classes_complete": false,
+      "labels_git_blob": "98488a34f77eb7a2915018bbf8c676ec7153bf94",
+      "missing_abstract_labels": 3923,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Pijls_2017": {
+      "both_classes_complete": false,
+      "labels_git_blob": "7d801088794ba5d0366170e046fb7bf12e5cb5c5",
+      "missing_abstract_labels": 255,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Pijls_2018": {
+      "both_classes_complete": false,
+      "labels_git_blob": "eca2744b3c2767f0403b1bf34f643e309b5ffb66",
+      "missing_abstract_labels": 1004,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Pinos-Cisneros_2023": {
+      "both_classes_complete": false,
+      "labels_git_blob": "1b6dc6bf6c1f64718babf35d0141fc1b17c3a7f9",
+      "missing_abstract_labels": 228,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Quevedo_2023": {
+      "both_classes_complete": true,
+      "labels_git_blob": "23f404a1851f01cc306a619c5687687f2d27a55d",
+      "missing_abstract_labels": 0,
+      "released_advances": 102,
+      "released_drops": 353
+    },
+    "Radjenovic_2013": {
+      "both_classes_complete": false,
+      "labels_git_blob": "001df00173a90e1ebf4d63acbb915310fdcb6898",
+      "missing_abstract_labels": 5845,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Ramiro_2015": {
+      "both_classes_complete": false,
+      "labels_git_blob": "816479beee008f4a0bdc70d7c8d2855962fff078",
+      "missing_abstract_labels": 1055,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Rinne_2021": {
+      "both_classes_complete": false,
+      "labels_git_blob": "48fa2e8232706f8fe54583e2c26bad34cc6f2432",
+      "missing_abstract_labels": 1765,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Roberts_2021": {
+      "both_classes_complete": true,
+      "labels_git_blob": "46998e19e13f7851783fa98398f30ed8f3796016",
+      "missing_abstract_labels": 0,
+      "released_advances": 123,
+      "released_drops": 4181
+    },
+    "Ruggeri_2019": {
+      "both_classes_complete": true,
+      "labels_git_blob": "705f8f65e9c8a8b968e8de24e597f7e5bbe1f8b2",
+      "missing_abstract_labels": 0,
+      "released_advances": 119,
+      "released_drops": 5412
+    },
+    "Sanchez-Acedo_2023": {
+      "both_classes_complete": true,
+      "labels_git_blob": "bb1f014598fdcff31f801be6f0674c7372ff967a",
+      "missing_abstract_labels": 0,
+      "released_advances": 270,
+      "released_drops": 622
+    },
+    "Sanchez-Alvarez_2023": {
+      "both_classes_complete": false,
+      "labels_git_blob": "dac02131d6ced4233e7382ff2c7e50706b9830b0",
+      "missing_abstract_labels": 6133,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Sanchez-Gomez_2024": {
+      "both_classes_complete": true,
+      "labels_git_blob": "7333f2f00caa8005be4104c39c5ca28ad56300f9",
+      "missing_abstract_labels": 0,
+      "released_advances": 476,
+      "released_drops": 666
+    },
+    "Santos_2018": {
+      "both_classes_complete": false,
+      "labels_git_blob": "2c2b753b0542f6fb5fc02264fdfa7d79ea7c8c4c",
+      "missing_abstract_labels": 2885,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Seghers_2022": {
+      "both_classes_complete": false,
+      "labels_git_blob": "0639d583e3ba8f901bd259582edd6cf2652441bf",
+      "missing_abstract_labels": 4522,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Sep_2021": {
+      "both_classes_complete": false,
+      "labels_git_blob": "f6059d96efad78d704cbc4192565a58d8b839af3",
+      "missing_abstract_labels": 268,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Sepriano_2020": {
+      "both_classes_complete": false,
+      "labels_git_blob": "8d995358b58be7d9f778227780d3adea90a33297",
+      "missing_abstract_labels": 3844,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Sepriano_2022": {
+      "both_classes_complete": false,
+      "labels_git_blob": "36e71d0099f5bd29f79125f34384e41d94fbc4d3",
+      "missing_abstract_labels": 2791,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Smid_2019": {
+      "both_classes_complete": false,
+      "labels_git_blob": "ef305861e691cf048d5935de271b466c1e0b8317",
+      "missing_abstract_labels": 2892,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Taschner_2024": {
+      "both_classes_complete": true,
+      "labels_git_blob": "529c6244436203acdc527d1dde150d1d6750e0e3",
+      "missing_abstract_labels": 0,
+      "released_advances": 775,
+      "released_drops": 3053
+    },
+    "Tektonidou_2019": {
+      "both_classes_complete": false,
+      "labels_git_blob": "ce8b47695ae029bb4b55e98b16449f7c287980de",
+      "missing_abstract_labels": 5651,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Theobald_2021": {
+      "both_classes_complete": true,
+      "labels_git_blob": "202e1f6c4a671e05aa0088a91bb9a56a57af975a",
+      "missing_abstract_labels": 0,
+      "released_advances": 184,
+      "released_drops": 167
+    },
+    "Toffalini_2021": {
+      "both_classes_complete": true,
+      "labels_git_blob": "2e9f2148942925c67eea4f0c007baeca880fb1f9",
+      "missing_abstract_labels": 0,
+      "released_advances": 172,
+      "released_drops": 553
+    },
+    "Tumkaya_2018": {
+      "both_classes_complete": true,
+      "labels_git_blob": "e6c34bc562c303d0c359563317f31f296f9174b6",
+      "missing_abstract_labels": 0,
+      "released_advances": 136,
+      "released_drops": 585
+    },
+    "Verdugo-Castro_2022": {
+      "both_classes_complete": false,
+      "labels_git_blob": "49b4e082c4d6bf765befa7a772537e664bdca80d",
+      "missing_abstract_labels": 3310,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Viguie_2020": {
+      "both_classes_complete": true,
+      "labels_git_blob": "54c50f3c42489fa0c7c55e1673c560bce87b2772",
+      "missing_abstract_labels": 0,
+      "released_advances": 518,
+      "released_drops": 5465
+    },
+    "Walker_2018": {
+      "both_classes_complete": true,
+      "labels_git_blob": "b8fe1d72d1bd6321f8fb299251ad0099ac223d36",
+      "missing_abstract_labels": 0,
+      "released_advances": 764,
+      "released_drops": 46367
+    },
+    "Ward_2020": {
+      "both_classes_complete": true,
+      "labels_git_blob": "43293dc2605e24c62c725af68637c76d91e98286",
+      "missing_abstract_labels": 0,
+      "released_advances": 38,
+      "released_drops": 1275
+    },
+    "Wassenaar_2017": {
+      "both_classes_complete": false,
+      "labels_git_blob": "b0cfcd727cd0f79acec8c321005d1f37d3f0b2f3",
+      "missing_abstract_labels": 7548,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Webers_2022": {
+      "both_classes_complete": false,
+      "labels_git_blob": "ef6b8a443b12816dcefbfca38fbb17a62e01e804",
+      "missing_abstract_labels": 15471,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Wijnen_2024": {
+      "both_classes_complete": true,
+      "labels_git_blob": "fd34877085e16f1a30d8a408e25001511c45f55c",
+      "missing_abstract_labels": 0,
+      "released_advances": 64,
+      "released_drops": 743
+    },
+    "Williamson_2023": {
+      "both_classes_complete": false,
+      "labels_git_blob": "684c6ad5a1e9dd35d0ecef8ad4121e37f87f324f",
+      "missing_abstract_labels": 832,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Wolters_2018": {
+      "both_classes_complete": false,
+      "labels_git_blob": "5d87f9e6e6a768204ddad0511d48e3d889b54670",
+      "missing_abstract_labels": 4436,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "Xu_2022": {
+      "both_classes_complete": true,
+      "labels_git_blob": "9715f36b0f435138b8f9d437662bfe87ffd2e1c7",
+      "missing_abstract_labels": 0,
+      "released_advances": 279,
+      "released_drops": 2886
+    },
+    "Zakeri-Nasrabadi_2023a": {
+      "both_classes_complete": true,
+      "labels_git_blob": "c049aab5e9fb71e759e30354d9abb5f401687247",
+      "missing_abstract_labels": 0,
+      "released_advances": 383,
+      "released_drops": 1818
+    },
+    "Zakeri-Nasrabadi_2023b": {
+      "both_classes_complete": true,
+      "labels_git_blob": "bb354354abec820aa2fbca805db7411729e4ca1c",
+      "missing_abstract_labels": 0,
+      "released_advances": 556,
+      "released_drops": 8212
+    },
+    "Zanframundo_2022": {
+      "both_classes_complete": true,
+      "labels_git_blob": "4454626b8067a5439b3c06533a82095fbdce41c2",
+      "missing_abstract_labels": 0,
+      "released_advances": 400,
+      "released_drops": 3322
+    },
+    "Zinsser_2022": {
+      "both_classes_complete": true,
+      "labels_git_blob": "5f3a63722d79891c037c9567b6c3b7793c5abcae",
+      "missing_abstract_labels": 0,
+      "released_advances": 90,
+      "released_drops": 378
+    },
+    "de_Matteis_2024a": {
+      "both_classes_complete": false,
+      "labels_git_blob": "538a9294a577b3b5e1695d754a3f3abb9c6fbd61",
+      "missing_abstract_labels": 302,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "de_Matteis_2024b": {
+      "both_classes_complete": false,
+      "labels_git_blob": "ef1674f127e074860282f4a83a8adecf545526c0",
+      "missing_abstract_labels": 866,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "van_Ballegooijen_2024": {
+      "both_classes_complete": true,
+      "labels_git_blob": "88ee3918a61ab447048aeb6fd25dc123ab7a433d",
+      "missing_abstract_labels": 0,
+      "released_advances": 684,
+      "released_drops": 8120
+    },
+    "van_Dis_2019": {
+      "both_classes_complete": true,
+      "labels_git_blob": "c592a8bdc9de02dd61b0b5ef61b90c536b9bcc4c",
+      "missing_abstract_labels": 0,
+      "released_advances": 689,
+      "released_drops": 9194
+    },
+    "van_Heugten_Breurkes_2022": {
+      "both_classes_complete": false,
+      "labels_git_blob": "1d0d37707630d0b3495dbaf5debce9f9461252b5",
+      "missing_abstract_labels": 1414,
+      "released_advances": 0,
+      "released_drops": 0
+    },
+    "van_Hoorn_2020": {
+      "both_classes_complete": true,
+      "labels_git_blob": "2dbe82874ad951b7d882e55cb406145d772d36cf",
+      "missing_abstract_labels": 0,
+      "released_advances": 351,
+      "released_drops": 3117
+    },
+    "van_de_Schoot_2025": {
+      "both_classes_complete": true,
+      "labels_git_blob": "ffd0f91bb9e43aa33d9f28e2b6c9bef1e2248b83",
+      "missing_abstract_labels": 0,
+      "released_advances": 568,
+      "released_drops": 14196
+    },
+    "van_der_Valk_2021": {
+      "both_classes_complete": true,
+      "labels_git_blob": "164840a936b0c0a0f530c515ac56b1cb95da4608",
+      "missing_abstract_labels": 0,
+      "released_advances": 304,
+      "released_drops": 470
+    },
+    "van_der_Waal_2022": {
+      "both_classes_complete": false,
+      "labels_git_blob": "eacc0ed20023d68eb09547d7ad0180f669a2b839",
+      "missing_abstract_labels": 2148,
+      "released_advances": 0,
+      "released_drops": 0
+    }
+  },
+  "complete_first_stage_label_entries": 54,
+  "largest_released_advance_count": {
+    "count": 775,
+    "entry": "Taschner_2024"
+  },
+  "release": "d6c46f32bd0e325a64eafa9da6dd3bdb9db5579f",
+  "released_advances_in_complete_entries": 13834,
+  "repository": "https://github.com/asreview/synergy-dataset",
+  "review_entries": 119,
+  "scope": "Upper bounds before verifying stage provenance, permitted text, intervention eligibility, family grouping, and prior use."
+}

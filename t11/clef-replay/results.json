@@ -1,0 +1,2609 @@
+{
+  "comparisons": {
+    "matched_multi": [
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dsflash",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dsflash",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dsflash",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dsflash",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dsflash",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dsflash",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dsflash",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dsflash",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dsflash",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dsflash",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dsflash",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dsflash",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dspro",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dspro",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dspro",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dspro",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dspro",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dspro",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dspro",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dspro",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dspro",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dspro",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dspro",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-dspro",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gptluna",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gptluna",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gptluna",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gptluna",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gptluna",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gptluna",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gptluna",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gptluna",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gptluna",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gptluna",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gptluna",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apihaiku-gptluna",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dsflash",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dsflash",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dsflash",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dsflash",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dsflash",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dsflash",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dsflash",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dsflash",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dsflash",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dsflash",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dsflash",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dsflash",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dspro",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dspro",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dspro",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dspro",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dspro",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dspro",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dspro",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dspro",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dspro",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dspro",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dspro",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-dspro",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gptluna",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gptluna",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gptluna",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gptluna",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gptluna",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gptluna",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gptluna",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gptluna",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gptluna",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gptluna",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gptluna",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "apisonnet-gptluna",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "gflashlite-gptluna",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "gflashlite-gptluna",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "gflashlite-gptluna",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "gflashlite-gptluna",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "gflashlite-gptluna",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "gflashlite-gptluna",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "gflashlite-gptluna",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "gflashlite-gptluna",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "gflashlite-gptluna",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "gflashlite-gptluna",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "gflashlite-gptluna",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "gflashlite-gptluna",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "abstain"
+      }
+    ],
+    "single": [
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "reject",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "reject",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "reject",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "reject",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "reject",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "reject",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "reject",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "reject",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "reject",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "reject",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "reject",
+        "target": "CD010864",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apihaiku-apisonnet",
+        "source_action": "reject",
+        "target": "CD012347",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dsflash",
+        "source_action": "admit",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dsflash",
+        "source_action": "admit",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dsflash",
+        "source_action": "admit",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dsflash",
+        "source_action": "admit",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dsflash",
+        "source_action": "admit",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dsflash",
+        "source_action": "admit",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dsflash",
+        "source_action": "admit",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dsflash",
+        "source_action": "admit",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dsflash",
+        "source_action": "admit",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dsflash",
+        "source_action": "admit",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dsflash",
+        "source_action": "admit",
+        "target": "CD010864",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_admit",
+        "pair": "apihaiku-dsflash",
+        "source_action": "admit",
+        "target": "CD012347",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dspro",
+        "source_action": "admit",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_admit",
+        "pair": "apihaiku-dspro",
+        "source_action": "admit",
+        "target": "CD007431",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dspro",
+        "source_action": "admit",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dspro",
+        "source_action": "admit",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dspro",
+        "source_action": "admit",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dspro",
+        "source_action": "admit",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_admit",
+        "pair": "apihaiku-dspro",
+        "source_action": "admit",
+        "target": "CD009372",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dspro",
+        "source_action": "admit",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dspro",
+        "source_action": "admit",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dspro",
+        "source_action": "admit",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_admit",
+        "pair": "apihaiku-dspro",
+        "source_action": "admit",
+        "target": "CD010864",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-dspro",
+        "source_action": "admit",
+        "target": "CD012347",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "reject",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "reject",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_reject",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "reject",
+        "target": "CD007867",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "false_reject",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "reject",
+        "target": "CD008170",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "reject",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_reject",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "reject",
+        "target": "CD009135",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "reject",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_reject",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "reject",
+        "target": "CD009642",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "reject",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_reject",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "reject",
+        "target": "CD010753",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "false_reject",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "reject",
+        "target": "CD010864",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "false_reject",
+        "pair": "apihaiku-gflashlite",
+        "source_action": "reject",
+        "target": "CD012347",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-gptluna",
+        "source_action": "admit",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-gptluna",
+        "source_action": "admit",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-gptluna",
+        "source_action": "admit",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-gptluna",
+        "source_action": "admit",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-gptluna",
+        "source_action": "admit",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-gptluna",
+        "source_action": "admit",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-gptluna",
+        "source_action": "admit",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-gptluna",
+        "source_action": "admit",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-gptluna",
+        "source_action": "admit",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-gptluna",
+        "source_action": "admit",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_admit",
+        "pair": "apihaiku-gptluna",
+        "source_action": "admit",
+        "target": "CD010864",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apihaiku-gptluna",
+        "source_action": "admit",
+        "target": "CD012347",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dsflash",
+        "source_action": "admit",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dsflash",
+        "source_action": "admit",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dsflash",
+        "source_action": "admit",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dsflash",
+        "source_action": "admit",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dsflash",
+        "source_action": "admit",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dsflash",
+        "source_action": "admit",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dsflash",
+        "source_action": "admit",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dsflash",
+        "source_action": "admit",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dsflash",
+        "source_action": "admit",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dsflash",
+        "source_action": "admit",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dsflash",
+        "source_action": "admit",
+        "target": "CD010864",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_admit",
+        "pair": "apisonnet-dsflash",
+        "source_action": "admit",
+        "target": "CD012347",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dspro",
+        "source_action": "admit",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_admit",
+        "pair": "apisonnet-dspro",
+        "source_action": "admit",
+        "target": "CD007431",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dspro",
+        "source_action": "admit",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dspro",
+        "source_action": "admit",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dspro",
+        "source_action": "admit",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dspro",
+        "source_action": "admit",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_admit",
+        "pair": "apisonnet-dspro",
+        "source_action": "admit",
+        "target": "CD009372",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dspro",
+        "source_action": "admit",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dspro",
+        "source_action": "admit",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dspro",
+        "source_action": "admit",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_admit",
+        "pair": "apisonnet-dspro",
+        "source_action": "admit",
+        "target": "CD010864",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-dspro",
+        "source_action": "admit",
+        "target": "CD012347",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "reject",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "reject",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_reject",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "reject",
+        "target": "CD007867",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "false_reject",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "reject",
+        "target": "CD008170",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "reject",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_reject",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "reject",
+        "target": "CD009135",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "reject",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_reject",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "reject",
+        "target": "CD009642",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "correct_reject",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "reject",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_reject",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "reject",
+        "target": "CD010753",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "false_reject",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "reject",
+        "target": "CD010864",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "false_reject",
+        "pair": "apisonnet-gflashlite",
+        "source_action": "reject",
+        "target": "CD012347",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-gptluna",
+        "source_action": "admit",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-gptluna",
+        "source_action": "admit",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-gptluna",
+        "source_action": "admit",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-gptluna",
+        "source_action": "admit",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-gptluna",
+        "source_action": "admit",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-gptluna",
+        "source_action": "admit",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-gptluna",
+        "source_action": "admit",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-gptluna",
+        "source_action": "admit",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-gptluna",
+        "source_action": "admit",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-gptluna",
+        "source_action": "admit",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-gptluna",
+        "source_action": "admit",
+        "target": "CD010864",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "apisonnet-gptluna",
+        "source_action": "admit",
+        "target": "CD012347",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-dspro",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gflashlite",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dsflash-gptluna",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gflashlite",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "admit"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD007431",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD007867",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD008170",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD009135",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD009372",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD009642",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD010753",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD010864",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "pair": "dspro-gptluna",
+        "source_action": "abstain",
+        "target": "CD012347",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "gflashlite-gptluna",
+        "source_action": "admit",
+        "target": "CD006468",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "gflashlite-gptluna",
+        "source_action": "admit",
+        "target": "CD007431",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "target_unresolved",
+        "pair": "gflashlite-gptluna",
+        "source_action": "admit",
+        "target": "CD007867",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "target_unresolved",
+        "pair": "gflashlite-gptluna",
+        "source_action": "admit",
+        "target": "CD008170",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "gflashlite-gptluna",
+        "source_action": "admit",
+        "target": "CD009069",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "target_unresolved",
+        "pair": "gflashlite-gptluna",
+        "source_action": "admit",
+        "target": "CD009135",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "gflashlite-gptluna",
+        "source_action": "admit",
+        "target": "CD009372",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "target_unresolved",
+        "pair": "gflashlite-gptluna",
+        "source_action": "admit",
+        "target": "CD009642",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "false_admit",
+        "pair": "gflashlite-gptluna",
+        "source_action": "admit",
+        "target": "CD009647",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "target_unresolved",
+        "pair": "gflashlite-gptluna",
+        "source_action": "admit",
+        "target": "CD010753",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "target_unresolved",
+        "pair": "gflashlite-gptluna",
+        "source_action": "admit",
+        "target": "CD010864",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "target_unresolved",
+        "pair": "gflashlite-gptluna",
+        "source_action": "admit",
+        "target": "CD012347",
+        "target_action": "abstain"
+      }
+    ]
+  },
+  "matched_minus_single_correct_decisive_share": -0.17222222222222222,
+  "models": [
+    "apihaiku",
+    "apisonnet",
+    "dsflash",
+    "dspro",
+    "gflashlite",
+    "gptluna"
+  ],
+  "scope": "Historical six-model replay on balanced, reconstructed CLEF subsets. Rates apply to the released records. Held-out reviews were not random draws from a clinical bank.",
+  "stage": "replication2_clef",
+  "summary": {
+    "matched_multi": {
+      "correct_decisive_share": 0.0,
+      "counts": {
+        "correct_admit": 0,
+        "correct_reject": 0,
+        "false_admit": 0,
+        "false_reject": 0,
+        "source_abstention": 180,
+        "target_unresolved": 0
+      },
+      "denominator": 180,
+      "false_admit_among_resolved_admissions": null,
+      "false_admit_share": 0.0,
+      "false_reject_among_resolved_rejections": null,
+      "false_reject_share": 0.0,
+      "resolvable_targets": 164,
+      "source_target_table": {
+        "abstain": {
+          "abstain": 16,
+          "admit": 39,
+          "reject": 125
+        },
+        "admit": {
+          "abstain": 0,
+          "admit": 0,
+          "reject": 0
+        },
+        "reject": {
+          "abstain": 0,
+          "admit": 0,
+          "reject": 0
+        }
+      }
+    },
+    "single": {
+      "correct_decisive_share": 0.17222222222222222,
+      "counts": {
+        "correct_admit": 9,
+        "correct_reject": 22,
+        "false_admit": 68,
+        "false_reject": 14,
+        "source_abstention": 60,
+        "target_unresolved": 7
+      },
+      "denominator": 180,
+      "false_admit_among_resolved_admissions": 0.8831168831168831,
+      "false_admit_share": 0.37777777777777777,
+      "false_reject_among_resolved_rejections": 0.3888888888888889,
+      "false_reject_share": 0.07777777777777778,
+      "resolvable_targets": 164,
+      "source_target_table": {
+        "abstain": {
+          "abstain": 9,
+          "admit": 16,
+          "reject": 35
+        },
+        "admit": {
+          "abstain": 7,
+          "admit": 9,
+          "reject": 68
+        },
+        "reject": {
+          "abstain": 0,
+          "admit": 14,
+          "reject": 22
+        }
+      }
+    }
+  }
+}

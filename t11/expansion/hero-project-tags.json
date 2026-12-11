@@ -1,0 +1,3601 @@
+{
+  "projects_seen_in_catalog": 209,
+  "unavailable_catalog_pages": [],
+  "retrieval": {
+    "read": 201,
+    "unavailable": 8
+  },
+  "with_explicit_first_stage_tags": 50,
+  "with_hierarchical_split_candidate": 4,
+  "scope": "Registry project counts and visible tag hierarchy only. Neither original label coverage nor scientific family independence, permissions, or clinical scope is established.",
+  "projects": {
+    "2611": {
+      "category": "PFAS",
+      "title": "5:3 acid",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2615": {
+      "category": "PFAS",
+      "title": "6:2/8:2 diPAP",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2612": {
+      "category": "PFAS",
+      "title": "6:2 diPAP",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "4737": {
+      "category": "PFAS",
+      "title": "6:2 Fluorotelomer sulfonic acid",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2613": {
+      "category": "PFAS",
+      "title": "6:2 monoPAP",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2617": {
+      "category": "PFAS",
+      "title": "8:2 diPAP",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2618": {
+      "category": "PFAS",
+      "title": "8:2 monoPAP",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2877": {
+      "category": "PFAS",
+      "title": "Additional PFAS (formerly XAgency)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2620": {
+      "category": "PFAS",
+      "title": "ADONA",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "3595": {
+      "category": "Other",
+      "title": "Alaska Waste and Health Impacts",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "3585": {
+      "category": "OPPT REs",
+      "title": "All TSCA Risk Evaluations - Draft & Final",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "36": {
+      "category": "IRIS",
+      "title": "Ammonia",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2358": {
+      "category": "IRIS",
+      "title": "Ammonia, Oral - Problem Formulation",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2713": {
+      "category": "IRIS",
+      "title": "tert-Amyl ethyl ether (TAEE)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2712": {
+      "category": "IRIS",
+      "title": "tert-Amyl methyl ether (TAME)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2489": {
+      "category": "IRIS",
+      "title": "Arsenic (Inorganic)",
+      "first_stage_tags": [
+        {
+          "name": "Title/Abstract screening",
+          "count": 2387,
+          "parent": "7761",
+          "kind": "title_abstract",
+          "id": "7762"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Excluded/Not relevant",
+          "count": 1175,
+          "parent": "7745",
+          "kind": "excluded",
+          "id": "7759"
+        },
+        {
+          "name": "Excluded/Not relevant",
+          "count": 3364,
+          "parent": "7746",
+          "kind": "excluded",
+          "id": "7761"
+        },
+        {
+          "name": "Title/Abstract screening",
+          "count": 2387,
+          "parent": "7761",
+          "kind": "title_abstract",
+          "id": "7762"
+        },
+        {
+          "name": "Excluded/Not relevant",
+          "count": 2663,
+          "parent": "7747",
+          "kind": "excluded",
+          "id": "7765"
+        }
+      ]
+    },
+    "2376": {
+      "category": "IRIS",
+      "title": "Arsenic MOA",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "3. Excluded",
+          "count": 2475,
+          "parent": null,
+          "kind": "excluded",
+          "id": "7549"
+        }
+      ]
+    },
+    "2377": {
+      "category": "IRIS",
+      "title": "Arsenic Susceptibility",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "2. Excluded",
+          "count": 2970,
+          "parent": null,
+          "kind": "excluded",
+          "id": "7558"
+        }
+      ]
+    },
+    "42": {
+      "category": "IRIS",
+      "title": "Asbestos",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "4775": {
+      "category": "Other",
+      "title": "Atrazine SAP 2023",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2207": {
+      "category": "IRIS",
+      "title": "BBP (Butyl benzyl phthalate)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Excluded: No Primary Data on Health Effects",
+          "count": 918,
+          "parent": null,
+          "kind": "excluded",
+          "id": "4462"
+        }
+      ]
+    },
+    "1836": {
+      "category": "IRIS",
+      "title": "Benzo(a)pyrene (BaP)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "299": {
+      "category": "IRIS",
+      "title": "Biphenyl",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Excluded References",
+          "count": 129,
+          "parent": null,
+          "kind": "excluded",
+          "id": "1958"
+        }
+      ]
+    },
+    "1542": {
+      "category": "IRIS",
+      "title": "n-Butanol",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Excluded (not pertinent)",
+          "count": 5024,
+          "parent": null,
+          "kind": "excluded",
+          "id": "2495"
+        }
+      ]
+    },
+    "1543": {
+      "category": "IRIS",
+      "title": "tert-Butanol",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Excluded/ Not on Topic",
+          "count": 2933,
+          "parent": null,
+          "kind": "excluded",
+          "id": "2906"
+        }
+      ]
+    },
+    "2673": {
+      "category": "IRIS",
+      "title": "Chloroform 2018 Update",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2970": {
+      "category": "IRIS",
+      "title": "Chloroform Combined (current)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "290": {
+      "category": "IRIS",
+      "title": "Chloroprene",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "3620": {
+      "category": "IRIS",
+      "title": "Chloroprene Request for Correction (RFC #21005 - 2021)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2233": {
+      "category": "IRIS",
+      "title": "Chromium VI",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "1478": {
+      "category": "IRIS",
+      "title": "Cobalt",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Exclude",
+          "count": 4244,
+          "parent": "41778",
+          "kind": "excluded",
+          "id": "41783"
+        },
+        {
+          "name": "Unable to obtain full-text",
+          "count": 5,
+          "parent": "41783",
+          "kind": "full_text",
+          "id": "41784"
+        },
+        {
+          "name": "Include",
+          "count": 19,
+          "parent": "41778",
+          "kind": "included",
+          "id": "41780"
+        }
+      ]
+    },
+    "1647": {
+      "category": "IRIS",
+      "title": "DCM (Dichloromethane) (Final, 2011)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2727": {
+      "category": "IRIS",
+      "title": "1,2-Dibromo-3-chloropropane",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2206": {
+      "category": "IRIS",
+      "title": "Dibutyl Phthalate (DBP)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Excluded: No Primary Data on Health Effects",
+          "count": 2135,
+          "parent": null,
+          "kind": "excluded",
+          "id": "3680"
+        }
+      ]
+    },
+    "2734": {
+      "category": "OPPT",
+      "title": "Dibutyl sebacate",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Full-text Review",
+          "count": 82,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17012"
+        }
+      ]
+    },
+    "1097": {
+      "category": "IRIS",
+      "title": "Diethyl phthalate (DEP)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Excluded: No Primary Data on Health Effects",
+          "count": 2245,
+          "parent": null,
+          "kind": "excluded",
+          "id": "3117"
+        },
+        {
+          "name": "Excluded from hazard evaluation",
+          "count": 41,
+          "parent": "3711",
+          "kind": "excluded",
+          "id": "12072"
+        }
+      ]
+    },
+    "2320": {
+      "category": "IRIS",
+      "title": "Diisobutyl Phthalate (DIBP)  Final",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Excluded from hazard evaluation",
+          "count": 15,
+          "parent": "4976",
+          "kind": "excluded",
+          "id": "8308"
+        }
+      ]
+    },
+    "2247": {
+      "category": "IRIS",
+      "title": "Diisononyl Phthalate (DINP)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Excluded: No Primary Data on Health Effects",
+          "count": 540,
+          "parent": null,
+          "kind": "excluded",
+          "id": "3713"
+        }
+      ]
+    },
+    "3591": {
+      "category": "PPRTV",
+      "title": "1,3-Dinitrobenzene 2021",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "61": {
+      "category": "IRIS",
+      "title": "1,4-Dioxane - with inhalation update",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "78": {
+      "category": "IRIS",
+      "title": "Dioxin (2012 Project Page for Final Report)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "4873": {
+      "category": "STPC",
+      "title": "Dioxin TEF (2024 Project Page)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2944": {
+      "category": "Other",
+      "title": "EPA MPPD",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "1376": {
+      "category": "IRIS",
+      "title": "ETBE",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Excluded / Not on Topic",
+          "count": 755,
+          "parent": null,
+          "kind": "excluded",
+          "id": "2829"
+        }
+      ]
+    },
+    "59": {
+      "category": "IRIS",
+      "title": "Ethylbenzene",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2875": {
+      "category": "PFAS",
+      "title": "Expanded PFAS SEM (formerly PFAS 430)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "1854": {
+      "category": "Other",
+      "title": "Exposure Factors Handbook (Post 2011)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "3043": {
+      "category": "Other",
+      "title": "Exposure Manuscripts",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2760": {
+      "category": "OPPT",
+      "title": "Fatty Alcohols",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Full-text Review",
+          "count": 217,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17389"
+        }
+      ]
+    },
+    "31": {
+      "category": "IRIS",
+      "title": "Formaldehyde [archived]",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2621": {
+      "category": "PFAS",
+      "title": "FtOH 6:2",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2622": {
+      "category": "PFAS",
+      "title": "FtOH 8:2",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2625": {
+      "category": "PFAS",
+      "title": "FtS 8:2",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2627": {
+      "category": "OW - HHRAB",
+      "title": "GenX Chemicals (CASRN 13252-13-6 and CASRN 62037-80-3)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2761": {
+      "category": "OPPT",
+      "title": "Gluconates",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Full-text Review",
+          "count": 246,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17414"
+        }
+      ]
+    },
+    "2763": {
+      "category": "OPPT",
+      "title": "Glycols",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Full-text Review",
+          "count": 139,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17464"
+        }
+      ]
+    },
+    "3047": {
+      "category": "Other",
+      "title": "Harmful Algal Blooms- Health Effects",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "1723": {
+      "category": "IRIS",
+      "title": "Hexabromocyclododecane (HBCD)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "429": {
+      "category": "IRIS",
+      "title": "Hexachloroethane (HCE) (Final, 2011)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2710": {
+      "category": "OPPT",
+      "title": "1,2-Hexanediol",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Full-text Review",
+          "count": 42,
+          "parent": null,
+          "kind": "full_text",
+          "id": "16354"
+        }
+      ]
+    },
+    "3068": {
+      "category": "Other",
+      "title": "Hypoxia Task Force literature reviews",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2211": {
+      "category": "IRIS",
+      "title": "Inorganic Arsenic (7440-38-2) [Final 2025]",
+      "first_stage_tags": [
+        {
+          "name": "2.5 Update 2015-2019: Title & Abstract Screening",
+          "count": 8855,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "19086"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "2.5 Update 2015-2019: Title & Abstract Screening",
+          "count": 8855,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "19086"
+        },
+        {
+          "name": "2.5 Update 2015-2019: Full Text Screening Results",
+          "count": 154,
+          "parent": null,
+          "kind": "full_text",
+          "id": "19070"
+        }
+      ]
+    },
+    "2697": {
+      "category": "IRIS",
+      "title": "Inorganic Mercury Salts (2)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "4051": {
+      "category": "IRIS",
+      "title": "IRIS Formaldehyde (Inhalation) [Final 2024]",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "11": {
+      "category": "NAAQS",
+      "title": "ISA-CO (2010 Final Project Page)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "1678": {
+      "category": "NAAQS",
+      "title": "ISA-Lead (2013 Final Project Page)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "4081": {
+      "category": "NAAQS",
+      "title": "ISA - Lead (2024 Final Project Page)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Included in External Review Draft",
+          "count": 2847,
+          "parent": null,
+          "kind": "included",
+          "id": "36013"
+        },
+        {
+          "name": "Included in Final Draft",
+          "count": 2898,
+          "parent": null,
+          "kind": "included",
+          "id": "44284"
+        }
+      ]
+    },
+    "1853": {
+      "category": "NAAQS",
+      "title": "ISA-NOx (2016)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "4866": {
+      "category": "NAAQS",
+      "title": "ISA- NOx 2024",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2348": {
+      "category": "NAAQS",
+      "title": "ISA NOxSOxPM Ecology (2018)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2965": {
+      "category": "NAAQS",
+      "title": "ISA NOxSOxPM Ecology (2020- Final Project Page)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "1628": {
+      "category": "NAAQS",
+      "title": "ISA-Ozone (2013 Final Project Page)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2737": {
+      "category": "NAAQS",
+      "title": "ISA-Ozone (2020 Final Project Page)",
+      "first_stage_tags": [
+        {
+          "name": "Title-Abstract Screening (SWIFT-AS) - Included",
+          "count": 4551,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "19125"
+        },
+        {
+          "name": "Title-Abstract Screening (SWIFT-AS) - Included",
+          "count": 4551,
+          "parent": "19125",
+          "kind": "title_abstract",
+          "id": "19126"
+        },
+        {
+          "name": "Title-Abstract Screening (SWIFT-AS) - Excluded",
+          "count": 27358,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "19127"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Literature Search - Included",
+          "count": 31909,
+          "parent": null,
+          "kind": "included",
+          "id": "19134"
+        },
+        {
+          "name": "Literature Search - Excluded",
+          "count": 16639,
+          "parent": null,
+          "kind": "excluded",
+          "id": "19143"
+        },
+        {
+          "name": "Keyword Search Excluded",
+          "count": 16639,
+          "parent": "19143",
+          "kind": "excluded",
+          "id": "19144"
+        },
+        {
+          "name": "Title-Abstract Screening (SWIFT-AS) - Included",
+          "count": 4551,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "19125"
+        },
+        {
+          "name": "Title-Abstract Screening (SWIFT-AS) - Included",
+          "count": 4551,
+          "parent": "19125",
+          "kind": "title_abstract",
+          "id": "19126"
+        },
+        {
+          "name": "Title-Abstract Screening (SWIFT-AS) - Excluded",
+          "count": 27358,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "19127"
+        },
+        {
+          "name": "Manually Excluded",
+          "count": 7828,
+          "parent": "19127",
+          "kind": "excluded",
+          "id": "20477"
+        },
+        {
+          "name": "SWIFT-AS Excluded",
+          "count": 19531,
+          "parent": "19127",
+          "kind": "excluded",
+          "id": "20416"
+        },
+        {
+          "name": "Full-Text Screening Included",
+          "count": 1711,
+          "parent": null,
+          "kind": "full_text",
+          "id": "19129"
+        },
+        {
+          "name": "Full-Text Screening Included",
+          "count": 880,
+          "parent": "19129",
+          "kind": "full_text",
+          "id": "19130"
+        },
+        {
+          "name": "Full-Text Screening Excluded",
+          "count": 3678,
+          "parent": null,
+          "kind": "full_text",
+          "id": "19132"
+        },
+        {
+          "name": "Full-Text Screening Excluded",
+          "count": 3671,
+          "parent": "19132",
+          "kind": "full_text",
+          "id": "19133"
+        },
+        {
+          "name": "Excluded - Location",
+          "count": 115,
+          "parent": "19132",
+          "kind": "excluded",
+          "id": "22084"
+        },
+        {
+          "name": "Included in ISA First Draft",
+          "count": 1682,
+          "parent": null,
+          "kind": "included",
+          "id": "19090"
+        },
+        {
+          "name": "Included in ISA Final Draft",
+          "count": 1708,
+          "parent": null,
+          "kind": "included",
+          "id": "24487"
+        }
+      ]
+    },
+    "15": {
+      "category": "NAAQS",
+      "title": "ISA-PM (2009 Final Project Page)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2498": {
+      "category": "NAAQS",
+      "title": "ISA-PM (2019)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "3608": {
+      "category": "NAAQS",
+      "title": "ISA – PM Supplement (2022)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "16": {
+      "category": "NAAQS",
+      "title": "ISA-SOx",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "3611": {
+      "category": "Other",
+      "title": "Justice, Equity, Diversity, and Inclusion (JEDI) Resources",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Inclusion",
+          "count": 150,
+          "parent": null,
+          "kind": "included",
+          "id": "43522"
+        }
+      ]
+    },
+    "3045": {
+      "category": "NAAQS",
+      "title": "Lead Antisocial Behavior",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "1562": {
+      "category": "IRIS",
+      "title": "Libby Amphibole Asbestos (Draft, 2011)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "4960": {
+      "category": "Other",
+      "title": "Libby Amphibole Asbestos Literature Review (2026)",
+      "first_stage_tags": [
+        {
+          "name": "Excluded at Title/Abstract screen",
+          "count": 236,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "47475"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Selected for Full Text",
+          "count": 27,
+          "parent": null,
+          "kind": "full_text",
+          "id": "47470"
+        },
+        {
+          "name": "Included PECO relevant",
+          "count": 25,
+          "parent": "47470",
+          "kind": "included",
+          "id": "47462"
+        },
+        {
+          "name": "Excluded not PECO",
+          "count": 2,
+          "parent": "47470",
+          "kind": "excluded",
+          "id": "47474"
+        },
+        {
+          "name": "Excluded at Title/Abstract screen",
+          "count": 236,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "47475"
+        },
+        {
+          "name": "Excluded from screening (cited in EPA 2014 - LAA Tox Rev)",
+          "count": 70,
+          "parent": null,
+          "kind": "excluded",
+          "id": "47481"
+        }
+      ]
+    },
+    "4767": {
+      "category": "NAAQS",
+      "title": "LitSearch-NOx (2024)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "3055": {
+      "category": "NAAQS",
+      "title": "Litsearch – PM ISA Supplement 2021",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2759": {
+      "category": "OPPT",
+      "title": "Malonates",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Full-text Review",
+          "count": 104,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17364"
+        }
+      ]
+    },
+    "18": {
+      "category": "IRIS",
+      "title": "Methanol (Non-Cancer)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2732": {
+      "category": "OPPT",
+      "title": "3-Methoxybutyl acetate",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Full-text Review",
+          "count": 41,
+          "parent": null,
+          "kind": "full_text",
+          "id": "16911"
+        }
+      ]
+    },
+    "2589": {
+      "category": "IRIS",
+      "title": "Methylmercury",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2738": {
+      "category": "IRIS",
+      "title": "Molybdenum",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2190": {
+      "category": "Other",
+      "title": "Mouse Lung Tumor Workshop 2014",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2306": {
+      "category": "Other",
+      "title": "MSA-Multipollutant Exposure Metric Review",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Excluded from Lit Search",
+          "count": 81,
+          "parent": null,
+          "kind": "excluded",
+          "id": "4634"
+        }
+      ]
+    },
+    "2811": {
+      "category": "PFAS",
+      "title": "Nafion",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "1639": {
+      "category": "Other",
+      "title": "Nanoscale Carbon",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "1457": {
+      "category": "Other",
+      "title": "Nanoscale Silver",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "367": {
+      "category": "IRIS",
+      "title": "Naphthalene",
+      "first_stage_tags": [
+        {
+          "name": "Data set for title/abstract screening",
+          "count": 17272,
+          "parent": "7635",
+          "kind": "title_abstract",
+          "id": "7638"
+        },
+        {
+          "name": "Excluded - PECO criteria not met (TIAB)",
+          "count": 16519,
+          "parent": "7638",
+          "kind": "title_abstract",
+          "id": "7640"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Excluded by electronic screening",
+          "count": 5053,
+          "parent": "7635",
+          "kind": "excluded",
+          "id": "7636"
+        },
+        {
+          "name": "Data set for title/abstract screening",
+          "count": 17272,
+          "parent": "7635",
+          "kind": "title_abstract",
+          "id": "7638"
+        },
+        {
+          "name": "Excluded - PECO criteria not met (TIAB)",
+          "count": 16519,
+          "parent": "7638",
+          "kind": "title_abstract",
+          "id": "7640"
+        },
+        {
+          "name": "Data set for full text review",
+          "count": 753,
+          "parent": "7638",
+          "kind": "full_text",
+          "id": "7769"
+        },
+        {
+          "name": "Animal studies, included",
+          "count": 84,
+          "parent": "7769",
+          "kind": "included",
+          "id": "7641"
+        },
+        {
+          "name": "Human studies, included",
+          "count": 54,
+          "parent": "7769",
+          "kind": "included",
+          "id": "7642"
+        },
+        {
+          "name": "Animal excluded – exposure was not quantified",
+          "count": 0,
+          "parent": "7769",
+          "kind": "excluded",
+          "id": "7644"
+        },
+        {
+          "name": "Animal excluded - illegible, unclear if data are primary",
+          "count": 0,
+          "parent": "7769",
+          "kind": "excluded",
+          "id": "7907"
+        },
+        {
+          "name": "Animal excluded - unclear exposure route",
+          "count": 0,
+          "parent": "7769",
+          "kind": "excluded",
+          "id": "7908"
+        },
+        {
+          "name": "Excluded – PECO criteria not met (full-text)",
+          "count": 346,
+          "parent": "7769",
+          "kind": "full_text",
+          "id": "8168"
+        }
+      ]
+    },
+    "3064": {
+      "category": "Other",
+      "title": "Naphthalene (2021 Evidence mapping publication)",
+      "first_stage_tags": [
+        {
+          "name": "Data set for title/abstract screening",
+          "count": 12679,
+          "parent": "32636",
+          "kind": "title_abstract",
+          "id": "32638"
+        }
+      ],
+      "visible_split_candidates": [
+        {
+          "stage": {
+            "name": "Data set for title/abstract screening",
+            "count": 12679,
+            "parent": "32636",
+            "kind": "title_abstract",
+            "id": "32638"
+          },
+          "positive_candidates": [
+            {
+              "name": "Non-English, abstract-only, or full text not available",
+              "count": 213,
+              "parent": "32638",
+              "kind": "full_text",
+              "id": "32639"
+            },
+            {
+              "name": "Data set for full text review",
+              "count": 419,
+              "parent": "32638",
+              "kind": "full_text",
+              "id": "32641"
+            }
+          ],
+          "negative_candidates": [
+            {
+              "name": "Excluded – PECO criteria not met",
+              "count": 12049,
+              "parent": "32638",
+              "kind": "excluded",
+              "id": "32640"
+            }
+          ]
+        }
+      ],
+      "all_decision_like_tags": [
+        {
+          "name": "Excluded by electronic screening",
+          "count": 5051,
+          "parent": "32636",
+          "kind": "excluded",
+          "id": "32637"
+        },
+        {
+          "name": "Data set for title/abstract screening",
+          "count": 12679,
+          "parent": "32636",
+          "kind": "title_abstract",
+          "id": "32638"
+        },
+        {
+          "name": "Non-English, abstract-only, or full text not available",
+          "count": 213,
+          "parent": "32638",
+          "kind": "full_text",
+          "id": "32639"
+        },
+        {
+          "name": "Excluded – PECO criteria not met",
+          "count": 12049,
+          "parent": "32638",
+          "kind": "excluded",
+          "id": "32640"
+        },
+        {
+          "name": "Data set for full text review",
+          "count": 419,
+          "parent": "32638",
+          "kind": "full_text",
+          "id": "32641"
+        },
+        {
+          "name": "Animal studies, included",
+          "count": 77,
+          "parent": "32641",
+          "kind": "included",
+          "id": "32642"
+        },
+        {
+          "name": "Human studies, included",
+          "count": 36,
+          "parent": "32641",
+          "kind": "included",
+          "id": "32643"
+        },
+        {
+          "name": "Animal excluded – exposure was not quantified",
+          "count": 0,
+          "parent": "32641",
+          "kind": "excluded",
+          "id": "32676"
+        },
+        {
+          "name": "Animal excluded - illegible, unclear if data are primary",
+          "count": 0,
+          "parent": "32641",
+          "kind": "excluded",
+          "id": "32678"
+        },
+        {
+          "name": "Animal excluded - unclear exposure route",
+          "count": 0,
+          "parent": "32641",
+          "kind": "excluded",
+          "id": "32679"
+        },
+        {
+          "name": "Excluded – PECO criteria not met (full-text)",
+          "count": 280,
+          "parent": "32641",
+          "kind": "full_text",
+          "id": "32680"
+        }
+      ]
+    },
+    "4107": {
+      "category": "IRIS Legacy",
+      "title": "Naphthalene – Acute (2022)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2629": {
+      "category": "PFAS",
+      "title": "NEtFOSAA",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2367": {
+      "category": "IRIS",
+      "title": "Nitrate/Nitrite",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2631": {
+      "category": "PFAS",
+      "title": "NMeFOSAA",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2796": {
+      "category": "Other",
+      "title": "Nutrient Stressors and Biological Responses",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2515": {
+      "category": "OPPT REs",
+      "title": "OPPT_1,4-Dioxane_A. Summary",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2544": {
+      "category": "OPPT REs",
+      "title": "OPPT_1,4-Dioxane_B. Ecological Toxicology",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    "2542": {
+      "category": "OPPT REs",
+      "title": "OPPT_1,4-Dioxane_C. Engineering",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Screening: Included",
+          "count": 85,
+          "parent": "13943",
+          "kind": "included",
+          "id": "10005"
+        },
+        {
+          "name": "Screening: Excluded",
+          "count": 2178,
+          "parent": "13943",
+          "kind": "excluded",
+          "id": "10013"
+        }
+      ]
+    },
+    "2543": {
+      "category": "OPPT REs",
+      "title": "OPPT_1,4-Dioxane_D. Exposure",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 22079,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13944"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 22079,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13944"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "16755"
+        }
+      ]
+    },
+    "2545": {
+      "category": "OPPT REs",
+      "title": "OPPT_1,4-Dioxane_E. Fate",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 3230,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13945"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 3230,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13945"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "16759"
+        }
+      ]
+    },
+    "2546": {
+      "category": "OPPT REs",
+      "title": "OPPT_1,4-Dioxane_F. Human Health",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 2013,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13886"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 2013,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13886"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "16765"
+        }
+      ]
+    },
+    "2476": {
+      "category": "OPPT REs",
+      "title": "OPPT_1-Bromopropane (1-BP)_A. Summary",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2548": {
+      "category": "OPPT REs",
+      "title": "OPPT_1-Bromopropane (1-BP)_B. Ecological Toxicology",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2549": {
+      "category": "OPPT REs",
+      "title": "OPPT_1-Bromopropane (1-BP)_C. Engineering",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 1169,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13961"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 1169,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13961"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 59,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17519"
+        }
+      ]
+    },
+    "2550": {
+      "category": "OPPT REs",
+      "title": "OPPT_1-Bromopropane (1-BP)_D. Exposure",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 1144,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13962"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 1144,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13962"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17534"
+        }
+      ]
+    },
+    "2551": {
+      "category": "OPPT REs",
+      "title": "OPPT_1-Bromopropane (1-BP)_E. Fate",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 1116,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13963"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 1116,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13963"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17530"
+        }
+      ]
+    },
+    "2547": {
+      "category": "OPPT REs",
+      "title": "OPPT_1-Bromopropane (1-BP)_F. Human Health",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 633,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13946"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 633,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13946"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 4,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17538"
+        }
+      ]
+    },
+    "2537": {
+      "category": "OPPT REs",
+      "title": "OPPT_Asbestos, Part I: Chrysotile_A. Summary",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2538": {
+      "category": "OPPT REs",
+      "title": "OPPT_Asbestos, Part I: Chrysotile_B. Ecological Toxicology",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    "2539": {
+      "category": "OPPT REs",
+      "title": "OPPT_Asbestos, Part I: Chrysotile_C. Engineering",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 7701,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13982"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 7701,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13982"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 45,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17564"
+        }
+      ]
+    },
+    "2540": {
+      "category": "OPPT REs",
+      "title": "OPPT_Asbestos, Part I: Chrysotile_D. Exposure",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 7912,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13983"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 7912,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13983"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17575"
+        }
+      ]
+    },
+    "2541": {
+      "category": "OPPT REs",
+      "title": "OPPT_Asbestos, Part I: Chrysotile_E. Fate",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 7649,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13984"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 7649,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13984"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17571"
+        }
+      ]
+    },
+    "2533": {
+      "category": "OPPT REs",
+      "title": "OPPT_Asbestos, Part I: Chrysotile_F. Human Health",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 20617,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13964"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 20617,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13964"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17582"
+        }
+      ]
+    },
+    "2979": {
+      "category": "OPPT REs",
+      "title": "OPPT_Asbestos, Part I: Chrysotile_Supplemental Search",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2531": {
+      "category": "OPPT REs",
+      "title": "OPPT_Carbon Tetrachloride_A. Summary",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2552": {
+      "category": "OPPT REs",
+      "title": "OPPT_Carbon Tetrachloride_B. Ecological Toxicology",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    "2553": {
+      "category": "OPPT REs",
+      "title": "OPPT_Carbon Tetrachloride_C. Engineering",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 4285,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14005"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 4285,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14005"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 44,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17542"
+        }
+      ]
+    },
+    "2554": {
+      "category": "OPPT REs",
+      "title": "OPPT_Carbon Tetrachloride_D. Exposure",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 4224,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14006"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 4224,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14006"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17553"
+        }
+      ]
+    },
+    "2555": {
+      "category": "OPPT REs",
+      "title": "OPPT_Carbon Tetrachloride_E. Fate",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 4416,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14007"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 4416,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14007"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17549"
+        }
+      ]
+    },
+    "2556": {
+      "category": "OPPT REs",
+      "title": "OPPT_Carbon Tetrachloride_F. Human Health",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 6476,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13987"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 6476,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "13987"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17560"
+        }
+      ]
+    },
+    "2529": {
+      "category": "OPPT REs",
+      "title": "OPPT_Cyclic Aliphatic Bromine Cluster (HBCD)_A. Summary",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2557": {
+      "category": "OPPT REs",
+      "title": "OPPT_Cyclic Aliphatic Bromine Cluster (HBCD)_B. Ecological Toxicology",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    "2561": {
+      "category": "OPPT REs",
+      "title": "OPPT_Cyclic Aliphatic Bromine Cluster (HBCD)_C. Engineering",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Screening: Included",
+          "count": 92,
+          "parent": "14024",
+          "kind": "included",
+          "id": "10382"
+        },
+        {
+          "name": "Screening: Excluded",
+          "count": 1246,
+          "parent": "14024",
+          "kind": "excluded",
+          "id": "10402"
+        }
+      ]
+    },
+    "2564": {
+      "category": "OPPT REs",
+      "title": "OPPT_Cyclic Aliphatic Bromine Cluster (HBCD)_D. Exposure",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 1441,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14025"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 1441,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14025"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17648"
+        }
+      ]
+    },
+    "2562": {
+      "category": "OPPT REs",
+      "title": "OPPT_Cyclic Aliphatic Bromine Cluster (HBCD)_E. Fate",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 1422,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14026"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 1422,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14026"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17593"
+        }
+      ]
+    },
+    "2563": {
+      "category": "OPPT REs",
+      "title": "OPPT_Cyclic Aliphatic Bromine Cluster (HBCD)_F. Human Health",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 1388,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14008"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 1388,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14008"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17655"
+        }
+      ]
+    },
+    "2527": {
+      "category": "OPPT REs",
+      "title": "OPPT_Methylene Chloride_A. Summary",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2565": {
+      "category": "OPPT REs",
+      "title": "OPPT_Methylene Chloride_B. Ecological Toxicology",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    "2558": {
+      "category": "OPPT REs",
+      "title": "OPPT_Methylene Chloride_C. Engineering",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 6218,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14043"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 6218,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14043"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 42,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17663"
+        }
+      ]
+    },
+    "2566": {
+      "category": "OPPT REs",
+      "title": "OPPT_Methylene Chloride_D. Exposure",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 6221,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14044"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 6221,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14044"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17674"
+        }
+      ]
+    },
+    "2567": {
+      "category": "OPPT REs",
+      "title": "OPPT_Methylene Chloride_E. Fate",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 5941,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14048"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 5941,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14048"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17670"
+        }
+      ]
+    },
+    "2559": {
+      "category": "OPPT REs",
+      "title": "OPPT_Methylene Chloride_F. Human Health",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 6600,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14028"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 6600,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14028"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17788"
+        }
+      ]
+    },
+    "2528": {
+      "category": "OPPT REs",
+      "title": "OPPT_N-methylpyrrolidone (NMP)_A. Summary",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2560": {
+      "category": "OPPT REs",
+      "title": "OPPT_N-methylpyrrolidone (NMP)_B. Ecological Toxicology",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    "2568": {
+      "category": "OPPT REs",
+      "title": "OPPT_N-methylpyrrolidone (NMP)_C. Engineering",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 2042,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14066"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 2042,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14066"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 49,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17792"
+        }
+      ]
+    },
+    "2569": {
+      "category": "OPPT REs",
+      "title": "OPPT_N-methylpyrrolidone (NMP)_D. Exposure",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 1982,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14067"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 1982,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14067"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17803"
+        }
+      ]
+    },
+    "2570": {
+      "category": "OPPT REs",
+      "title": "OPPT_N-methylpyrrolidone (NMP)_E. Fate",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 1982,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14068"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 1982,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14068"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 1,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17799"
+        }
+      ]
+    },
+    "2586": {
+      "category": "OPPT REs",
+      "title": "OPPT_N-methylpyrrolidone (NMP)_F. Human Health",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 1589,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14049"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 1589,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14049"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 1,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17810"
+        }
+      ]
+    },
+    "2532": {
+      "category": "OPPT REs",
+      "title": "OPPT_Perchloroethylene (Perc)_A. Summary",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2572": {
+      "category": "OPPT REs",
+      "title": "OPPT_Perchloroethylene (Perc)_B. Ecological Toxicology",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    "2573": {
+      "category": "OPPT REs",
+      "title": "OPPT_Perchloroethylene (Perc)_C. Engineering",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 5879,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14083"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 5879,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14083"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 46,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17814"
+        }
+      ]
+    },
+    "2587": {
+      "category": "OPPT REs",
+      "title": "OPPT_Perchloroethylene (Perc)_D. Exposure",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 5930,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14084"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 5930,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14084"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17825"
+        }
+      ]
+    },
+    "2575": {
+      "category": "OPPT REs",
+      "title": "OPPT_Perchloroethylene (Perc)_E. Fate",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 5921,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14085"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 5921,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14085"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 16,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17821"
+        }
+      ]
+    },
+    "2571": {
+      "category": "OPPT REs",
+      "title": "OPPT_Perchloroethylene (Perc)_F. Human Health",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 3777,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14069"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 3777,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14069"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17832"
+        }
+      ]
+    },
+    "2530": {
+      "category": "OPPT REs",
+      "title": "OPPT_Pigment Violet 29 (PV29)_A.  Summary",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2576": {
+      "category": "OPPT REs",
+      "title": "OPPT_Pigment Violet 29 (PV29)_B. Ecological Toxicology",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2577": {
+      "category": "OPPT REs",
+      "title": "OPPT_Pigment Violet 29 (PV29)_C. Engineering",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 737,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14090"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 737,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14090"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 19,
+          "parent": null,
+          "kind": "full_text",
+          "id": "16490"
+        }
+      ]
+    },
+    "2578": {
+      "category": "OPPT REs",
+      "title": "OPPT_Pigment Violet 29 (PV29)_D. Exposure",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 738,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14102"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 738,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14102"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 16,
+          "parent": null,
+          "kind": "full_text",
+          "id": "16509"
+        }
+      ]
+    },
+    "2579": {
+      "category": "OPPT REs",
+      "title": "OPPT_Pigment Violet 29 (PV29)_E. Fate",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 714,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14103"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 714,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14103"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 10,
+          "parent": null,
+          "kind": "full_text",
+          "id": "16503"
+        }
+      ]
+    },
+    "2526": {
+      "category": "OPPT REs",
+      "title": "OPPT_Trichloroethylene (TCE)_A. Summary",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2581": {
+      "category": "OPPT REs",
+      "title": "OPPT_Trichloroethylene (TCE)_B. Ecological Toxicology",
+      "error": "TimeoutError: The read operation timed out"
+    },
+    "2582": {
+      "category": "OPPT REs",
+      "title": "OPPT_Trichloroethylene (TCE)_C. Engineering",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 8488,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14118"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 8488,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14118"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 46,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17839"
+        }
+      ]
+    },
+    "2583": {
+      "category": "OPPT REs",
+      "title": "OPPT_Trichloroethylene (TCE)_D. Exposure",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 8615,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14119"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 8615,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14119"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17850"
+        }
+      ]
+    },
+    "2584": {
+      "category": "OPPT REs",
+      "title": "OPPT_Trichloroethylene (TCE)_E. Fate",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 8571,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14120"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 8571,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14120"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 0,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17846"
+        }
+      ]
+    },
+    "2585": {
+      "category": "OPPT REs",
+      "title": "OPPT_Trichloroethylene (TCE)_F. Human Health",
+      "first_stage_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 6032,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14104"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Total – title/abstract screening",
+          "count": 6032,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "14104"
+        },
+        {
+          "name": "Total - full text screening",
+          "count": 2,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17857"
+        }
+      ]
+    },
+    "384": {
+      "category": "IRIS",
+      "title": "PCBs",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Excluded",
+          "count": 13891,
+          "parent": null,
+          "kind": "excluded",
+          "id": "14699"
+        }
+      ]
+    },
+    "2604": {
+      "category": "PFAS",
+      "title": "^Per- and Polyfluoroalkyl Substances (PFAS)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "4746": {
+      "category": "Other",
+      "title": "Perfluoro-3-Methoxypropanoic Acid",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2826": {
+      "category": "PFAS",
+      "title": "PFAS 150",
+      "first_stage_tags": [
+        {
+          "name": "Include (TIAB)",
+          "count": 934,
+          "parent": "29926",
+          "kind": "title_abstract",
+          "id": "29928"
+        },
+        {
+          "name": "Exclude (TIAB)",
+          "count": 534,
+          "parent": "29929",
+          "kind": "title_abstract",
+          "id": "29931"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Reference list review of included studies",
+          "count": 599,
+          "parent": "25810",
+          "kind": "included",
+          "id": "25813"
+        },
+        {
+          "name": "Included",
+          "count": 934,
+          "parent": "25817",
+          "kind": "included",
+          "id": "29926"
+        },
+        {
+          "name": "Include (TIAB)",
+          "count": 934,
+          "parent": "29926",
+          "kind": "title_abstract",
+          "id": "29928"
+        },
+        {
+          "name": "Include (Full Text)",
+          "count": 316,
+          "parent": "29926",
+          "kind": "full_text",
+          "id": "29927"
+        },
+        {
+          "name": "Excluded",
+          "count": 684,
+          "parent": "25817",
+          "kind": "excluded",
+          "id": "29929"
+        },
+        {
+          "name": "Exclude (TIAB)",
+          "count": 534,
+          "parent": "29929",
+          "kind": "title_abstract",
+          "id": "29931"
+        },
+        {
+          "name": "Exclude (Full Text)",
+          "count": 150,
+          "parent": "29929",
+          "kind": "full_text",
+          "id": "29930"
+        }
+      ]
+    },
+    "4214": {
+      "category": "PFAS",
+      "title": "PFAS Universe",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2632": {
+      "category": "PFAS",
+      "title": "PFBA",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2610": {
+      "category": "PFAS",
+      "title": "PFBS",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Included",
+          "count": 146,
+          "parent": null,
+          "kind": "included",
+          "id": "16813"
+        },
+        {
+          "name": "Excluded",
+          "count": 335,
+          "parent": null,
+          "kind": "excluded",
+          "id": "16812"
+        }
+      ]
+    },
+    "2614": {
+      "category": "PFAS",
+      "title": "PFDA",
+      "first_stage_tags": [
+        {
+          "name": "Title & Abstract Screening",
+          "count": 1330,
+          "parent": "45022",
+          "kind": "title_abstract",
+          "id": "45033"
+        }
+      ],
+      "visible_split_candidates": [
+        {
+          "stage": {
+            "name": "Title & Abstract Screening",
+            "count": 1330,
+            "parent": "45022",
+            "kind": "title_abstract",
+            "id": "45033"
+          },
+          "positive_candidates": [
+            {
+              "name": "Full Text Screening",
+              "count": 627,
+              "parent": "45033",
+              "kind": "full_text",
+              "id": "45030"
+            }
+          ],
+          "negative_candidates": [
+            {
+              "name": "Excluded",
+              "count": 426,
+              "parent": "45033",
+              "kind": "excluded",
+              "id": "45034"
+            }
+          ]
+        }
+      ],
+      "all_decision_like_tags": [
+        {
+          "name": "Title & Abstract Screening",
+          "count": 1330,
+          "parent": "45022",
+          "kind": "title_abstract",
+          "id": "45033"
+        },
+        {
+          "name": "Full Text Screening",
+          "count": 627,
+          "parent": "45033",
+          "kind": "full_text",
+          "id": "45030"
+        },
+        {
+          "name": "Accessory records, such as supplementary material for included studies",
+          "count": 9,
+          "parent": "45036",
+          "kind": "included",
+          "id": "45050"
+        },
+        {
+          "name": "Excluded",
+          "count": 35,
+          "parent": "45030",
+          "kind": "excluded",
+          "id": "45031"
+        },
+        {
+          "name": "Unable to obtain full text",
+          "count": 2,
+          "parent": "45031",
+          "kind": "full_text",
+          "id": "45045"
+        },
+        {
+          "name": "Excluded",
+          "count": 426,
+          "parent": "45033",
+          "kind": "excluded",
+          "id": "45034"
+        }
+      ]
+    },
+    "2619": {
+      "category": "PFAS",
+      "title": "PFDS",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2623": {
+      "category": "PFAS",
+      "title": "PFHpA",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2626": {
+      "category": "PFAS",
+      "title": "PFHpS",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2628": {
+      "category": "PFAS",
+      "title": "PFHxA",
+      "first_stage_tags": [
+        {
+          "name": "Title and Abstract Screening",
+          "count": 351,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "18839"
+        }
+      ],
+      "visible_split_candidates": [
+        {
+          "stage": {
+            "name": "Title and Abstract Screening",
+            "count": 351,
+            "parent": null,
+            "kind": "title_abstract",
+            "id": "18839"
+          },
+          "positive_candidates": [
+            {
+              "name": "Full Text Screening",
+              "count": 84,
+              "parent": "18839",
+              "kind": "full_text",
+              "id": "18841"
+            }
+          ],
+          "negative_candidates": [
+            {
+              "name": "Excluded",
+              "count": 195,
+              "parent": "18839",
+              "kind": "excluded",
+              "id": "18840"
+            }
+          ]
+        }
+      ],
+      "all_decision_like_tags": [
+        {
+          "name": "Title and Abstract Screening",
+          "count": 351,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "18839"
+        },
+        {
+          "name": "Excluded",
+          "count": 195,
+          "parent": "18839",
+          "kind": "excluded",
+          "id": "18840"
+        },
+        {
+          "name": "Full Text Screening",
+          "count": 84,
+          "parent": "18839",
+          "kind": "full_text",
+          "id": "18841"
+        },
+        {
+          "name": "Excluded",
+          "count": 14,
+          "parent": "18841",
+          "kind": "excluded",
+          "id": "18853"
+        }
+      ]
+    },
+    "2630": {
+      "category": "PFAS",
+      "title": "PFHxS",
+      "first_stage_tags": [
+        {
+          "name": "TiAb",
+          "count": 866,
+          "parent": "43831",
+          "kind": "title_abstract",
+          "id": "43832"
+        },
+        {
+          "name": "TiAb",
+          "count": 579,
+          "parent": "43824",
+          "kind": "title_abstract",
+          "id": "43825"
+        },
+        {
+          "name": "TiAb",
+          "count": 424,
+          "parent": "43834",
+          "kind": "title_abstract",
+          "id": "43835"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Excluded",
+          "count": 905,
+          "parent": null,
+          "kind": "excluded",
+          "id": "43831"
+        },
+        {
+          "name": "TiAb",
+          "count": 866,
+          "parent": "43831",
+          "kind": "title_abstract",
+          "id": "43832"
+        },
+        {
+          "name": "Full Text",
+          "count": 39,
+          "parent": "43831",
+          "kind": "full_text",
+          "id": "43833"
+        },
+        {
+          "name": "Inclusion",
+          "count": 651,
+          "parent": null,
+          "kind": "included",
+          "id": "43824"
+        },
+        {
+          "name": "TiAb",
+          "count": 579,
+          "parent": "43824",
+          "kind": "title_abstract",
+          "id": "43825"
+        },
+        {
+          "name": "Full Text",
+          "count": 455,
+          "parent": "43824",
+          "kind": "full_text",
+          "id": "43826"
+        },
+        {
+          "name": "TiAb",
+          "count": 424,
+          "parent": "43834",
+          "kind": "title_abstract",
+          "id": "43835"
+        },
+        {
+          "name": "Full Text",
+          "count": 190,
+          "parent": "43834",
+          "kind": "full_text",
+          "id": "43836"
+        },
+        {
+          "name": "Excluded - did not meet PECO",
+          "count": 38,
+          "parent": "43848",
+          "kind": "excluded",
+          "id": "43850"
+        },
+        {
+          "name": "Included Met PECO",
+          "count": 88,
+          "parent": "43848",
+          "kind": "included",
+          "id": "43849"
+        }
+      ]
+    },
+    "2633": {
+      "category": "PFAS",
+      "title": "PFNA",
+      "first_stage_tags": [
+        {
+          "name": "Title and Abstract Screening",
+          "count": 2239,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "20373"
+        }
+      ],
+      "visible_split_candidates": [
+        {
+          "stage": {
+            "name": "Title and Abstract Screening",
+            "count": 2239,
+            "parent": null,
+            "kind": "title_abstract",
+            "id": "20373"
+          },
+          "positive_candidates": [
+            {
+              "name": "Full Text Screening",
+              "count": 720,
+              "parent": "20373",
+              "kind": "full_text",
+              "id": "20375"
+            }
+          ],
+          "negative_candidates": [
+            {
+              "name": "Excluded",
+              "count": 1228,
+              "parent": "20373",
+              "kind": "excluded",
+              "id": "20374"
+            }
+          ]
+        }
+      ],
+      "all_decision_like_tags": [
+        {
+          "name": "Title and Abstract Screening",
+          "count": 2239,
+          "parent": null,
+          "kind": "title_abstract",
+          "id": "20373"
+        },
+        {
+          "name": "Excluded",
+          "count": 1228,
+          "parent": "20373",
+          "kind": "excluded",
+          "id": "20374"
+        },
+        {
+          "name": "Full Text Screening",
+          "count": 720,
+          "parent": "20373",
+          "kind": "full_text",
+          "id": "20375"
+        },
+        {
+          "name": "Excluded",
+          "count": 180,
+          "parent": "20375",
+          "kind": "excluded",
+          "id": "20378"
+        },
+        {
+          "name": "Full Text Not Available",
+          "count": 3,
+          "parent": "20378",
+          "kind": "full_text",
+          "id": "36640"
+        }
+      ]
+    },
+    "2634": {
+      "category": "PFAS",
+      "title": "PFNS",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2608": {
+      "category": "OW - HHRAB",
+      "title": "PFOA (335-67-1) and PFOS (1763-23-1)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "4064": {
+      "category": "OW - HHRAB",
+      "title": "PFOA and PFOS OW MCLG Approaches",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2635": {
+      "category": "PFAS",
+      "title": "PFOSA",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2637": {
+      "category": "PFAS",
+      "title": "PFPeA",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2638": {
+      "category": "PFAS",
+      "title": "PFPeS",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2609": {
+      "category": "PFAS",
+      "title": "PFUnA",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2245": {
+      "category": "IRIS",
+      "title": "Phthalates – Targeted Search for Epidemiological Studies",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Excluded",
+          "count": 6706,
+          "parent": null,
+          "kind": "excluded",
+          "id": "4544"
+        },
+        {
+          "name": "Included",
+          "count": 468,
+          "parent": null,
+          "kind": "included",
+          "id": "2978"
+        }
+      ]
+    },
+    "3075": {
+      "category": "IRIS",
+      "title": "PM ISA",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "1890": {
+      "category": "NAAQS",
+      "title": "PM Provisional Assessment (2012 Project Page)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "4902": {
+      "category": "Other",
+      "title": "Probabilistic Methods (Dose Response Panel)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "44": {
+      "category": "Other",
+      "title": "Project 9 – Soil and Dust Ingestion",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2818": {
+      "category": "OPPT",
+      "title": "Propylene glycol ethers (88917-22-0 & 55934-93-5)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Full-text Review",
+          "count": 101,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17439"
+        }
+      ]
+    },
+    "2960": {
+      "category": "Other",
+      "title": "Public Metadata",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2706": {
+      "category": "PFAS",
+      "title": "R5-MI STSC Request",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2246": {
+      "category": "Other",
+      "title": "Ramazzini Institute",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2216": {
+      "category": "IRIS",
+      "title": "RDX (121-82-4)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Excluded/Not on Topic",
+          "count": 912,
+          "parent": null,
+          "kind": "excluded",
+          "id": "2377"
+        }
+      ]
+    },
+    "4913": {
+      "category": "PPRTV",
+      "title": "Resorcinol",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2731": {
+      "category": "OPPT",
+      "title": "Sodium glucoheptonate",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Full-text Review",
+          "count": 38,
+          "parent": null,
+          "kind": "full_text",
+          "id": "16961"
+        }
+      ]
+    },
+    "2774": {
+      "category": "OPPT",
+      "title": "Squalane",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Full-text Review",
+          "count": 111,
+          "parent": null,
+          "kind": "full_text",
+          "id": "17953"
+        }
+      ]
+    },
+    "2758": {
+      "category": "IRIS",
+      "title": "SR Automation",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "49": {
+      "category": "IRIS",
+      "title": "Tetrachloroethylene (Perc) (Final, 2012)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2779": {
+      "category": "Other",
+      "title": "Third Biofuels Report to Congress",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Included References",
+          "count": 1555,
+          "parent": null,
+          "kind": "included",
+          "id": "22011"
+        },
+        {
+          "name": "Included in External Review Draft",
+          "count": 1380,
+          "parent": null,
+          "kind": "included",
+          "id": "36332"
+        },
+        {
+          "name": "Included in Final Report",
+          "count": 1491,
+          "parent": null,
+          "kind": "included",
+          "id": "36351"
+        }
+      ]
+    },
+    "4949": {
+      "category": "TRI Other",
+      "title": "TRI-BROKEN",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "438": {
+      "category": "IRIS",
+      "title": "Trichloroacetic acid (TCA) (Final, 2011)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "32": {
+      "category": "IRIS",
+      "title": "Trichloroethylene (TCE) (Final, 2011)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2375": {
+      "category": "IRIS",
+      "title": "Trimethylbenzenes (Interagency Science Discussion Draft)",
+      "first_stage_tags": [
+        {
+          "name": "Excluded by Title/Abstract",
+          "count": 333,
+          "parent": "6983",
+          "kind": "title_abstract",
+          "id": "6987"
+        },
+        {
+          "name": "Excluded by Title/Abstract",
+          "count": 506,
+          "parent": "7714",
+          "kind": "title_abstract",
+          "id": "8055"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Primary Literature Search- Exclusion",
+          "count": 2358,
+          "parent": null,
+          "kind": "excluded",
+          "id": "6983"
+        },
+        {
+          "name": "Excluded by Journal",
+          "count": 2026,
+          "parent": "6983",
+          "kind": "excluded",
+          "id": "6984"
+        },
+        {
+          "name": "Excluded by Title/Abstract",
+          "count": 333,
+          "parent": "6983",
+          "kind": "title_abstract",
+          "id": "6987"
+        },
+        {
+          "name": "Literature Search Update- Excluded",
+          "count": 950,
+          "parent": null,
+          "kind": "excluded",
+          "id": "7714"
+        },
+        {
+          "name": "Excluded by Journal",
+          "count": 370,
+          "parent": "7714",
+          "kind": "excluded",
+          "id": "7770"
+        },
+        {
+          "name": "Excluded by Title/Abstract",
+          "count": 506,
+          "parent": "7714",
+          "kind": "title_abstract",
+          "id": "8055"
+        }
+      ]
+    },
+    "1676": {
+      "category": "IRIS",
+      "title": "Trimethylbenzenes (TMB)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2213": {
+      "category": "IRIS",
+      "title": "Uranium",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "3609": {
+      "category": "IRIS",
+      "title": "Uranium Toxicological Review",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2357": {
+      "category": "IRIS",
+      "title": "Vanadium Compounds - Oral",
+      "first_stage_tags": [
+        {
+          "name": "Dataset for title/abstract screening",
+          "count": 6126,
+          "parent": "20077",
+          "kind": "title_abstract",
+          "id": "20079"
+        },
+        {
+          "name": "Excluded- PECO criteria not met (TIAB)",
+          "count": 3651,
+          "parent": "20079",
+          "kind": "title_abstract",
+          "id": "20080"
+        },
+        {
+          "name": "Supplemental (TIAB)",
+          "count": 1370,
+          "parent": "20079",
+          "kind": "title_abstract",
+          "id": "20081"
+        }
+      ],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": [
+        {
+          "name": "Excluded by SWIFT Review screen",
+          "count": 36012,
+          "parent": "20077",
+          "kind": "excluded",
+          "id": "20078"
+        },
+        {
+          "name": "Dataset for title/abstract screening",
+          "count": 6126,
+          "parent": "20077",
+          "kind": "title_abstract",
+          "id": "20079"
+        },
+        {
+          "name": "Excluded- PECO criteria not met (TIAB)",
+          "count": 3651,
+          "parent": "20079",
+          "kind": "title_abstract",
+          "id": "20080"
+        },
+        {
+          "name": "Supplemental (TIAB)",
+          "count": 1370,
+          "parent": "20079",
+          "kind": "title_abstract",
+          "id": "20081"
+        },
+        {
+          "name": "Dataset for full text screening",
+          "count": 1105,
+          "parent": "20079",
+          "kind": "full_text",
+          "id": "20082"
+        },
+        {
+          "name": "Supplemental (full text)",
+          "count": 778,
+          "parent": "20082",
+          "kind": "full_text",
+          "id": "20084"
+        },
+        {
+          "name": "Included- Animal studies",
+          "count": 122,
+          "parent": "20082",
+          "kind": "included",
+          "id": "20085"
+        },
+        {
+          "name": "Included- Human studies",
+          "count": 144,
+          "parent": "20082",
+          "kind": "included",
+          "id": "20086"
+        },
+        {
+          "name": "Excluded (full text)",
+          "count": 61,
+          "parent": "20082",
+          "kind": "full_text",
+          "id": "29630"
+        },
+        {
+          "name": "Unable to obtain full text",
+          "count": 23,
+          "parent": "29630",
+          "kind": "full_text",
+          "id": "24542"
+        }
+      ]
+    },
+    "2952": {
+      "category": "IRIS",
+      "title": "Vanadium Inhalation",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "2203": {
+      "category": "IRIS",
+      "title": "Vanadium Pentoxide (Draft, 2011)",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "3013": {
+      "category": "Other",
+      "title": "WFLC - CAIF Report",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    },
+    "4212": {
+      "category": "Other",
+      "title": "Yale PFAS Liver study",
+      "first_stage_tags": [],
+      "visible_split_candidates": [],
+      "all_decision_like_tags": []
+    }
+  }
+}

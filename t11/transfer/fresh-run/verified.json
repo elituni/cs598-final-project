@@ -1,0 +1,102 @@
+{
+  "ledger_sha256": "cd453cf6c4a976502fbe0a00c5d99665f4ca36616e1cab0bef387ce5e67baea7",
+  "packets": {
+    "source/B": 1443,
+    "source/D": 1443,
+    "source/H": 1443,
+    "source/J": 1443,
+    "source/L": 1443,
+    "source/P": 1443,
+    "source/Q": 1443,
+    "target/B": 8286,
+    "target/D": 8286,
+    "target/H": 8286,
+    "target/J": 8286,
+    "target/L": 8286,
+    "target/P": 8286,
+    "target/Q": 8286
+  },
+  "project_cost_usd": "9.69535724464",
+  "result_sha256": "4271c7a05fde2c0dadc319acad28e92a8fe3a5cae4776b51f32bb5f156ece412",
+  "route_cost_usd": {
+    "source/B": "0.07784040",
+    "source/D": "0.073892925",
+    "source/H": "0.028353733",
+    "source/J": "0.068342814",
+    "source/L": "1.074955",
+    "source/P": "0.031555336",
+    "source/Q": "0.072275418",
+    "target/B": "0.37801328",
+    "target/D": "0.359112975",
+    "target/H": "0.137596641",
+    "target/J": "0.391143294",
+    "target/L": "5.322614",
+    "target/P": "0.155985267",
+    "target/Q": "0.391984758"
+  },
+  "study_cost_usd": "8.563665841",
+  "tokens": {
+    "source/B": {
+      "completion_tokens": 2886,
+      "prompt_tokens": 967233
+    },
+    "source/D": {
+      "completion_tokens": 2886,
+      "prompt_tokens": 977543
+    },
+    "source/H": {
+      "completion_tokens": 2956,
+      "prompt_tokens": 974657
+    },
+    "source/J": {
+      "completion_tokens": 2888,
+      "prompt_tokens": 929307
+    },
+    "source/L": {
+      "completion_tokens": 5772,
+      "prompt_tokens": 1046095
+    },
+    "source/P": {
+      "completion_tokens": 69224,
+      "prompt_tokens": 1016504
+    },
+    "source/Q": {
+      "completion_tokens": 2886,
+      "prompt_tokens": 972597
+    },
+    "target/B": {
+      "completion_tokens": 16640,
+      "prompt_tokens": 4691886
+    },
+    "target/D": {
+      "completion_tokens": 16572,
+      "prompt_tokens": 4743981
+    },
+    "target/H": {
+      "completion_tokens": 16726,
+      "prompt_tokens": 4727409
+    },
+    "target/J": {
+      "completion_tokens": 16584,
+      "prompt_tokens": 4586891
+    },
+    "target/L": {
+      "completion_tokens": 33452,
+      "prompt_tokens": 5155354
+    },
+    "target/P": {
+      "completion_tokens": 397396,
+      "prompt_tokens": 4967703
+    },
+    "target/Q": {
+      "completion_tokens": 16572,
+      "prompt_tokens": 4835471
+    }
+  },
+  "transport_outcomes": {
+    "source_advance_on_unusable_output": 1465,
+    "source_reconciled": 1,
+    "target_advance_on_unusable_output": 8411,
+    "target_uncharged": 37
+  }
+}

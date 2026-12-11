@@ -1,0 +1,52 @@
+{
+  "case": {
+    "family": "synergy/Burska_2023",
+    "expert_advances": 120,
+    "reviewer2_votes": 60
+  },
+  "automated_seconds": {
+    "trials": [
+      0.07468,
+      0.0812,
+      0.08568,
+      0.078306,
+      0.084883,
+      0.07967,
+      0.074876,
+      0.078746,
+      0.077608,
+      0.08745
+    ],
+    "median": 0.079208,
+    "maximum": 0.08745
+  },
+  "active_staff_minutes_by_step": {
+    "Confirm archive labels, criteria, and frozen versions": [
+      5,
+      10
+    ],
+    "Set paths and parameters and launch": [
+      3,
+      5
+    ],
+    "Check joins, counts, and generated files": [
+      2,
+      5
+    ],
+    "Interpret and record the certificate and decision": [
+      5,
+      10
+    ]
+  },
+  "active_staff_minutes_total": [
+    15,
+    30
+  ],
+  "staff_estimate_scope": "One reviewer pair, one prepared archive, with original first-stage labels, votes, and criteria available. Planning estimate, without observed staff timestamps.",
+  "excluded": [
+    "archive discovery and curation",
+    "fresh labeling",
+    "unattended inference and waiting",
+    "full-text screening or adjudication"
+  ]
+}

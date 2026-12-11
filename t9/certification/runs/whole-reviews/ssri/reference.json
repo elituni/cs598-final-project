@@ -1,0 +1,246 @@
+[
+  {
+    "id": "05a7ff36be82c8c3c596",
+    "label": "Keep"
+  },
+  {
+    "id": "8e4db32285314264ea01",
+    "label": "Keep"
+  },
+  {
+    "id": "c909d80171b93de9388a",
+    "label": "Drop"
+  },
+  {
+    "id": "0b5459e07f83da9a42b6",
+    "label": "Keep"
+  },
+  {
+    "id": "7cd780b53015ef62266a",
+    "label": "Drop"
+  },
+  {
+    "id": "474ad8acccd4c6cf05b2",
+    "label": "Drop"
+  },
+  {
+    "id": "c14f3ec75571bac4f2af",
+    "label": "Drop"
+  },
+  {
+    "id": "03fcb393912d8bb33146",
+    "label": "Drop"
+  },
+  {
+    "id": "4bea41d6b7c49bb2d276",
+    "label": "Drop"
+  },
+  {
+    "id": "5b84946b39d6a4140273",
+    "label": "Drop"
+  },
+  {
+    "id": "552803160954014ab96a",
+    "label": "Drop"
+  },
+  {
+    "id": "a8913c6dfec67ca0ee1f",
+    "label": "Keep"
+  },
+  {
+    "id": "3aa2b73b3d4777358193",
+    "label": "Drop"
+  },
+  {
+    "id": "cb6879da516843adc5a9",
+    "label": "Keep"
+  },
+  {
+    "id": "b40d6ab7bfbe0ce55c02",
+    "label": "Drop"
+  },
+  {
+    "id": "ecdef9342ecea287a67a",
+    "label": "Keep"
+  },
+  {
+    "id": "df6f7c7b19009139d7e1",
+    "label": "Drop"
+  },
+  {
+    "id": "992deb58769fb9c1d7d4",
+    "label": "Drop"
+  },
+  {
+    "id": "fd81de31d959d470abd1",
+    "label": "Drop"
+  },
+  {
+    "id": "cdb8fa5d392269ea3f8a",
+    "label": "Drop"
+  },
+  {
+    "id": "3a6a5b63f6a8ef7f2676",
+    "label": "Drop"
+  },
+  {
+    "id": "f271083c9ee6457e9464",
+    "label": "Keep"
+  },
+  {
+    "id": "8bb56a047c1164fdca1e",
+    "label": "Drop"
+  },
+  {
+    "id": "ff30c37429ebdfb1a36d",
+    "label": "Keep"
+  },
+  {
+    "id": "d49902e4a3b18c812f71",
+    "label": "Drop"
+  },
+  {
+    "id": "7a56945a2f44a5118bd3",
+    "label": "Keep"
+  },
+  {
+    "id": "7a8f29f7b487ec7089c5",
+    "label": "Drop"
+  },
+  {
+    "id": "f0fbd5b2018d7c021988",
+    "label": "Keep"
+  },
+  {
+    "id": "863d94238e1f4d0d3c69",
+    "label": "Keep"
+  },
+  {
+    "id": "1f7de7cb4f971af4251b",
+    "label": "Drop"
+  },
+  {
+    "id": "070beec9f861ab6f00e7",
+    "label": "Keep"
+  },
+  {
+    "id": "b8257fd0b2d2d900c02e",
+    "label": "Drop"
+  },
+  {
+    "id": "9c2c2dabfe2b93ea9045",
+    "label": "Keep"
+  },
+  {
+    "id": "6dea39f2e83156838de6",
+    "label": "Keep"
+  },
+  {
+    "id": "113e3473962ae2afe711",
+    "label": "Keep"
+  },
+  {
+    "id": "120cc62c8a6ed61ceee9",
+    "label": "Drop"
+  },
+  {
+    "id": "f270f028d838e7e14a42",
+    "label": "Keep"
+  },
+  {
+    "id": "9a3a3c8383397e72c0f6",
+    "label": "Keep"
+  },
+  {
+    "id": "46fb09a3a8fb8f0cfec2",
+    "label": "Drop"
+  },
+  {
+    "id": "7a0eb3dbea571c160061",
+    "label": "Keep"
+  },
+  {
+    "id": "3bb6d9d0554ece6dab70",
+    "label": "Drop"
+  },
+  {
+    "id": "408dbe197b1c3d02b8e9",
+    "label": "Drop"
+  },
+  {
+    "id": "03c41ecd5ca44ccaf818",
+    "label": "Drop"
+  },
+  {
+    "id": "c354d1f4f717c52c714d",
+    "label": "Drop"
+  },
+  {
+    "id": "6e20b2d1178945ad5fb0",
+    "label": "Drop"
+  },
+  {
+    "id": "661e6a24b23d41ec9379",
+    "label": "Drop"
+  },
+  {
+    "id": "2a1be1ba2ea98c605455",
+    "label": "Drop"
+  },
+  {
+    "id": "11b688dab36c4b258305",
+    "label": "Drop"
+  },
+  {
+    "id": "9b2f27e796f2843f42bd",
+    "label": "Keep"
+  },
+  {
+    "id": "9183bf14f90620093528",
+    "label": "Drop"
+  },
+  {
+    "id": "a1705c56871b1821da49",
+    "label": "Keep"
+  },
+  {
+    "id": "6e1d53434736ab15030e",
+    "label": "Drop"
+  },
+  {
+    "id": "11ab433e8f895a01f85d",
+    "label": "Drop"
+  },
+  {
+    "id": "1f53dfa2ae65f5931ee0",
+    "label": "Drop"
+  },
+  {
+    "id": "fdca0d262c4488be8854",
+    "label": "Drop"
+  },
+  {
+    "id": "ccc810dc36f65476e158",
+    "label": "Keep"
+  },
+  {
+    "id": "458219b9ee1a4165d7b3",
+    "label": "Drop"
+  },
+  {
+    "id": "318075b9e57c559ab249",
+    "label": "Keep"
+  },
+  {
+    "id": "26d8087f863d3963ef11",
+    "label": "Keep"
+  },
+  {
+    "id": "1d1a59156eb64af8a374",
+    "label": "Keep"
+  },
+  {
+    "id": "862dfe98b27652a9a7d3",
+    "label": "Keep"
+  }
+]

@@ -1,0 +1,28 @@
+\section{Certificate}
+
+\subsection{Reference and outputs}
+
+Let $Y=1$ denote expert advancement at title-and-abstract screening and $Y=0$ denote an expert Drop. Each reviewer returns an Advance or Drop. Let $M_j=1$ mean that reviewer $j$ returns Drop. The certificate reports false exclusions $P(M_j=1\mid Y=1)$ and false advances $P(M_j=0\mid Y=0)$ for both reviewers. We also measure a fixed agreement policy that drops a record only when both reviewers drop it. Its false-exclusion risk is $P(M_1=M_2=1\mid Y=1)$. The same certificate reports policy false advances and the archive-weighted fraction excluded. Workload throughout refers to that modeled fraction of archive records. Real staff time depends on the remainder of the workflow.
+
+The report includes the paired counts $KK$, $KD$, $DK$, and $DD$ within each reference class. In these pairs $K$ means Advance, $D$ means Drop, and the first character refers to Reviewer 1. A rescue on $Y=1$ is a $DK$ decision. Reporting the table makes the evidence inspectable and lets a review team distinguish disagreement from a successful rescue. Performance is calculated relative to the historical gold standard and versioned frozen outputs, including the criteria and the filtering applied to the archived reports.
+
+\subsection{Practical independence}
+
+Among expert Advances define the conditional gap
+\begin{align}
+\Delta={}&P(M_2=1\mid M_1=1,Y=1)\notag\\
+         &-P(M_2=1\mid M_1=0,Y=1).
+\end{align}
+The first probability is one minus the rescue rate. At fixed marginal miss rates, a positive $\Delta$ means shared misses are more frequent than under independence. For $p=P(M_1=1\mid Y=1)$, their excess fraction is $p(1-p)\Delta$. This follows by writing Reviewer 2's marginal miss rate as the weighted average of its two conditional rates. We also estimate an analogous gap for erroneous advances among expert Drops as a diagnostic.
+
+The practical tolerance $\delta$ defines the band $[-\delta,\delta]$. The certificate reports practical independence when the complete interval lies strictly inside the band. It reports meaningful dependence when the interval lies wholly outside on either side and records the sign. Boundary contact, imprecise intervals, or an empty conditioning group yield an inconclusive result. A symmetric band treats stronger-than-expected rescue as informative dependence, which can still be useful to a screening team.
+
+The evaluation uses a three-percentage-point band as an illustrative benchmark fixed before evaluating the target predictions. Since $p(1-p)\leq 0.25$, a gap of 0.03 implies at most 0.75 extra shared misses per 100 expert Advances in magnitude. The primary policy false-exclusion limit is 5\%, carried from the project proposal. We use explicit secondary study limits of 10\% for Reviewer 2 false exclusions, 20\% for Reviewer 2 false advances, and 30\% for policy false advances. These values provide comparison points for this experiment. A review team would need a tolerance and cost assumptions suited to its decision.
+
+\subsection{Sampling and uncertainty}
+
+The primary audit partitions the archive by the expert decision and samples uniformly without replacement within each class. It takes a census of expert Advances and a probability sample of expert Drops. Each of the four paired cells is a count in a finite population. Given a population of size $N$, for total $T$ and sample size $n$, the observed cell count has the hypergeometric distribution. We invert each tail on the integer domain and split error probability among the uncertain cells and tails. A Bonferroni bound gives a simultaneous region with coverage of at least 95\% for one pair and archive design. The error allocation is made separately for each pair. Census cells are known once both votes have been observed. They consume no error probability for sampling.
+
+To bound an event total we intersect the sum of its cell bounds with the bound from its complement and the known archive size. To bound a conditional rate $a/(a+b)$, the lower bound uses the smallest feasible numerator and largest complementary count in the rectangular region. The upper bound reverses those endpoints. A possible zero denominator prevents a conclusive independence claim. Bounds on the gap subtract the most adverse endpoints of the two conditional rates. This projection is conservative because component endpoints need not occur together. A rate check passes when its upper bound meets the limit, fails when its lower bound exceeds it, and is otherwise inconclusive.
+
+The audit can also sample Reviewer 2 within the known strata defined by the expert label and Reviewer 1's vote, provided Reviewer 1 has screened the entire audit frame. In each stratum, one exact interval on the number of Reviewer 2 Drops also bounds its complement. The known Reviewer 1 group size makes the conditional calculation tighter. The design explicitly pays for that additional first-reviewer work. There is no assumption that a team could identify first-reviewer misses in an unlabeled archive at zero cost. The main audit uses existing labels, and includes the costs of looking them up and preparing them when such costs are measured.

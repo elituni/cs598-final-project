@@ -1,0 +1,419 @@
+{
+  "eligible_count": 44,
+  "miss_counts_by_policy": {
+    "synergy/Ali_2024": {
+      "0.075": 1,
+      "0.15": 1,
+      "0.3": 2,
+      "0.6": 6,
+      "1.0": 8
+    },
+    "synergy/Anmarkrud_2021": {
+      "0.075": 2,
+      "0.15": 2,
+      "0.3": 4,
+      "0.6": 7,
+      "1.0": 12
+    },
+    "synergy/Boersma-van_Dam_2024": {
+      "0.075": 0,
+      "0.15": 2,
+      "0.3": 3,
+      "0.6": 14,
+      "1.0": 21
+    },
+    "synergy/Brons_2024": {
+      "0.075": 3,
+      "0.15": 5,
+      "0.3": 9,
+      "0.6": 12,
+      "1.0": 21
+    },
+    "synergy/Burska_2023": {
+      "0.075": 1,
+      "0.15": 3,
+      "0.3": 7,
+      "0.6": 12,
+      "1.0": 15
+    },
+    "synergy/Butink_2023": {
+      "0.075": 2,
+      "0.15": 3,
+      "0.3": 4,
+      "0.6": 9,
+      "1.0": 11
+    },
+    "synergy/Dolinska_2022": {
+      "0.075": 0,
+      "0.15": 0,
+      "0.3": 2,
+      "0.6": 4,
+      "1.0": 6
+    },
+    "synergy/Endedijk_2021": {
+      "0.075": 2,
+      "0.15": 2,
+      "0.3": 7,
+      "0.6": 13,
+      "1.0": 25
+    },
+    "synergy/Giesen_2021": {
+      "0.075": 1,
+      "0.15": 2,
+      "0.3": 5,
+      "0.6": 14,
+      "1.0": 19
+    },
+    "synergy/Harms_2024": {
+      "0.075": 0,
+      "0.15": 0,
+      "0.3": 0,
+      "0.6": 0,
+      "1.0": 1
+    },
+    "synergy/Kapuka_2021": {
+      "0.075": 0,
+      "0.15": 0,
+      "0.3": 2,
+      "0.6": 10,
+      "1.0": 18
+    },
+    "synergy/Maciel_2024": {
+      "0.075": 0,
+      "0.15": 0,
+      "0.3": 2,
+      "0.6": 5,
+      "1.0": 11
+    },
+    "synergy/Mejean_2024": {
+      "0.075": 3,
+      "0.15": 4,
+      "0.3": 9,
+      "0.6": 18,
+      "1.0": 23
+    },
+    "synergy/Monschau_2025": {
+      "0.075": 0,
+      "0.15": 1,
+      "0.3": 2,
+      "0.6": 5,
+      "1.0": 11
+    },
+    "synergy/Moran_2020": {
+      "0.075": 2,
+      "0.15": 8,
+      "0.3": 20,
+      "0.6": 46,
+      "1.0": 85
+    },
+    "synergy/Sanchez-Acedo_2023": {
+      "0.075": 1,
+      "0.15": 2,
+      "0.3": 3,
+      "0.6": 8,
+      "1.0": 12
+    },
+    "synergy/Sanchez-Gomez_2024": {
+      "0.075": 5,
+      "0.15": 15,
+      "0.3": 31,
+      "0.6": 54,
+      "1.0": 85
+    },
+    "synergy/Taschner_2024": {
+      "0.075": 4,
+      "0.15": 5,
+      "0.3": 10,
+      "0.6": 21,
+      "1.0": 35
+    },
+    "synergy/Toffalini_2021": {
+      "0.075": 0,
+      "0.15": 0,
+      "0.3": 0,
+      "0.6": 2,
+      "1.0": 3
+    },
+    "synergy/Tumkaya_2018": {
+      "0.075": 3,
+      "0.15": 8,
+      "0.3": 13,
+      "0.6": 30,
+      "1.0": 56
+    },
+    "synergy/Viguie_2020": {
+      "0.075": 2,
+      "0.15": 4,
+      "0.3": 6,
+      "0.6": 12,
+      "1.0": 22
+    },
+    "synergy/Walker_2018": {
+      "0.075": 3,
+      "0.15": 4,
+      "0.3": 14,
+      "0.6": 23,
+      "1.0": 38
+    },
+    "synergy/Xu_2022": {
+      "0.075": 0,
+      "0.15": 0,
+      "0.3": 0,
+      "0.6": 2,
+      "1.0": 6
+    },
+    "synergy/Zakeri-Nasrabadi_2023a": {
+      "0.075": 0,
+      "0.15": 0,
+      "0.3": 9,
+      "0.6": 15,
+      "1.0": 27
+    },
+    "synergy/Zakeri-Nasrabadi_2023b": {
+      "0.075": 0,
+      "0.15": 0,
+      "0.3": 0,
+      "0.6": 1,
+      "1.0": 5
+    },
+    "synergy/Zanframundo_2022": {
+      "0.075": 1,
+      "0.15": 2,
+      "0.3": 5,
+      "0.6": 12,
+      "1.0": 25
+    },
+    "synergy/van_Ballegooijen_2024": {
+      "0.075": 1,
+      "0.15": 2,
+      "0.3": 2,
+      "0.6": 9,
+      "1.0": 19
+    },
+    "synergy/van_Dis_2019": {
+      "0.075": 6,
+      "0.15": 12,
+      "0.3": 17,
+      "0.6": 37,
+      "1.0": 57
+    },
+    "synergy/van_de_Schoot_2025": {
+      "0.075": 4,
+      "0.15": 7,
+      "0.3": 14,
+      "0.6": 29,
+      "1.0": 55
+    },
+    "synergy/van_der_Valk_2021": {
+      "0.075": 7,
+      "0.15": 10,
+      "0.3": 23,
+      "0.6": 40,
+      "1.0": 71
+    },
+    "vembye/Adult child ratio": {
+      "0.075": 0,
+      "0.15": 2,
+      "0.3": 3,
+      "0.6": 8,
+      "1.0": 16
+    },
+    "vembye/Asylum": {
+      "0.075": 4,
+      "0.15": 12,
+      "0.3": 22,
+      "0.6": 37,
+      "1.0": 68
+    },
+    "vembye/Class size special edu": {
+      "0.075": 2,
+      "0.15": 8,
+      "0.3": 18,
+      "0.6": 41,
+      "1.0": 76
+    },
+    "vembye/Foster adoptive": {
+      "0.075": 2,
+      "0.15": 2,
+      "0.3": 7,
+      "0.6": 13,
+      "1.0": 28
+    },
+    "vembye/Group-based": {
+      "0.075": 2,
+      "0.15": 8,
+      "0.3": 19,
+      "0.6": 33,
+      "1.0": 56
+    },
+    "vembye/NIPH/First episode psychosis": {
+      "0.075": 0,
+      "0.15": 1,
+      "0.3": 1,
+      "0.6": 3,
+      "1.0": 6
+    },
+    "vembye/NIPH/Joint custody": {
+      "0.075": 0,
+      "0.15": 0,
+      "0.3": 1,
+      "0.6": 1,
+      "1.0": 1
+    },
+    "vembye/NIPH/Rotator cuff tears": {
+      "0.075": 2,
+      "0.15": 3,
+      "0.3": 5,
+      "0.6": 8,
+      "1.0": 12
+    },
+    "vembye/NIPH/WHO QES Chronic Pain": {
+      "0.075": 0,
+      "0.15": 1,
+      "0.3": 2,
+      "0.6": 2,
+      "1.0": 7
+    },
+    "vembye/Outreach": {
+      "0.075": 1,
+      "0.15": 6,
+      "0.3": 11,
+      "0.6": 28,
+      "1.0": 45
+    },
+    "vembye/Service learning": {
+      "0.075": 1,
+      "0.15": 4,
+      "0.3": 9,
+      "0.6": 13,
+      "1.0": 23
+    },
+    "vembye/Sport": {
+      "0.075": 0,
+      "0.15": 0,
+      "0.3": 2,
+      "0.6": 4,
+      "1.0": 8
+    },
+    "vembye/Voluntary": {
+      "0.075": 0,
+      "0.15": 2,
+      "0.3": 4,
+      "0.6": 7,
+      "1.0": 8
+    },
+    "vembye/class size": {
+      "0.075": 4,
+      "0.15": 7,
+      "0.3": 10,
+      "0.6": 12,
+      "1.0": 19
+    },
+    "vembye/deployment": {
+      "0.075": 0,
+      "0.15": 0,
+      "0.3": 0,
+      "0.6": 1,
+      "1.0": 1
+    },
+    "vembye/development training": {
+      "0.075": 0,
+      "0.15": 2,
+      "0.3": 5,
+      "0.6": 7,
+      "1.0": 12
+    },
+    "vembye/friends": {
+      "0.075": 0,
+      "0.15": 0,
+      "0.3": 0,
+      "0.6": 0,
+      "1.0": 0
+    },
+    "vembye/inclusion": {
+      "0.075": 0,
+      "0.15": 3,
+      "0.3": 4,
+      "0.6": 7,
+      "1.0": 14
+    }
+  },
+  "policies": {
+    "synergy/Ali_2024": 1.0,
+    "synergy/Anmarkrud_2021": 0.6,
+    "synergy/Boersma-van_Dam_2024": 0.3,
+    "synergy/Brons_2024": 0.6,
+    "synergy/Burska_2023": 1.0,
+    "synergy/Butink_2023": 1.0,
+    "synergy/Dolinska_2022": 1.0,
+    "synergy/Endedijk_2021": 0.6,
+    "synergy/Giesen_2021": 0.6,
+    "synergy/Kapuka_2021": 0.3,
+    "synergy/Maciel_2024": 1.0,
+    "synergy/Mejean_2024": 0.6,
+    "synergy/Monschau_2025": 1.0,
+    "synergy/Moran_2020": 0.3,
+    "synergy/Sanchez-Acedo_2023": 1.0,
+    "synergy/Sanchez-Gomez_2024": 0.15,
+    "synergy/Taschner_2024": 0.6,
+    "synergy/Toffalini_2021": 1.0,
+    "synergy/Tumkaya_2018": 0.3,
+    "synergy/Viguie_2020": 1.0,
+    "synergy/Walker_2018": 0.6,
+    "synergy/Xu_2022": 1.0,
+    "synergy/Zakeri-Nasrabadi_2023a": 0.3,
+    "synergy/Zakeri-Nasrabadi_2023b": 1.0,
+    "synergy/Zanframundo_2022": 1.0,
+    "synergy/van_Ballegooijen_2024": 1.0,
+    "synergy/van_Dis_2019": 0.3,
+    "synergy/van_de_Schoot_2025": 0.6,
+    "synergy/van_der_Valk_2021": 0.3,
+    "vembye/Adult child ratio": 1.0,
+    "vembye/Asylum": 0.3,
+    "vembye/Class size special edu": 0.3,
+    "vembye/Foster adoptive": 1.0,
+    "vembye/Group-based": 0.3,
+    "vembye/NIPH/First episode psychosis": 1.0,
+    "vembye/NIPH/Rotator cuff tears": 1.0,
+    "vembye/NIPH/WHO QES Chronic Pain": 1.0,
+    "vembye/Outreach": 0.6,
+    "vembye/Service learning": 1.0,
+    "vembye/Sport": 1.0,
+    "vembye/Voluntary": 1.0,
+    "vembye/class size": 1.0,
+    "vembye/development training": 1.0,
+    "vembye/inclusion": 1.0
+  },
+  "target_families": [
+    "vembye/class size",
+    "synergy/Mejean_2024",
+    "vembye/Service learning",
+    "synergy/Moran_2020",
+    "synergy/Xu_2022",
+    "vembye/NIPH/First episode psychosis",
+    "synergy/Anmarkrud_2021",
+    "synergy/Taschner_2024",
+    "synergy/Tumkaya_2018",
+    "synergy/Toffalini_2021",
+    "vembye/NIPH/Rotator cuff tears",
+    "synergy/Giesen_2021",
+    "synergy/Viguie_2020",
+    "synergy/Zakeri-Nasrabadi_2023b",
+    "synergy/Burska_2023",
+    "synergy/van_de_Schoot_2025",
+    "vembye/development training",
+    "vembye/Sport",
+    "vembye/Adult child ratio",
+    "synergy/Walker_2018",
+    "synergy/Zakeri-Nasrabadi_2023a",
+    "synergy/Brons_2024",
+    "synergy/Sanchez-Gomez_2024",
+    "synergy/Zanframundo_2022",
+    "synergy/Boersma-van_Dam_2024",
+    "synergy/van_Ballegooijen_2024",
+    "synergy/Kapuka_2021",
+    "vembye/Asylum",
+    "vembye/Voluntary",
+    "synergy/van_Dis_2019"
+  ]
+}

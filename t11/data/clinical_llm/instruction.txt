@@ -1,0 +1,9 @@
+Review: Assessing the research landscape and utility of LLMs in the clinical setting: protocol for a scoping reviewa
+Inclusion
+Articles describing clinical applicability and usage of large language models (LLMs), including in inpatient, outpatient, community, and home settings.
+Articles in English
+Exclusion
+Studies that do not focus on the use of LLMs in the clinical setting (ex: in assisting with expanding medical education, its use in answering standardized exams, or for research purposes).
+Studies that focus solely on the technical design, engineering, commercial, and model function of LLM development or validation.
+Excluding grey literature outside the realm of research archives/non-academic sources (i.e. social media posts, blog posts, newspapers)
+Articles not in English

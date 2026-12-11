@@ -1,0 +1,75 @@
+{
+  "frames_sha256": "c86b66beb1d10baa0a8a3ffd5c69b7750202af4272b3d202b1b75a14ce5dd6e8",
+  "local_cap_usd": "15.00",
+  "models": [
+    "B",
+    "D",
+    "H",
+    "J",
+    "L",
+    "P",
+    "Q"
+  ],
+  "pairs": [
+    [
+      "B",
+      "D"
+    ],
+    [
+      "L",
+      "H"
+    ],
+    [
+      "H",
+      "L"
+    ],
+    [
+      "B",
+      "H"
+    ],
+    [
+      "J",
+      "H"
+    ],
+    [
+      "B",
+      "P"
+    ],
+    [
+      "B",
+      "Q"
+    ],
+    [
+      "L",
+      "P"
+    ],
+    [
+      "L",
+      "Q"
+    ]
+  ],
+  "scope": "Original expert title-and-abstract decisions. The frozen 30-family random sample supports exact finite-bank inference, and the remaining six families are prespecified follow-up. Source decisions are issued before any fresh-family scoring.",
+  "design": {
+    "main_source_arms": "Single and matched four-source on 600 Advances and 120 Drops per arm. Source-majority and exact scored-anchor sensitivity also reported. A prespecified source of admission leads is scoped to its own original Advance census.",
+    "thresholds": {
+      "shared_miss_limit": 0.05,
+      "practical_dependence_gap_band": [
+        -0.03,
+        0.03
+      ]
+    },
+    "benchmark_pairs": {
+      "dependence": "BD",
+      "admission": "LH"
+    },
+    "decision_endpoints": [
+      "source decisions versus target decisions",
+      "same signed dependence class or confirmed practical independence",
+      "false or unresolved admissions",
+      "archive risk and gap interval containment",
+      "expert Drop exclusion yield"
+    ],
+    "family_statistics": "Use exact one-sided hypergeometric limits for fixed pairs and family-level panel outcomes. Count a review family once per endpoint. Treat each recorded pair as conditional on the frozen panel and provide descriptive full-bank counts.",
+    "transfer_safety_rule": "Measure false admission and unconfirmed admission separately whenever a source issues an admit. Pay particular attention to the pilot admission candidate LH and dependence benchmark BD, and report when a source supplies no testable call."
+  }
+}

@@ -1,0 +1,9 @@
+Review: Comparative efficacy of adjuvant non-opioid analgesia in adult cardiac surgical patients: A network meta-analysis [33]
+Inclusion
+Randomized controlled trials
+Studies comparing non-opioid analgesics against other active non-opioid analgesics, placebo, or no additional treatment as adjuvant therapy with standard analgesic management
+Included adult (age ≥ 18) patients undergoing cardiac surgery
+Reported any of the following outcomes: resting postoperative pain scores at 24 hours, 24 hour postoperative opioid consumption, ICU length of stay, duration of mechanical ventilation, incidence of myocardial infarction, delirium, nausea, and vomiting as defined by study investigators
+Exclusion
+Studies enrolling patients undergoing minimally invasive surgery
+Studies assessing nerve blocks and local anesthetics

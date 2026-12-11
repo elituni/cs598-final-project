@@ -1,0 +1,189 @@
+\documentclass[11pt]{article}
+\usepackage{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{amsmath,booktabs,xcolor,balance}
+\title{Certifying Paired AI Screeners: Stratified Audits and the Limits of Transfer}
+\author{Brian Yun Wang \\ University of Illinois Urbana-Champaign}
+\input{confirmatory-values}
+\begin{document}
+\maketitle
+\raggedbottom
+
+\begin{abstract}
+When two AI reviewers both discard a report at title-and-abstract screening, a systematic review can lose relevant evidence. We test a predeployment certificate that bounds the shared miss rate and the second reviewer's conditional dependence on first-reviewer errors. At equal call budgets, a balanced audit improved the probability of a correct decisive dependence finding by at least five percentage points in \FamilyWins{} of \SampleN{} randomly sampled review families. The one-sided 95\% lower bound is \LowerPercent\% in the eligible bank. A second prospective study tested \TransferPairs{} ordered pairs on \TransferBank{} fresh families. In its primary sample, a source admission for the designated candidate was contradicted on \TransferAdmitFalse{} of \TransferSample{} families. A positive-dependence warning for a different pair replicated on \TransferWarnSign{} of \TransferSample{}. An exploratory 95\% joint forecast covered both numeric endpoints on 33 of 34 eligible held-out families for the admission candidate, but its median dependence interval was 103.9 percentage points wide. We find a useful within-archive certificate and limited evidence for transferable admission.
+\end{abstract}
+
+\section{Introduction}
+A systematic review typically screens many titles and abstracts before assessing a much smaller set of full texts. At the first stage, a reviewer should retain a report when its eligibility remains plausible and the abstract leaves material uncertainty. A proposed use of large language models is to exclude a report only when two separately prompted models agree on exclusion. The value of this redundancy depends on whether the models miss the same eligible reports. Two models can have favorable marginal error rates and still miss the same small set of borderline reports.
+
+We ask how to certify a fixed pair before deploying its joint exclusion rule, and when certification on prior labeled reviews applies to another protocol. The first study compares two ways to allocate the same audit budget on a named archive. The second issues source certificates before scoring held-out reviews with their own criteria. A final backtest asks whether review similarity or prediction intervals can support transfer even when source decisions fail.
+
+\section{Related Work}
+\paragraph{AI review screening.} \citet{guo2024} compare automated screening with a consensus of human screeners. \citet{sandner2024} report results against both title-and-abstract and full-text endpoints. \citet{vembye2025} develop human screening benchmarks and study GPT as a second screener. SYNERGY+ supplies expert screening labels for review archives across disciplines \citep{synergyplus2026}. The CLEF Technology-Assisted Reviews track constructs abstract-level and content-level relevance judgments from review references and rerun searches \citep{kanoulas2019}. We use those judgments for method development and original first-stage labels for the primary study. The endpoint is advancement to full text, which can include ultimately excluded papers.
+
+\paragraph{Selective decisions and shared errors.} \citet{jung2025} calibrate when to use an LLM judge's response to control agreement with humans. \citet{angelopoulos2025} formulate finite-sample risk control using calibration data and tests. JuryProbe measures shared false negatives in panels of factuality judges and uses them to route cases to verification \citep{zhou2026}. These approaches help distinguish the quality of an individual verdict from error dependence in a panel. We use paired screening decisions and exact finite-population sampling to bound agreement-based exclusions and the conditional difference between the two reviewers. We retain abstention and use split conformal prediction to test a distinct, new-family claim \citep{lei2018}.
+
+\section{Certificate}
+\subsection{Population and decision}
+Let $Y=1$ indicate an expert Advance and $Y=0$ an expert Drop. Let $D_i$ indicate that reviewer $i$ drops the report. The exclusion rule under evaluation is $D_1D_2=1$. Among expert Advances, define the conditional risks and shared false-exclusion rate
+\begin{align}
+ p_D &= \Pr(D_2=1\mid D_1=1,Y=1),\\
+ p_A &= \Pr(D_2=1\mid D_1=0,Y=1),\\
+ \delta&=p_D-p_A,\\
+ r &= \Pr(D_1=1\mid Y=1)\,p_D.
+\end{align}
+The probabilities here are proportions in a named finite set with frozen model outputs. Positive $\delta$ means the second reviewer misses more often when the first reviewer also misses. Negative $\delta$ means the opposite. The difference measures association under the deployed operating rule. The procedure reports an undefined gap when either conditioning group is empty.
+
+The research gate requires a shared miss rate no greater than 5\% and a conditional dependence gap in the interior of $[-.03,.03]$. Given simultaneous intervals, admit when the risk upper bound is at most .05 and the gap interval lies strictly within the band. Reject when the risk lower bound exceeds .05 or the gap interval lies strictly outside the band on either side. In all remaining cases, the certificate abstains. A gap touching a tolerance boundary leaves the dependence finding inconclusive. The thresholds define a testable policy. The 5\% limit is not offered as a universal evidence-review requirement.
+
+\subsection{Audit allocation and exact intervals}
+The auditor has archived human labels and a census of first-reviewer votes. Among expert Advances let $M$ be the number of first-reviewer misses and $C$ the number of correct advances. For an audit budget $b$, draw $a_D$ records without replacement from the misses and $a_A=b-a_D$ from the correct group. The balanced design gives the miss stratum $\min\{M,\max(\lfloor b/2\rfloor,b-C)\}$ slots. It censuses a stratum when its size falls below its quota and reallocates the unused slots. This rule can be used before seeing any second-reviewer votes.
+
+The uniform comparator draws $b$ records from the entire Advance frame. Its realized $a_D$ is hypergeometric with parameters $M+C,M,b$. Conditional on $a_D$, the samples within the two groups are uniform and independent, so both comparators use the same interval construction. A stratum with population size $n_j$, audit size $a_j$ and unknown number $T_j$ of second-reviewer misses has audited miss count $X_j\sim\operatorname{Hypergeom}(n_j,T_j,a_j)$. Invert both tails to obtain $[\ell_j,u_j]$ for $T_j$. Use a tail size of $.05/(2k)$ where $k$ is the number of noncensused, nonempty strata. An unobserved stratum keeps its full feasible range and a censused stratum has a point interval.
+
+When $M$ and $C$ are positive, project the simultaneous count region onto the two endpoints
+\begin{align}
+ I_r &= [\ell_D,u_D]/(M+C),\\
+ I_\delta &= [\ell_D/M-u_A/C,\ u_D/M-\ell_A/C].
+\end{align}
+Bonferroni's inequality and exact tail inversion imply at least 95\% joint coverage for a fixed audit look, conditional on the finite frame and the first-reviewer census. This holds for the uniform audit after conditioning on its allocation and therefore also before the allocation is realized. Dependence or heterogeneity among reports can affect the fixed outcomes without changing the sampling law. An audit that chooses strata using observed second-reviewer votes, or that stops on its first decisive result, would require a different analysis. The first reviewer's false-exclusion rate is $M/(M+C)$, and the second reviewer\'s count bounds are $[\ell_D+\ell_A,u_D+u_A]$. Auditing expert Drops separately estimates false advances and exclusion workload.
+
+The first-miss stratum directly determines $r$. Both strata inform $\delta$. Reporting a sampled count for each group separates inconclusive intervals from undefined gaps. The auditor uses existing expert decisions to identify first-reviewer misses. In an unlabeled target, identifying these misses carries a separate human cost.
+
+\subsection{Source mixtures and transfer}
+For source samples without a Reviewer~1 census, bound the four vote cells $(DD,DK,KD,KK)$ within each expert label by exact hypergeometric inversion. Split the error budget across uncertain review-by-label cells. The single-source arm projects its cell bounds onto $r$ and $\delta$. The four-source arm first combines the bounded cell proportions with equal review weights, then projects the finite mixture. Source majority requires the same decisive action on at least three of these four per-review certificates.
+
+The scored target census supplies the reference. A correct decision matches a decisive target gate outcome. Opposed decisions, abstentions and unresolved targets are reported separately. For dependence we also require the correct sign or practical independence, even when two gates both reject. Risk containment and gap containment are separate endpoints. The latter uses only targets where both conditioning groups exist.
+
+\section{Method development}
+\subsection{From the original study to the hosted pilot}
+The original Qwen3.5-4B and GPT-6 Luna source had four first-reviewer misses, all repeated by the second reviewer. The held-out SSRI review had no first-reviewer miss, leaving its gap undefined. We first tested whether multiple historical sources could improve transfer at the same workload.
+
+\paragraph{Known-answer checks.}
+At census, independent reviewers each missing 10\% were admitted. Independent 30\% missers and an echoing 10\% pair were rejected, and a zero-first-miss pair abstained. At a matched 114-record budget, four-source audits abstained on all 1,000 draws per case. Matching the 10\% margins across source and echo target still produced a false admission.
+
+The hosted pilot crossed four reviewers as six ordered pairs. It used Qwen3.5-35B-A3B, Gemma 3 27B, Llama 3.3 70B and Mistral Small 3.2 24B routed through OpenRouter. We switched from four-report batches to single-report calls when a development check found eight changes in 32 paired comparisons. The two pilot targets were a cardiac surgery intervention review with 340 expert Advances and a clinical LLM scoping review with 16. Both source allocations used 78 Advances and 36 Drops. Both correctly rejected all 12 pair-target comparisons. The four-source certificate contained 4 of 12 shared-miss rates and 10 of 12 gaps. The single-source certificate contained zero of either. Because the six comparisons on a target shared the same reports, we did not use them as independent family-level evidence.
+
+\subsection{Motivation for a second iteration}
+The pilot showed two problems with using more topics at a small fixed budget. The effective sample for the first conditional rate depended on how many first-reviewer misses the source data contained. Spreading the budget across reviews also widened the intervals. We changed the allocation within a review to address the first problem and retained the source-mixture comparison as a secondary transfer question.
+
+We checked the new allocation on already examined hosted and CLEF material. The latter used frozen votes from the second replication of \citet{quinelen2026}. Among 272 development comparisons with a defined gap and a first-reviewer miss rate at most 25\%, 270 had an average dependence interval at least five points narrower, and 130 improved the correct decisive share by at least five points. The same families recur across model pairs and audit budgets in those counts. The subsequent study removed pilot titles and their review families, froze a new bank, and used one ordered pair and one outcome per held-out family.
+
+\section{Confirmatory evaluation}
+\subsection{Constructing the review bank}
+We considered original first-stage labels from the SYNERGY+ v4.0 release and stage-specific RIS exports associated with the Vembye benchmark. We required published criteria, original Advance and Drop labels, a title and abstract for each report, and at least 30 distinct usable reports in each expert class. We linked reviews with substantial Advance-title overlap, removed overlapping titles across roles, and removed titles previously scored during development. Ambiguous labels for normalized duplicate titles were excluded. The SYNERGY+ reconstruction used released open-access abstract text and the original first-stage label by OpenAlex identifier. Reconstructed CLEF labels and final full-text inclusion proxies stayed outside the confirmatory bank.
+
+Four disjoint families supplied the source evidence. We used the largest qualifying archive, the Vembye TF review, as the single-source anchor. Three additional source reviews were selected by a seeded draw. The resulting target candidate bank had \RawFamilies{} families. From each original class in each family, the frame contains up to 120 random expert Advances and 40 random expert Drops. Every sampled report has a deterministic ID. This cap defines the finite review frames for the evaluation. The estimates describe the retained reports under the named sampling and eligibility rules.
+
+\subsection{Fixed reviewer roles and operating points}
+Reviewer 1 was Gemma 3 27B and blinded Reviewer 2 was Mistral Small 3.2 24B. Both used DeepInfra FP8 endpoints with provider fallback disabled. The single-report prompt supplied the criteria, title, abstract and opaque identifier. Human labels and the other reviewer's votes stayed out of each request. The temperature was zero and at most 48 completion tokens were allowed. In a transport amendment during Reviewer 1 scoring and before any Reviewer 2 calls, we set unusable verdicts to Advance for follow-up and retained their raw receipts.
+
+The study targets high-recall first-reviewer regimes. A prespecified nested grid retains fractions $1,.60,.30,.15,.075$ of Reviewer 1's Drop votes using a fixed hash of each report ID. The remaining Drops become Advances. In each target family we used the largest grid setting with at least two misses and at most 25\% misses among its expert Advances. This choice uses expert labels and Reviewer 1 votes, before Reviewer 2 scoring. It conditions the study population and does not tune the audit by its result. \BankN{} of \RawFamilies{} candidates qualified, and we made a uniform seeded draw of \SampleN{} families from the eligible bank.
+
+For transfer we instead applied the same fixed retained-drop fraction of .30 on every source and target. Each source arm used 100 Advances and 40 Drops. The four-source arm used 25 and 10 from each source, including the anchor. The full source scoring frames were used to replay the samples. We issued and saved the matched source certificates before requesting any target Reviewer 2 votes. The target outcomes used the second-reviewer census. This split prevents target decisions from altering an issued source certificate.
+
+\subsection{Matched workload and primary endpoint}
+On each held-out family, both audit designs used half the expert Advance frame rounded down, capped at 60. Each arm used the same \AuditCalls{} total Reviewer 2 calls in the matched audit comparison. The full second-reviewer census supplied the reference risk and gap, and its records were reused to evaluate all possible audit draws. The two arms have the same first-reviewer census and the same reference labels. No additional model call was required to evaluate another audit allocation.
+
+For each allocation, we enumerate all possible observed second-reviewer miss counts with their hypergeometric weights. A dependence finding is correct and decisive if the interval supports the census class: meaningful positive dependence, meaningful negative dependence, or practical independence. Inconclusive calls contribute zero. For the uniform arm we average over the exact allocation distribution. For the balanced arm the allocation is fixed. The resulting probability is conditional on the full frozen vote frame. Enumeration removes simulation error and avoids treating repeated hypothetical audits as independent studies.
+
+Before held-out scoring we defined a family win as a gain of at least five percentage points in this probability. Our one-sided primary test at $\alpha=.05$ asks whether the share of wins in the eligible finite bank exceeds one half. Under at most $\lfloor N/2\rfloor$ wins among $N$ eligible families, the least favorable null uses $\lfloor N/2\rfloor$ wins. The count observed in the sample of $n$ follows a hypergeometric law at that boundary. We invert its upper tail to obtain a one-sided 95\% lower confidence bound on the bank's win fraction. This test does not invoke an independent superpopulation of reviews. With 44 eligible families, 19 wins in the sample suffice for rejection. An alternative of 33 wins among the 44 guarantees at least 19 in any draw of 30. This power calculation targets the family-level threshold and does not characterize power to admit a particular pair.
+
+\begin{figure*}[t]
+\centering
+\input{confirmatory-gain}
+\caption{Exact gain at equal audit workload, with one bar per held-out family. The orange line marks the five-point improvement threshold. Bars ending to its left fell below the primary win criterion.}
+\label{fig:gain}
+\end{figure*}
+
+\section{Results}
+\subsection{Primary comparison}
+The held-out frames supplied \ExpertAdvances{} expert Advances, including \TotalMisses{} first-reviewer misses, and \ExpertDrops{} Drops. The matched audit sizes ranged from 15 to 60. Across families, the average probability of a correct decisive dependence call rose from \UniformCorrect\% under uniform auditing to \BalancedCorrect\% under balanced auditing. The mean gain was \GapGain{} percentage points and the median gain was \MedianGain{} points. Figure~\ref{fig:gain} shows the family distribution, including six gains below the prespecified threshold.
+
+\FamilyWins{} of \SampleN{} families met the five-point criterion. At most \NullCount{} wins can exist in the entire bank under the null. Since the random sample alone contains \FamilyWins{}, the observed count lies outside the null's support and its exact hypergeometric $p$-value is mathematically zero. This is a feature of the finite-bank design. The data leave uncertainty about the total number of winning families. The one-sided 95\% lower confidence bound is \LowerCount{} of \BankN{} families (\LowerPercent\%). The health subgroup had \HealthyWins{} wins in \HealthyTotal{} reviews, and the narrower clinical intervention subgroup had \ClinicalWins{} in \ClinicalTotal{}. We report both subgroups descriptively.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Expected endpoint (\% or pp) & Uniform & Balanced\\
+\midrule
+Correct decisive gap class (\%) & \UniformCorrect & \BalancedCorrect\\
+Gap interval width (pp) & \UniformGapWidth & \BalancedGapWidth\\
+Shared-miss interval width (pp) & \UniformMissWidth & \BalancedMissWidth\\
+Joint coverage (\%) & \UniformCoverage & \BalancedCoverage\\
+Correct gate rejection (\%) & \UniformReject & \BalancedReject\\
+Gate abstention (\%) & \UniformAbstain & \BalancedAbstain\\
+\bottomrule
+\end{tabular}
+\caption{Design expectations over the \SampleN{} held-out Advance frames. Both arms used the same number of Reviewer 2 calls in every family. Each family receives equal weight.}
+\label{tab:audit}
+\end{table}
+
+\subsection{Coverage and agreement-gate decisions}
+The balanced audit narrowed the average dependence interval by 37.1 percentage points (Table~\ref{tab:audit}). With at most one-quarter of Advances missed by Reviewer 1 and an audit budget of half the frame, the balanced design could census the miss stratum in every selected family. Therefore its shared-miss interval had zero width for the frozen frame. Uncertainty about the second-reviewer miss rate in the correct stratum remained, which kept some dependence decisions inconclusive. The observed minimum joint coverage across held-out frames was \BalancedMinCoverage\% for the balanced design and \UniformMinCoverage\% for the uniform design under their exact audit distributions.
+
+The census-based gate rejected the pair on all \SampleN{} primary operating configurations. The gap was meaningfully positive in 28 families, meaningfully negative in one, and practically independent in one. The latter still exceeded the shared-miss cap. Both audits had zero incorrect decision probability on these frames. This comparison therefore measures correct rejection and abstention. Without a verifier, Reviewer~1 missed a family-average \RoneMissRate\% of expert Advances. Uncertified agreement would auto-exclude \BothMissRate\% and deploy in all 30 families. A separate panel study supplies admission cases.
+
+\subsection{Prospective source transfer}
+In the first transfer test, the single source correctly rejected on \SourceCorrect{} of \SampleN{} families, with \TransferUnresolved{} unresolved. Four-source and source-majority decisions abstained throughout. The single-source risk interval contained \SingleRiskHits{} target rates. The four-source interval contained \FourRiskHits{}. Wider bounds covered more targets while yielding fewer decisions.
+
+\paragraph{New review families and pairs.} We constructed a second bank of \TransferBank{} previously unscored review families from SYNERGY+, Vembye, and the education archives of \citet{campos2024}. After excluding linked reviews and duplicate titles, we froze a random primary sample of \TransferSample{} and a \TransferReserve{}-family follow-up. Expert Advance votes were censused (\TransferAdvances{} records). We sampled up to 60 expert Drops per family for workload (\TransferDrops{} total). Seven model and prompt configurations formed \TransferPairs{} ordered pairs with blinded responses and no seeded changes to the first reviewer's outputs. The source bank was disjoint and used matched single- and four-source audits of 600 Advances and 120 Drops each. Additional source certificates covered the scored anchor subframe and a preselected admission candidate, Viguie 2020. We issued all decisions before scoring fresh targets. A dependent call counted as confirmed only when the target gap had the same direction outside the tolerance band. Family-level limits invert the exact hypergeometric sampling law on the frozen bank. Repeated pairs on a family do not supply new family observations.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Issued finding & Confirmed & Opposed & Unclear\\
+\midrule
+Positive gap, BD & \TransferWarnSign & \TransferWarnOpposite & \TransferWarnGapUnresolved\\
+Negative gap, HL & \TransferNegativeSign & \TransferNegativeOpposite & \TransferNegativeGapUnresolved\\
+Admit, LH & \TransferAdmitCorrect & \TransferAdmitFalse & \TransferAdmitUnresolved\\
+Admit, JH & \TransferSecondCorrect & \TransferSecondFalse & \TransferSecondUnresolved\\
+Admit, LQ & \TransferStrictCorrect & \TransferStrictFalse & \TransferStrictUnresolved\\
+\bottomrule
+\end{tabular}
+\caption{Source calls on the \TransferSample{} randomly drawn fresh families. A confirmed gap has the same dependence class. An opposed call has a different decisive target class. Unclear denotes target abstention. BD is the designated warning and LH is the designated admission.}
+\label{tab:transfer}
+\end{table}
+
+\paragraph{Directional warnings.} Gemma 3 27B followed by Mistral Small (BD) had a positive-dependence warning from both matched source arms. The same sign replicated on \TransferWarnSign{} of \TransferSample{} families, with one opposite sign and three unresolved (Table~\ref{tab:transfer}). The one-sided 95\% lower bound is \TransferWarnLower\% in the frozen bank. The source shared-miss interval contained only \TransferWarnRiskHits{} target rates. The negative-dependence warning for Mistral Nemo followed by Haiku (HL) replicated on just \TransferNegativeSign{} families, although that source rejection agreed with \TransferNegativeCorrect{} target rejections. Agreement on the gate can coexist with disagreement on the reason for rejection.
+
+\paragraph{Admissions.} On the historical census of \TransferLeadAdvances{} Advances, Haiku 4.5 followed by Mistral Nemo (LH) missed none jointly and excluded \TransferLeadYield\% of sampled expert Drops. The admission was false on \TransferAdmitFalse{} of \TransferSample{} targets and confirmed on \TransferAdmitCorrect{}. The one-sided 95\% lower bound on false admissions is \TransferAdmitLower\% in the bank. Shared misses exceeded 5\% on \TransferAdmitHighRisk{} sampled targets. DeepSeek followed by Nemo (JH) yielded the same counts. Haiku followed by the conservative DeepSeek prompt (LQ) confirmed \TransferStrictCorrect{} admissions and contradicted \TransferStrictFalse{}. A separate strict Nemo configuration fell back to human advancement on almost every record. With Haiku first, its admission held on \TransferControlCorrect{} targets, but it excluded none of the expert Drops. Across all \TransferBank{} families, LH gave \TransferAdmitAllFalse{} false admissions and BD replicated positive dependence \TransferWarnAllSign{} times.
+
+\paragraph{Source and audit choices.} The single-source, four-source and majority procedures made \TransferOneCorrect{}, \TransferFourCorrect{} and \TransferMajorityCorrect{} correct decisive calls among 270 pair--family comparisons. The single source also made \TransferOneFalseReject{} false rejections, versus \TransferFourFalseReject{} from the mixture. On the family unit, the single source had more correct decisive calls in \TransferFourLosses{} of \TransferSample{} families and fewer in \TransferFourWins{}. Omitting pairs with the strict Nemo fallback left \TransferNaturalWins{} descriptive single-source wins. At a separate matched budget of 300 expert Advances from the scored anchor, balanced source auditing produced \TransferAuditBalanced{} correct decisive calls versus \TransferAuditUniform{} under uniform auditing. Both procedures made \TransferAuditBalancedNatural{} after excluding the fallback pairs. Better allocation in a source archive does not establish transport to different screening protocols.
+
+\section{Can a new review be forecast?}
+\paragraph{Comparability search.}
+On the same 36 fresh families, we ranked targets for the Viguie LH admission without using their outcomes to build the ranking. At 50\% retention, criteria-only TF--IDF cosine retained three of six actual admissions, identical to random selection in expectation. The best of seven fixed scores ranked targets by total variation between source and target four-cell vote proportions. It retained all six admissions but also 12 false ones. The exact maximum-over-rules permutation tail was .045 under uniform placement of the six admissions. The bank was reused for exploration, and weights reconstruct vote composition from expert-labeled strata. A live version would need a representative paired-vote scout. The result does not validate a prospective rule.
+
+\paragraph{Joint prediction.}
+We removed the admission thresholds and predicted both numeric outcomes. Each outer fold held out a family, fit a center and endpoint scales on 16 others, and calibrated on 19. Candidate centers were the pooled median or medians of neighbors by criteria or vote mix, selected within the fitting set. For each calibration family, take the maximum standardized residual over the available outcomes. At 95\%, the cutoff is the largest of 19 scores, the $\lceil.95(19+1)\rceil$-th order statistic. Inverting that score yields a rectangle clipped to $[0,1]$ for $r$ and $[-1,1]$ for $\delta$, with an additional undefined-gap outcome. Exchangeable calibration and test families give marginal joint coverage for a new family. This assumption and conditional coverage for any particular review remain unverified.
+
+The fit-selected LH rectangle covered both numeric outcomes in 33 of 34 families with defined gaps, or 35 of 36 including the undefined outcome. Median widths were 43.3 and 103.9 percentage points for $r$ and $\delta$. Ten alternate splits covered 30--33 of 34 numeric pairs. Asymmetric scaling reduced the gap width to 82.4 points but increased shared-miss width to 51.4. Across 11 split orders, vote neighbors, combined text and vote neighbors, ridge and vote-cell transport failed to reliably narrow both intervals versus pooled calibration. The pooled split medians were 55.9 and 79.6 points, versus 60.4 and 104.6 for vote neighbors. On the Wilson disease review, observed $r=4.2\%$ and $\delta=+4.8$ points fell inside $[0,37.9]\%$ and $[-51.9,51.9]$ points.
+
+\section{Discussion and limitations}
+\paragraph{Where the certificate helps.}
+The stratified audit improves how a fixed reviewer-call budget resolves dependence on existing labeled reviews. Its 95\% guarantee is for sampling a named finite frame at a fixed look. The family test is likewise about the frozen bank. Transferring a historical warning was sometimes informative, but viable source admissions often failed. More source topics at matched workload broadened intervals and sometimes increased abstention.
+
+\paragraph{Human effort and scope.}
+A separate replay with expert labels already available compared equal 60-call target audits. On 21 partially audited LH families, the median expected gap width fell from 21.2 to 13.5 points with size-adaptive allocation. In a replay of 300 uniformly sampled human adjudications, partially covered families would expose a median of only 6.3 first-reviewer misses among Advances. Such labels informed the retrospective evaluation and are required for direct target auditing. They are unavailable to the source-only certificate. We used frozen provider routes and single model votes, so model-run variability remains unmeasured. Public archive overlap and training exposure cannot be ruled out. The endpoint is first-stage advancement, before full-text eligibility.
+
+\paragraph{Costs.}
+The confirmatory study used \AuditPackets{} scoring requests for USD \StudySpend{}. The extension used \TransferPackets{} requests, \TransferPromptTokens{} prompt tokens and \TransferCompletionTokens{} completion tokens for USD \TransferSpend{}. Total charges including pilots were USD \CombinedSpend{}. We collected zero new expert labels. For a prepared archive and pair we estimate \StaffMinutes{} active staff minutes for checks, setup and interpretation, excluding archive curation, labeling and unattended inference. The offline certificate took a median of \CertificateSeconds{} seconds in \TimingTrials{} runs.
+
+\section{Conclusion}
+Before use on a labeled archive, a paired certificate can bound individual and shared errors and measure the sign and magnitude of conditional error association. Targeting first-reviewer misses made that evidence more decisive at equal workload. The prospective replay supports one directional warning and contradicts most of the lead source admissions. We cannot certify a new unlabeled review from a prior favorable certificate. Neither topical similarity nor reconstruction from paired votes yielded a validated, useful narrow interval for both outcomes.
+
+\section*{Reproducibility}
+\href{https://github.com/elituni/task10-certifier/tree/task11-final}{Task 11 GitHub release} includes methods, prompts, model routes, splits, archived votes, receipt accounting and offline replay. Original request replay verified source issuance before target scoring. The release replays frozen votes and excludes report abstracts.
+
+\clearpage
+\balance
+\newcommand{\ConfirmatoryReferences}{}
+\input{references}
+\end{document}

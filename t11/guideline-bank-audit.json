@@ -1,0 +1,299 @@
+{
+  "source": "https://osf.io/vt3n4/",
+  "works": {
+    "Distal_radius_fractures_approach.csv": {
+      "class_counts": {
+        "expert_inclusion": {
+          "0": 189,
+          "1": 6
+        },
+        "fulltext_inclusion": {
+          "0": 190,
+          "1": 5
+        },
+        "noisy_inclusion": {
+          "0": 184,
+          "1": 11
+        }
+      },
+      "complete_title_and_abstract": 182,
+      "download": "https://osf.io/download/dp985/",
+      "keys_present": 195,
+      "rows": 195,
+      "sha256": "4cd8c624aff1a9b553f2f9ed28fbaf15118aff3603602bae5c09f0bfd8b4a6bf"
+    },
+    "Distal_radius_fractures_closed_reduction.csv": {
+      "class_counts": {
+        "expert_inclusion": {
+          "0": 273,
+          "1": 4
+        },
+        "fulltext_inclusion": {
+          "0": 273,
+          "1": 4
+        },
+        "noisy_inclusion": {
+          "0": 269,
+          "1": 8
+        }
+      },
+      "complete_title_and_abstract": 256,
+      "download": "https://osf.io/download/m7q8z/",
+      "keys_present": 277,
+      "rows": 277,
+      "sha256": "2f963ea6a212e73404df97d354cf82905ec1d55528187142d08a121c6e041995"
+    },
+    "Hallux_valgus_prognostic.csv": {
+      "class_counts": {
+        "expert_inclusion": {
+          "0": 626,
+          "1": 14
+        },
+        "fulltext_inclusion": {
+          "0": 628,
+          "1": 12
+        },
+        "noisy_inclusion": {
+          "0": 620,
+          "1": 20
+        }
+      },
+      "complete_title_and_abstract": 628,
+      "download": "https://osf.io/download/742au/",
+      "keys_present": 640,
+      "rows": 640,
+      "sha256": "188ff7103e5ab86aadc9a80b28dfc1108bd88e52d18723266dfe0013695dc617"
+    },
+    "Head_and_neck_cancer_bone.csv": {
+      "class_counts": {
+        "expert_inclusion": {
+          "0": 291,
+          "1": 20
+        },
+        "fulltext_inclusion": {
+          "0": 300,
+          "1": 11
+        },
+        "noisy_inclusion": {
+          "0": 277,
+          "1": 34
+        }
+      },
+      "complete_title_and_abstract": 298,
+      "download": "https://osf.io/download/ufnpy/",
+      "keys_present": 311,
+      "rows": 311,
+      "sha256": "ee74cbf990f8a3f1407057cdf950c19a4b5f2d0b9390b60c2d261f4be7293ff4"
+    },
+    "Head_and_neck_cancer_imaging.csv": {
+      "class_counts": {
+        "expert_inclusion": {
+          "0": 47,
+          "1": 9
+        },
+        "fulltext_inclusion": {
+          "0": 48,
+          "1": 8
+        },
+        "noisy_inclusion": {
+          "0": 38,
+          "1": 18
+        }
+      },
+      "complete_title_and_abstract": 56,
+      "download": "https://osf.io/download/r5y9v/",
+      "keys_present": 56,
+      "rows": 56,
+      "sha256": "c01e99b6f57ae97f9e449d301a6503c055cd45fa20454fa2b5a6e47ac8725ef0"
+    },
+    "Obstetric_emergency_training.csv": {
+      "class_counts": {
+        "expert_inclusion": {
+          "0": 176,
+          "1": 12
+        },
+        "fulltext_inclusion": {
+          "0": 181,
+          "1": 7
+        },
+        "noisy_inclusion": {
+          "0": 170,
+          "1": 18
+        }
+      },
+      "complete_title_and_abstract": 172,
+      "download": "https://osf.io/download/b78cp/",
+      "keys_present": 188,
+      "rows": 188,
+      "sha256": "4e62a928ab37cf6f7e8d67eebd33532f4ffedbe38f2ddb2a33021cfc3845d54f"
+    },
+    "Post_intensive_care_treatment.csv": {
+      "class_counts": {
+        "expert_inclusion": {
+          "0": 413,
+          "1": 22
+        },
+        "fulltext_inclusion": {
+          "0": 429,
+          "1": 6
+        },
+        "noisy_inclusion": {
+          "0": 326,
+          "1": 109
+        }
+      },
+      "complete_title_and_abstract": 382,
+      "download": "https://osf.io/download/np7r8/",
+      "keys_present": 435,
+      "rows": 435,
+      "sha256": "21c7028df7bfd7d852a94461740b2c6cdce1879d28d1f75d40dd90ad4feb5f71"
+    },
+    "Pregnancy_medication.csv": {
+      "class_counts": {
+        "expert_inclusion": {
+          "0": 383,
+          "1": 45
+        },
+        "fulltext_inclusion": {
+          "0": 383,
+          "1": 45
+        },
+        "noisy_inclusion": {
+          "0": 383,
+          "1": 45
+        }
+      },
+      "complete_title_and_abstract": 386,
+      "download": "https://osf.io/download/bhc82/",
+      "keys_present": 428,
+      "rows": 428,
+      "sha256": "11cf5bbc976463daab5b5e754d18fd91c6a0f08716bbfa9ab7c25b93c77284bf"
+    },
+    "Shoulder_replacement_diagnostic.csv": {
+      "class_counts": {
+        "expert_inclusion": {
+          "0": 341,
+          "1": 1
+        },
+        "fulltext_inclusion": {
+          "0": 341,
+          "1": 1
+        },
+        "noisy_inclusion": {
+          "0": 339,
+          "1": 3
+        }
+      },
+      "complete_title_and_abstract": 329,
+      "download": "https://osf.io/download/hmv2c/",
+      "keys_present": 342,
+      "rows": 342,
+      "sha256": "53b2a7f49c13bdc873a325413cd3a88e27736b95e264e7efe33ae81605bd3bd3"
+    },
+    "Shoulder_replacement_surgery.csv": {
+      "class_counts": {
+        "expert_inclusion": {
+          "0": 393,
+          "1": 4
+        },
+        "fulltext_inclusion": {
+          "0": 393,
+          "1": 4
+        },
+        "noisy_inclusion": {
+          "0": 391,
+          "1": 6
+        }
+      },
+      "complete_title_and_abstract": 376,
+      "download": "https://osf.io/download/h53n9/",
+      "keys_present": 397,
+      "rows": 397,
+      "sha256": "0ad6b4aa54e6420e025426ef5521cb9fdac9fa22ce23f8df81bbbed95c585fd3"
+    },
+    "Shoulderdystocia_positioning.csv": {
+      "class_counts": {
+        "expert_inclusion": {
+          "0": 213,
+          "1": 5
+        },
+        "fulltext_inclusion": {
+          "0": 214,
+          "1": 4
+        },
+        "noisy_inclusion": {
+          "0": 212,
+          "1": 6
+        }
+      },
+      "complete_title_and_abstract": 208,
+      "download": "https://osf.io/download/5ktya/",
+      "keys_present": 218,
+      "rows": 218,
+      "sha256": "06fbd3eccee44c0df075f46d48a226bec057deaddb1b9ae15547ad25ef544d14"
+    },
+    "Shoulderdystocia_recurrence.csv": {
+      "class_counts": {
+        "expert_inclusion": {
+          "0": 330,
+          "1": 5
+        },
+        "fulltext_inclusion": {
+          "0": 331,
+          "1": 4
+        },
+        "noisy_inclusion": {
+          "0": 330,
+          "1": 5
+        }
+      },
+      "complete_title_and_abstract": 298,
+      "download": "https://osf.io/download/2kc3a/",
+      "keys_present": 335,
+      "rows": 335,
+      "sha256": "c8adb718113b6f34004b048fc49e49d2ddd0d859a7075f3cead0e166aadf0019"
+    },
+    "Total_knee_replacement.csv": {
+      "class_counts": {
+        "expert_inclusion": {
+          "0": 464,
+          "1": 16
+        },
+        "fulltext_inclusion": {
+          "0": 471,
+          "1": 9
+        },
+        "noisy_inclusion": {
+          "0": 445,
+          "1": 35
+        }
+      },
+      "complete_title_and_abstract": 459,
+      "download": "https://osf.io/download/tj7n3/",
+      "keys_present": 480,
+      "rows": 480,
+      "sha256": "cbbfc39a45bf502d4bb89a9542047914fea79c8aecbbcb4ba062104fb48ae60a"
+    },
+    "Vascular_access.csv": {
+      "class_counts": {
+        "expert_inclusion": {
+          "0": 762,
+          "1": 10
+        },
+        "fulltext_inclusion": {
+          "0": 764,
+          "1": 8
+        },
+        "noisy_inclusion": {
+          "0": 751,
+          "1": 21
+        }
+      },
+      "complete_title_and_abstract": 728,
+      "download": "https://osf.io/download/7hjc5/",
+      "keys_present": 772,
+      "rows": 772,
+      "sha256": "730b2300b970c95bc56b1d29ff934b811b725c50497880f5ed91ce260bc2ae05"
+    }
+  }
+}

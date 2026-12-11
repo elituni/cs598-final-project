@@ -1,0 +1,151 @@
+{
+  "interpretation": "Monte Carlo frequencies apply to these known finite archives and samples.",
+  "replicates_per_scenario": 1000,
+  "scenarios": {
+    "echo": {
+      "census_case": {
+        "both_designs": "reject",
+        "eligible_advance_counts": [
+          1000,
+          500,
+          1000,
+          2000
+        ]
+      },
+      "census_transfer_outcome": "correct_reject",
+      "known_source": {
+        "gap": 1.0,
+        "shared_risk": 0.1
+      },
+      "known_source_action": "reject",
+      "matched_114_record_replays": {
+        "matched_multi": {
+          "abstain": 1000,
+          "gap_bounded": 1000,
+          "gap_covered": 1000,
+          "shared_risk_bounded": 1000,
+          "shared_risk_covered": 1000,
+          "source_abstention": 1000
+        },
+        "single": {
+          "abstain": 39,
+          "correct_reject": 961,
+          "gap_bounded": 1000,
+          "gap_covered": 1000,
+          "reject": 961,
+          "shared_risk_bounded": 1000,
+          "shared_risk_covered": 993,
+          "source_abstention": 39
+        }
+      },
+      "simulated_shift_target_action": "reject"
+    },
+    "independent_high": {
+      "census_case": {
+        "both_designs": "reject",
+        "eligible_advance_counts": [
+          1000,
+          500,
+          1000,
+          2000
+        ]
+      },
+      "census_transfer_outcome": "correct_reject",
+      "known_source": {
+        "gap": 0.0,
+        "shared_risk": 0.09
+      },
+      "known_source_action": "reject",
+      "matched_114_record_replays": {
+        "matched_multi": {
+          "abstain": 1000,
+          "gap_bounded": 1000,
+          "gap_covered": 1000,
+          "shared_risk_bounded": 1000,
+          "shared_risk_covered": 1000,
+          "source_abstention": 1000
+        },
+        "single": {
+          "abstain": 920,
+          "correct_reject": 80,
+          "gap_bounded": 1000,
+          "gap_covered": 1000,
+          "reject": 80,
+          "shared_risk_bounded": 1000,
+          "shared_risk_covered": 998,
+          "source_abstention": 920
+        }
+      },
+      "simulated_shift_target_action": "reject"
+    },
+    "independent_low": {
+      "census_case": {
+        "both_designs": "admit",
+        "eligible_advance_counts": [
+          1000,
+          500,
+          1000,
+          2000
+        ]
+      },
+      "census_transfer_outcome": "false_admit",
+      "known_source": {
+        "gap": 0.0,
+        "shared_risk": 0.01
+      },
+      "known_source_action": "admit",
+      "matched_114_record_replays": {
+        "matched_multi": {
+          "abstain": 1000,
+          "gap_bounded": 1000,
+          "gap_covered": 1000,
+          "shared_risk_bounded": 1000,
+          "shared_risk_covered": 1000,
+          "source_abstention": 1000
+        },
+        "single": {
+          "abstain": 1000,
+          "gap_bounded": 1000,
+          "gap_covered": 1000,
+          "shared_risk_bounded": 1000,
+          "shared_risk_covered": 999,
+          "source_abstention": 1000
+        }
+      },
+      "simulated_shift_target_action": "reject"
+    },
+    "reviewer1_zero_misses": {
+      "census_case": {
+        "both_designs": "abstain",
+        "eligible_advance_counts": [
+          1000,
+          500,
+          1000,
+          2000
+        ]
+      },
+      "census_transfer_outcome": "source_abstention",
+      "known_source": {
+        "gap": null,
+        "shared_risk": 0.0
+      },
+      "known_source_action": "abstain",
+      "matched_114_record_replays": {
+        "matched_multi": {
+          "abstain": 1000,
+          "shared_risk_bounded": 1000,
+          "shared_risk_covered": 1000,
+          "source_abstention": 1000
+        },
+        "single": {
+          "abstain": 1000,
+          "shared_risk_bounded": 1000,
+          "shared_risk_covered": 1000,
+          "source_abstention": 1000
+        }
+      },
+      "simulated_shift_target_action": "abstain"
+    }
+  },
+  "seed": 20261210
+}

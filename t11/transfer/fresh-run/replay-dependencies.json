@@ -1,0 +1,20 @@
+{
+  "python": "3.14.10",
+  "sha256": {
+    "t11/expansion/confirmatory.py": "3789830be63baee221e379ab0a1c489fc64e91ca1a9b738de2f1e912426fc9ba",
+    "t11/expansion/confirmatory_protocol.json": "9e8ba95417330c73328c2b007beff0c4cc74a8937efcaff7eb4417947090e1e8",
+    "t11/expansion/prepare_frames.py": "16897af92168633fd735f5b847c654a5a7e40198514308fe8c180b8b245d4e0a",
+    "t11/hosted.py": "e7dab94ad601a73e7b6ca5efe4fb0cfeae32f5517cfe355c1bd62d10b81780a7",
+    "t11/panel.json": "449a910723bef8ac53ef77d2b4d250b2343dfbe267fddd96007f6eaa0c903396",
+    "t11/study.py": "2fbea71a50add8da2dded6ca7cb5b7beef67ffb60eb4c0b818553109561d546b",
+    "t11/transfer/archive_bank.py": "bfd095ae194d5c29cb23492c0725f718e41d54855244d8c57d9d0c77c7c4da42",
+    "t11/transfer/audit_transfer.py": "3a2cfd2e21129c3aed87b70ff5c1ad24f5684f8857f3d83191d8160a1c0cd2eb",
+    "t11/transfer/evaluate.py": "fe130784f63ab1870f0ab09e4d0259b511944a39c939522940490ae18d21cce3",
+    "t11/transfer/freeze_frames.py": "ce3ec94d1945f9412d34c432496f3fa0a4398236d6b2e6ea66d7bbd56547b7d5",
+    "t11/transfer/pilot.py": "9ddfb3f49f015129a7c426312e4d340eb5d793f8d39170289dfdb5c402948d5e",
+    "t11/transfer/stratified-transfer-protocol.json": "7747620cbe7569ba6e444e6444a3eb368623b24f8186d1082d00d5fffc5240fd",
+    "t11/transfer/versions/evaluate-v1.py": "b9a71e6555fde598f43ff06f893ff3d408577de228b6c51c7f6887927cc33c02",
+    "t9/certification/certify.py": "ab9dded2db1f462b03a6dc3ffc677102651b48b640c06c7f4aef104f0d443246",
+    "t9/certification/runs/whole-reviews/protocol.json": "4fa84cf31b724d2102b21e68dd188d36871b0cb69dac671625d4baf0b755de5c"
+  }
+}

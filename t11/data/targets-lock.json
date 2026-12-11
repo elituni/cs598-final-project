@@ -1,0 +1,70 @@
+{
+  "criteria_appendix_sha256": "217a9fc60ce4ef8d78436ceb26a5263d0f039d6dc6f2982e6c4888ed76b65a60",
+  "guo_archive_sha256": "a7936446f66e3ffbe41101f7eed3cbacb667e1c2ebbe5f3d7a5438b2438fec38",
+  "planned_target_records_per_model": 1156,
+  "preparation_sha256": "f505ab8eb0a5d6b8a7aba46ac49d2d61d1fc067ef71687c0c285acbf9f46f69e",
+  "reviews": {
+    "cardiac": {
+      "archive": "https://doi.org/10.17632/np79tmhkh5.1",
+      "criteria_source": "https://www.jmir.org/2024/1/e48996#app1",
+      "drop_quota": 400,
+      "filtered": {
+        "Drop": {
+          "conflicting_title": 2,
+          "duplicate_title": 48,
+          "linked_source": 6,
+          "missing_text": 3283
+        },
+        "Keep": {
+          "conflicting_title": 2,
+          "duplicate_title": 1,
+          "missing_text": 11
+        }
+      },
+      "hashes": {
+        "design.json": "fb184e3496c66d8cb3ef5a6acc559400540c77720af0686640402a4b4dda4b5d",
+        "inputs.json": "7728a1c6481bdc734a354c337804f02cb11dbdbb1bc9aeb1fe05354d45fc2313",
+        "instruction.txt": "1b3c281e17874f6e5109572b7e071405e312af5918b3964c4af4ba016c28fb7d",
+        "reference.json": "7702ed4b915fec63d07a41ffdbc727c2009c4f7935d8380f3d5be2454781e542"
+      },
+      "original": {
+        "Drop": 14771,
+        "Keep": 354
+      },
+      "population": {
+        "Drop": 11432,
+        "Keep": 340
+      }
+    },
+    "clinical_llm": {
+      "archive": "https://doi.org/10.17632/np79tmhkh5.1",
+      "criteria_source": "https://www.jmir.org/2024/1/e48996#app1",
+      "drop_quota": 400,
+      "filtered": {
+        "Drop": {
+          "duplicate_title": 47,
+          "linked_source": 2,
+          "missing_text": 18
+        },
+        "Keep": {
+          "missing_text": 7
+        }
+      },
+      "hashes": {
+        "design.json": "39ad5d7fd8af2aee36194a7abf700d8187d4e13ab835e279bd557e1926654063",
+        "inputs.json": "b9361dcc1a120ae0d7b312ebcced63640f13a208e15fe9442129832b37c80d5d",
+        "instruction.txt": "0908fd19fc8c120786ccfdec2bbb11223c440159fb6f6e12276d6e4aa4a761f4",
+        "reference.json": "422dbc0a572ada64d1da95427f1f88b8ebfaaee5af12b09d4992b6eb026e3906"
+      },
+      "original": {
+        "Drop": 2870,
+        "Keep": 23
+      },
+      "population": {
+        "Drop": 2803,
+        "Keep": 16
+      }
+    }
+  },
+  "seed": 20261202
+}

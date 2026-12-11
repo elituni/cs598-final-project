@@ -1,0 +1,3681 @@
+{
+  "status": "Exploratory reuse of the original 30 randomly drawn and six follow-up families",
+  "source_arm": "admission_lead",
+  "source_family": "synergy/Viguie_2020",
+  "designated_pair": "LH",
+  "predictor": "Cosine of sublinear TF-IDF on archived eligibility criteria, with each target left out of IDF fitting. No outcome-based tuning.",
+  "matched_coverage_checkpoint": "The top half of target families",
+  "tie_handling": "At partial coverage within any tied score, outcomes are expected counts under random tie-breaking.",
+  "majority_checkpoint": "First complete score cutoff retaining strictly more than half of confirmed admissions",
+  "unresolved": "Shown separately and included as potential violations in the upper risk curve",
+  "results_sha256": "4271c7a05fde2c0dadc319acad28e92a8fe3a5cae4776b51f32bb5f156ece412",
+  "ranking": [
+    [
+      "synergy/Wijnen_2024",
+      0.2094110083745657
+    ],
+    [
+      "synergy/Quevedo_2023",
+      0.10271318331870792
+    ],
+    [
+      "synergy/Oliveira_2021",
+      0.09809461141042065
+    ],
+    [
+      "vembye/deployment",
+      0.0842602035120455
+    ],
+    [
+      "synergy/Cinquin_2018",
+      0.07636506843876453
+    ],
+    [
+      "osf/Capparozza_2023",
+      0.06907782775550392
+    ],
+    [
+      "synergy/Noetel_2021",
+      0.06814296837413317
+    ],
+    [
+      "osf/Tarantino_2022",
+      0.05873237804785907
+    ],
+    [
+      "synergy/Bakker-Jacobs_2022",
+      0.04154104811053609
+    ],
+    [
+      "synergy/Sanchez-Acedo_2023",
+      0.03846199168414756
+    ],
+    [
+      "synergy/Chueca_2023",
+      0.03837555958197377
+    ],
+    [
+      "osf/Ziernwald_2023",
+      0.03604816738452268
+    ],
+    [
+      "synergy/Roberts_2021",
+      0.031182220003603166
+    ],
+    [
+      "synergy/Theobald_2021",
+      0.028862797358696457
+    ],
+    [
+      "synergy/van_der_Valk_2021",
+      0.02792603513997352
+    ],
+    [
+      "vembye/NIPH/WHO QES Chronic Pain",
+      0.022057102406143843
+    ],
+    [
+      "vembye/NIPH/Joint custody",
+      0.020735977534619927
+    ],
+    [
+      "osf/Rowan_2021",
+      0.020235195439268633
+    ],
+    [
+      "synergy/Appenzeller-Herzog_2019",
+      0.01959825114130906
+    ],
+    [
+      "vembye/NIPH/Self help apps",
+      0.016805709599215957
+    ],
+    [
+      "synergy/Dolinska_2022",
+      0.01596102150071789
+    ],
+    [
+      "synergy/Butink_2023",
+      0.015946731357906915
+    ],
+    [
+      "synergy/Zinsser_2022",
+      0.015017892347237684
+    ],
+    [
+      "vembye/12-step",
+      0.009976581065356312
+    ],
+    [
+      "osf/Jaeger-Dengler-Harles_2020",
+      0.0
+    ],
+    [
+      "synergy/Abgaz_2023",
+      0.0
+    ],
+    [
+      "synergy/Ali_2024",
+      0.0
+    ],
+    [
+      "synergy/Endedijk_2021",
+      0.0
+    ],
+    [
+      "synergy/Harms_2024",
+      0.0
+    ],
+    [
+      "synergy/Maciel_2024",
+      0.0
+    ],
+    [
+      "vembye/Class size special edu",
+      0.0
+    ],
+    [
+      "vembye/Foster adoptive",
+      0.0
+    ],
+    [
+      "vembye/Group-based",
+      0.0
+    ],
+    [
+      "vembye/Outreach",
+      0.0
+    ],
+    [
+      "vembye/friends",
+      0.0
+    ],
+    [
+      "vembye/inclusion",
+      0.0
+    ]
+  ],
+  "curves": {
+    "LH": [
+      {
+        "transferred": 1,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 0,
+          "false_admit": 1,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 0.16666666666666666,
+          "false_admit": 0.7777777777777778,
+          "target_unresolved": 0.05555555555555555
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            1
+          ],
+          "false_admit": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "transferred": 2,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 0,
+          "false_admit": 2,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 0.3333333333333333,
+          "false_admit": 1.5555555555555556,
+          "target_unresolved": 0.1111111111111111
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            1
+          ],
+          "false_admit": [
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "transferred": 3,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 0,
+          "false_admit": 3,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 0.5,
+          "false_admit": 2.3333333333333335,
+          "target_unresolved": 0.16666666666666666
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            2
+          ],
+          "false_admit": [
+            1,
+            3
+          ]
+        }
+      },
+      {
+        "transferred": 4,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 0,
+          "false_admit": 4,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 0.6666666666666666,
+          "false_admit": 3.111111111111111,
+          "target_unresolved": 0.2222222222222222
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            2
+          ],
+          "false_admit": [
+            1,
+            4
+          ]
+        }
+      },
+      {
+        "transferred": 5,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 0,
+          "false_admit": 5,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 0.8333333333333334,
+          "false_admit": 3.888888888888889,
+          "target_unresolved": 0.2777777777777778
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            2
+          ],
+          "false_admit": [
+            2,
+            5
+          ]
+        }
+      },
+      {
+        "transferred": 6,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 1,
+          "false_admit": 5,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 1.0,
+          "false_admit": 4.666666666666667,
+          "target_unresolved": 0.3333333333333333
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            3
+          ],
+          "false_admit": [
+            3,
+            6
+          ]
+        }
+      },
+      {
+        "transferred": 7,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 2,
+          "false_admit": 5,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 1.1666666666666667,
+          "false_admit": 5.444444444444445,
+          "target_unresolved": 0.3888888888888889
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            3
+          ],
+          "false_admit": [
+            3,
+            7
+          ]
+        }
+      },
+      {
+        "transferred": 8,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 2,
+          "false_admit": 5,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 1.3333333333333333,
+          "false_admit": 6.222222222222222,
+          "target_unresolved": 0.4444444444444444
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            3
+          ],
+          "false_admit": [
+            4,
+            8
+          ]
+        }
+      },
+      {
+        "transferred": 9,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 2,
+          "false_admit": 6,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 1.5,
+          "false_admit": 7.0,
+          "target_unresolved": 0.5
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            3
+          ],
+          "false_admit": [
+            5,
+            9
+          ]
+        }
+      },
+      {
+        "transferred": 10,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 2,
+          "false_admit": 7,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 1.6666666666666667,
+          "false_admit": 7.777777777777778,
+          "target_unresolved": 0.5555555555555556
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            4
+          ],
+          "false_admit": [
+            6,
+            10
+          ]
+        }
+      },
+      {
+        "transferred": 11,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 7,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 1.8333333333333333,
+          "false_admit": 8.555555555555555,
+          "target_unresolved": 0.6111111111111112
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            4
+          ],
+          "false_admit": [
+            6,
+            11
+          ]
+        }
+      },
+      {
+        "transferred": 12,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 8,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 2.0,
+          "false_admit": 9.333333333333334,
+          "target_unresolved": 0.6666666666666666
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            4
+          ],
+          "false_admit": [
+            7,
+            11
+          ]
+        }
+      },
+      {
+        "transferred": 13,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 9,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 2.1666666666666665,
+          "false_admit": 10.11111111111111,
+          "target_unresolved": 0.7222222222222222
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            4
+          ],
+          "false_admit": [
+            8,
+            12
+          ]
+        }
+      },
+      {
+        "transferred": 14,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 10,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 2.3333333333333335,
+          "false_admit": 10.88888888888889,
+          "target_unresolved": 0.7777777777777778
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            4
+          ],
+          "false_admit": [
+            8,
+            13
+          ]
+        }
+      },
+      {
+        "transferred": 15,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 11,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 2.5,
+          "false_admit": 11.666666666666666,
+          "target_unresolved": 0.8333333333333334
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            5
+          ],
+          "false_admit": [
+            9,
+            14
+          ]
+        }
+      },
+      {
+        "transferred": 16,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 12,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 2.6666666666666665,
+          "false_admit": 12.444444444444445,
+          "target_unresolved": 0.8888888888888888
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            1,
+            5
+          ],
+          "false_admit": [
+            10,
+            15
+          ]
+        }
+      },
+      {
+        "transferred": 17,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 13,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 2.8333333333333335,
+          "false_admit": 13.222222222222221,
+          "target_unresolved": 0.9444444444444444
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            1,
+            5
+          ],
+          "false_admit": [
+            11,
+            16
+          ]
+        }
+      },
+      {
+        "transferred": 18,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 14,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 3.0,
+          "false_admit": 14.0,
+          "target_unresolved": 1.0
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            1,
+            5
+          ],
+          "false_admit": [
+            12,
+            16
+          ]
+        }
+      },
+      {
+        "transferred": 19,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 15,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 3.1666666666666665,
+          "false_admit": 14.777777777777779,
+          "target_unresolved": 1.0555555555555556
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            1,
+            5
+          ],
+          "false_admit": [
+            12,
+            17
+          ]
+        }
+      },
+      {
+        "transferred": 20,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 16,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 3.3333333333333335,
+          "false_admit": 15.555555555555555,
+          "target_unresolved": 1.1111111111111112
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            1,
+            5
+          ],
+          "false_admit": [
+            13,
+            18
+          ]
+        }
+      },
+      {
+        "transferred": 21,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 17,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 3.5,
+          "false_admit": 16.333333333333332,
+          "target_unresolved": 1.1666666666666667
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            1,
+            6
+          ],
+          "false_admit": [
+            14,
+            19
+          ]
+        }
+      },
+      {
+        "transferred": 22,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 18,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 3.6666666666666665,
+          "false_admit": 17.11111111111111,
+          "target_unresolved": 1.2222222222222223
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            2,
+            6
+          ],
+          "false_admit": [
+            15,
+            20
+          ]
+        }
+      },
+      {
+        "transferred": 23,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 19,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 3.8333333333333335,
+          "false_admit": 17.88888888888889,
+          "target_unresolved": 1.2777777777777777
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            2,
+            6
+          ],
+          "false_admit": [
+            16,
+            20
+          ]
+        }
+      },
+      {
+        "transferred": 24,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 20,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 4.0,
+          "false_admit": 18.666666666666668,
+          "target_unresolved": 1.3333333333333333
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            2,
+            6
+          ],
+          "false_admit": [
+            17,
+            21
+          ]
+        }
+      },
+      {
+        "transferred": 25,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 3.25,
+          "false_admit": 20.666666666666668,
+          "target_unresolved": 1.0833333333333333
+        },
+        "random_expected": {
+          "correct_admit": 4.166666666666667,
+          "false_admit": 19.444444444444443,
+          "target_unresolved": 1.3888888888888888
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            2,
+            6
+          ],
+          "false_admit": [
+            17,
+            22
+          ]
+        }
+      },
+      {
+        "transferred": 26,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 3.5,
+          "false_admit": 21.333333333333332,
+          "target_unresolved": 1.1666666666666667
+        },
+        "random_expected": {
+          "correct_admit": 4.333333333333333,
+          "false_admit": 20.22222222222222,
+          "target_unresolved": 1.4444444444444444
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            2,
+            6
+          ],
+          "false_admit": [
+            18,
+            22
+          ]
+        }
+      },
+      {
+        "transferred": 27,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 3.75,
+          "false_admit": 22.0,
+          "target_unresolved": 1.25
+        },
+        "random_expected": {
+          "correct_admit": 4.5,
+          "false_admit": 21.0,
+          "target_unresolved": 1.5
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            3,
+            6
+          ],
+          "false_admit": [
+            19,
+            23
+          ]
+        }
+      },
+      {
+        "transferred": 28,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 4.0,
+          "false_admit": 22.666666666666668,
+          "target_unresolved": 1.3333333333333333
+        },
+        "random_expected": {
+          "correct_admit": 4.666666666666667,
+          "false_admit": 21.77777777777778,
+          "target_unresolved": 1.5555555555555556
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            3,
+            6
+          ],
+          "false_admit": [
+            20,
+            24
+          ]
+        }
+      },
+      {
+        "transferred": 29,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 4.25,
+          "false_admit": 23.333333333333332,
+          "target_unresolved": 1.4166666666666667
+        },
+        "random_expected": {
+          "correct_admit": 4.833333333333333,
+          "false_admit": 22.555555555555557,
+          "target_unresolved": 1.6111111111111112
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            3,
+            6
+          ],
+          "false_admit": [
+            21,
+            25
+          ]
+        }
+      },
+      {
+        "transferred": 30,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 4.5,
+          "false_admit": 24.0,
+          "target_unresolved": 1.5
+        },
+        "random_expected": {
+          "correct_admit": 5.0,
+          "false_admit": 23.333333333333332,
+          "target_unresolved": 1.6666666666666667
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            3,
+            6
+          ],
+          "false_admit": [
+            22,
+            25
+          ]
+        }
+      },
+      {
+        "transferred": 31,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 4.75,
+          "false_admit": 24.666666666666668,
+          "target_unresolved": 1.5833333333333335
+        },
+        "random_expected": {
+          "correct_admit": 5.166666666666667,
+          "false_admit": 24.11111111111111,
+          "target_unresolved": 1.7222222222222223
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            4,
+            6
+          ],
+          "false_admit": [
+            23,
+            26
+          ]
+        }
+      },
+      {
+        "transferred": 32,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 5.0,
+          "false_admit": 25.333333333333332,
+          "target_unresolved": 1.6666666666666665
+        },
+        "random_expected": {
+          "correct_admit": 5.333333333333333,
+          "false_admit": 24.88888888888889,
+          "target_unresolved": 1.7777777777777777
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            4,
+            6
+          ],
+          "false_admit": [
+            24,
+            27
+          ]
+        }
+      },
+      {
+        "transferred": 33,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 5.25,
+          "false_admit": 26.0,
+          "target_unresolved": 1.75
+        },
+        "random_expected": {
+          "correct_admit": 5.5,
+          "false_admit": 25.666666666666668,
+          "target_unresolved": 1.8333333333333333
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            4,
+            6
+          ],
+          "false_admit": [
+            25,
+            27
+          ]
+        }
+      },
+      {
+        "transferred": 34,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 5.5,
+          "false_admit": 26.666666666666668,
+          "target_unresolved": 1.8333333333333335
+        },
+        "random_expected": {
+          "correct_admit": 5.666666666666667,
+          "false_admit": 26.444444444444443,
+          "target_unresolved": 1.8888888888888888
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            5,
+            6
+          ],
+          "false_admit": [
+            26,
+            28
+          ]
+        }
+      },
+      {
+        "transferred": 35,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 5.75,
+          "false_admit": 27.333333333333332,
+          "target_unresolved": 1.9166666666666665
+        },
+        "random_expected": {
+          "correct_admit": 5.833333333333333,
+          "false_admit": 27.22222222222222,
+          "target_unresolved": 1.9444444444444444
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            5,
+            6
+          ],
+          "false_admit": [
+            27,
+            28
+          ]
+        }
+      },
+      {
+        "transferred": 36,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 6,
+          "false_admit": 28,
+          "target_unresolved": 2
+        },
+        "random_expected": {
+          "correct_admit": 6.0,
+          "false_admit": 28.0,
+          "target_unresolved": 2.0
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            6,
+            6
+          ],
+          "false_admit": [
+            28,
+            28
+          ]
+        }
+      }
+    ],
+    "JH": [
+      {
+        "transferred": 1,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 0,
+          "false_admit": 1,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 0.16666666666666666,
+          "false_admit": 0.7777777777777778,
+          "target_unresolved": 0.05555555555555555
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            1
+          ],
+          "false_admit": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "transferred": 2,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 0,
+          "false_admit": 2,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 0.3333333333333333,
+          "false_admit": 1.5555555555555556,
+          "target_unresolved": 0.1111111111111111
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            1
+          ],
+          "false_admit": [
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "transferred": 3,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 0,
+          "false_admit": 3,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 0.5,
+          "false_admit": 2.3333333333333335,
+          "target_unresolved": 0.16666666666666666
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            2
+          ],
+          "false_admit": [
+            1,
+            3
+          ]
+        }
+      },
+      {
+        "transferred": 4,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 0,
+          "false_admit": 4,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 0.6666666666666666,
+          "false_admit": 3.111111111111111,
+          "target_unresolved": 0.2222222222222222
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            2
+          ],
+          "false_admit": [
+            1,
+            4
+          ]
+        }
+      },
+      {
+        "transferred": 5,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 0,
+          "false_admit": 5,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 0.8333333333333334,
+          "false_admit": 3.888888888888889,
+          "target_unresolved": 0.2777777777777778
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            2
+          ],
+          "false_admit": [
+            2,
+            5
+          ]
+        }
+      },
+      {
+        "transferred": 6,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 1,
+          "false_admit": 5,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 1.0,
+          "false_admit": 4.666666666666667,
+          "target_unresolved": 0.3333333333333333
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            3
+          ],
+          "false_admit": [
+            3,
+            6
+          ]
+        }
+      },
+      {
+        "transferred": 7,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 1,
+          "false_admit": 6,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 1.1666666666666667,
+          "false_admit": 5.444444444444445,
+          "target_unresolved": 0.3888888888888889
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            3
+          ],
+          "false_admit": [
+            3,
+            7
+          ]
+        }
+      },
+      {
+        "transferred": 8,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 1,
+          "false_admit": 6,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 1.3333333333333333,
+          "false_admit": 6.222222222222222,
+          "target_unresolved": 0.4444444444444444
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            3
+          ],
+          "false_admit": [
+            4,
+            8
+          ]
+        }
+      },
+      {
+        "transferred": 9,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 1,
+          "false_admit": 7,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 1.5,
+          "false_admit": 7.0,
+          "target_unresolved": 0.5
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            3
+          ],
+          "false_admit": [
+            5,
+            9
+          ]
+        }
+      },
+      {
+        "transferred": 10,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 1,
+          "false_admit": 8,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 1.6666666666666667,
+          "false_admit": 7.777777777777778,
+          "target_unresolved": 0.5555555555555556
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            4
+          ],
+          "false_admit": [
+            6,
+            10
+          ]
+        }
+      },
+      {
+        "transferred": 11,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 2,
+          "false_admit": 8,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 1.8333333333333333,
+          "false_admit": 8.555555555555555,
+          "target_unresolved": 0.6111111111111112
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            4
+          ],
+          "false_admit": [
+            6,
+            11
+          ]
+        }
+      },
+      {
+        "transferred": 12,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 2,
+          "false_admit": 9,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 2.0,
+          "false_admit": 9.333333333333334,
+          "target_unresolved": 0.6666666666666666
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            4
+          ],
+          "false_admit": [
+            7,
+            11
+          ]
+        }
+      },
+      {
+        "transferred": 13,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 2,
+          "false_admit": 10,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 2.1666666666666665,
+          "false_admit": 10.11111111111111,
+          "target_unresolved": 0.7222222222222222
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            4
+          ],
+          "false_admit": [
+            8,
+            12
+          ]
+        }
+      },
+      {
+        "transferred": 14,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 2,
+          "false_admit": 11,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 2.3333333333333335,
+          "false_admit": 10.88888888888889,
+          "target_unresolved": 0.7777777777777778
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            4
+          ],
+          "false_admit": [
+            8,
+            13
+          ]
+        }
+      },
+      {
+        "transferred": 15,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 2,
+          "false_admit": 12,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 2.5,
+          "false_admit": 11.666666666666666,
+          "target_unresolved": 0.8333333333333334
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            5
+          ],
+          "false_admit": [
+            9,
+            14
+          ]
+        }
+      },
+      {
+        "transferred": 16,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 2,
+          "false_admit": 13,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 2.6666666666666665,
+          "false_admit": 12.444444444444445,
+          "target_unresolved": 0.8888888888888888
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            1,
+            5
+          ],
+          "false_admit": [
+            10,
+            15
+          ]
+        }
+      },
+      {
+        "transferred": 17,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 2,
+          "false_admit": 14,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 2.8333333333333335,
+          "false_admit": 13.222222222222221,
+          "target_unresolved": 0.9444444444444444
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            1,
+            5
+          ],
+          "false_admit": [
+            11,
+            16
+          ]
+        }
+      },
+      {
+        "transferred": 18,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 2,
+          "false_admit": 15,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 3.0,
+          "false_admit": 14.0,
+          "target_unresolved": 1.0
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            1,
+            5
+          ],
+          "false_admit": [
+            12,
+            16
+          ]
+        }
+      },
+      {
+        "transferred": 19,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 2,
+          "false_admit": 16,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 3.1666666666666665,
+          "false_admit": 14.777777777777779,
+          "target_unresolved": 1.0555555555555556
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            1,
+            5
+          ],
+          "false_admit": [
+            12,
+            17
+          ]
+        }
+      },
+      {
+        "transferred": 20,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 16,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 3.3333333333333335,
+          "false_admit": 15.555555555555555,
+          "target_unresolved": 1.1111111111111112
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            1,
+            5
+          ],
+          "false_admit": [
+            13,
+            18
+          ]
+        }
+      },
+      {
+        "transferred": 21,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 17,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 3.5,
+          "false_admit": 16.333333333333332,
+          "target_unresolved": 1.1666666666666667
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            1,
+            6
+          ],
+          "false_admit": [
+            14,
+            19
+          ]
+        }
+      },
+      {
+        "transferred": 22,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 18,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 3.6666666666666665,
+          "false_admit": 17.11111111111111,
+          "target_unresolved": 1.2222222222222223
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            2,
+            6
+          ],
+          "false_admit": [
+            15,
+            20
+          ]
+        }
+      },
+      {
+        "transferred": 23,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 19,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 3.8333333333333335,
+          "false_admit": 17.88888888888889,
+          "target_unresolved": 1.2777777777777777
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            2,
+            6
+          ],
+          "false_admit": [
+            16,
+            20
+          ]
+        }
+      },
+      {
+        "transferred": 24,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 20,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 4.0,
+          "false_admit": 18.666666666666668,
+          "target_unresolved": 1.3333333333333333
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            2,
+            6
+          ],
+          "false_admit": [
+            17,
+            21
+          ]
+        }
+      },
+      {
+        "transferred": 25,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 3.25,
+          "false_admit": 20.666666666666668,
+          "target_unresolved": 1.0833333333333333
+        },
+        "random_expected": {
+          "correct_admit": 4.166666666666667,
+          "false_admit": 19.444444444444443,
+          "target_unresolved": 1.3888888888888888
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            2,
+            6
+          ],
+          "false_admit": [
+            17,
+            22
+          ]
+        }
+      },
+      {
+        "transferred": 26,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 3.5,
+          "false_admit": 21.333333333333332,
+          "target_unresolved": 1.1666666666666667
+        },
+        "random_expected": {
+          "correct_admit": 4.333333333333333,
+          "false_admit": 20.22222222222222,
+          "target_unresolved": 1.4444444444444444
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            2,
+            6
+          ],
+          "false_admit": [
+            18,
+            22
+          ]
+        }
+      },
+      {
+        "transferred": 27,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 3.75,
+          "false_admit": 22.0,
+          "target_unresolved": 1.25
+        },
+        "random_expected": {
+          "correct_admit": 4.5,
+          "false_admit": 21.0,
+          "target_unresolved": 1.5
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            3,
+            6
+          ],
+          "false_admit": [
+            19,
+            23
+          ]
+        }
+      },
+      {
+        "transferred": 28,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 4.0,
+          "false_admit": 22.666666666666668,
+          "target_unresolved": 1.3333333333333333
+        },
+        "random_expected": {
+          "correct_admit": 4.666666666666667,
+          "false_admit": 21.77777777777778,
+          "target_unresolved": 1.5555555555555556
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            3,
+            6
+          ],
+          "false_admit": [
+            20,
+            24
+          ]
+        }
+      },
+      {
+        "transferred": 29,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 4.25,
+          "false_admit": 23.333333333333332,
+          "target_unresolved": 1.4166666666666667
+        },
+        "random_expected": {
+          "correct_admit": 4.833333333333333,
+          "false_admit": 22.555555555555557,
+          "target_unresolved": 1.6111111111111112
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            3,
+            6
+          ],
+          "false_admit": [
+            21,
+            25
+          ]
+        }
+      },
+      {
+        "transferred": 30,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 4.5,
+          "false_admit": 24.0,
+          "target_unresolved": 1.5
+        },
+        "random_expected": {
+          "correct_admit": 5.0,
+          "false_admit": 23.333333333333332,
+          "target_unresolved": 1.6666666666666667
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            3,
+            6
+          ],
+          "false_admit": [
+            22,
+            25
+          ]
+        }
+      },
+      {
+        "transferred": 31,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 4.75,
+          "false_admit": 24.666666666666668,
+          "target_unresolved": 1.5833333333333335
+        },
+        "random_expected": {
+          "correct_admit": 5.166666666666667,
+          "false_admit": 24.11111111111111,
+          "target_unresolved": 1.7222222222222223
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            4,
+            6
+          ],
+          "false_admit": [
+            23,
+            26
+          ]
+        }
+      },
+      {
+        "transferred": 32,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 5.0,
+          "false_admit": 25.333333333333332,
+          "target_unresolved": 1.6666666666666665
+        },
+        "random_expected": {
+          "correct_admit": 5.333333333333333,
+          "false_admit": 24.88888888888889,
+          "target_unresolved": 1.7777777777777777
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            4,
+            6
+          ],
+          "false_admit": [
+            24,
+            27
+          ]
+        }
+      },
+      {
+        "transferred": 33,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 5.25,
+          "false_admit": 26.0,
+          "target_unresolved": 1.75
+        },
+        "random_expected": {
+          "correct_admit": 5.5,
+          "false_admit": 25.666666666666668,
+          "target_unresolved": 1.8333333333333333
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            4,
+            6
+          ],
+          "false_admit": [
+            25,
+            27
+          ]
+        }
+      },
+      {
+        "transferred": 34,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 5.5,
+          "false_admit": 26.666666666666668,
+          "target_unresolved": 1.8333333333333335
+        },
+        "random_expected": {
+          "correct_admit": 5.666666666666667,
+          "false_admit": 26.444444444444443,
+          "target_unresolved": 1.8888888888888888
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            5,
+            6
+          ],
+          "false_admit": [
+            26,
+            28
+          ]
+        }
+      },
+      {
+        "transferred": 35,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 5.75,
+          "false_admit": 27.333333333333332,
+          "target_unresolved": 1.9166666666666665
+        },
+        "random_expected": {
+          "correct_admit": 5.833333333333333,
+          "false_admit": 27.22222222222222,
+          "target_unresolved": 1.9444444444444444
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            5,
+            6
+          ],
+          "false_admit": [
+            27,
+            28
+          ]
+        }
+      },
+      {
+        "transferred": 36,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 6,
+          "false_admit": 28,
+          "target_unresolved": 2
+        },
+        "random_expected": {
+          "correct_admit": 6.0,
+          "false_admit": 28.0,
+          "target_unresolved": 2.0
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            6,
+            6
+          ],
+          "false_admit": [
+            28,
+            28
+          ]
+        }
+      }
+    ],
+    "BQ": [
+      {
+        "transferred": 1,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 1,
+          "false_admit": 0,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 0.5555555555555556,
+          "false_admit": 0.3611111111111111,
+          "target_unresolved": 0.08333333333333333
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            1
+          ],
+          "false_admit": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "transferred": 2,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 2,
+          "false_admit": 0,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 1.1111111111111112,
+          "false_admit": 0.7222222222222222,
+          "target_unresolved": 0.16666666666666666
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            2
+          ],
+          "false_admit": [
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "transferred": 3,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 2,
+          "false_admit": 1,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 1.6666666666666667,
+          "false_admit": 1.0833333333333333,
+          "target_unresolved": 0.25
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            3
+          ],
+          "false_admit": [
+            0,
+            3
+          ]
+        }
+      },
+      {
+        "transferred": 4,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 1,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 2.2222222222222223,
+          "false_admit": 1.4444444444444444,
+          "target_unresolved": 0.3333333333333333
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            4
+          ],
+          "false_admit": [
+            0,
+            3
+          ]
+        }
+      },
+      {
+        "transferred": 5,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 4,
+          "false_admit": 1,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 2.7777777777777777,
+          "false_admit": 1.8055555555555556,
+          "target_unresolved": 0.4166666666666667
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            1,
+            5
+          ],
+          "false_admit": [
+            0,
+            4
+          ]
+        }
+      },
+      {
+        "transferred": 6,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 5,
+          "false_admit": 1,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 3.3333333333333335,
+          "false_admit": 2.1666666666666665,
+          "target_unresolved": 0.5
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            1,
+            5
+          ],
+          "false_admit": [
+            0,
+            4
+          ]
+        }
+      },
+      {
+        "transferred": 7,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 6,
+          "false_admit": 1,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 3.888888888888889,
+          "false_admit": 2.5277777777777777,
+          "target_unresolved": 0.5833333333333334
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            2,
+            6
+          ],
+          "false_admit": [
+            0,
+            5
+          ]
+        }
+      },
+      {
+        "transferred": 8,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 6,
+          "false_admit": 1,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 4.444444444444445,
+          "false_admit": 2.888888888888889,
+          "target_unresolved": 0.6666666666666666
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            2,
+            7
+          ],
+          "false_admit": [
+            1,
+            5
+          ]
+        }
+      },
+      {
+        "transferred": 9,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 6,
+          "false_admit": 2,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 5.0,
+          "false_admit": 3.25,
+          "target_unresolved": 0.75
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            2,
+            7
+          ],
+          "false_admit": [
+            1,
+            6
+          ]
+        }
+      },
+      {
+        "transferred": 10,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 6,
+          "false_admit": 3,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 5.555555555555555,
+          "false_admit": 3.611111111111111,
+          "target_unresolved": 0.8333333333333334
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            3,
+            8
+          ],
+          "false_admit": [
+            1,
+            6
+          ]
+        }
+      },
+      {
+        "transferred": 11,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 7,
+          "false_admit": 3,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 6.111111111111111,
+          "false_admit": 3.9722222222222223,
+          "target_unresolved": 0.9166666666666666
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            3,
+            9
+          ],
+          "false_admit": [
+            1,
+            7
+          ]
+        }
+      },
+      {
+        "transferred": 12,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 7,
+          "false_admit": 4,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 6.666666666666667,
+          "false_admit": 4.333333333333333,
+          "target_unresolved": 1.0
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            4,
+            9
+          ],
+          "false_admit": [
+            2,
+            7
+          ]
+        }
+      },
+      {
+        "transferred": 13,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 8,
+          "false_admit": 4,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 7.222222222222222,
+          "false_admit": 4.694444444444445,
+          "target_unresolved": 1.0833333333333333
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            4,
+            10
+          ],
+          "false_admit": [
+            2,
+            7
+          ]
+        }
+      },
+      {
+        "transferred": 14,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 8,
+          "false_admit": 5,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 7.777777777777778,
+          "false_admit": 5.055555555555555,
+          "target_unresolved": 1.1666666666666667
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            5,
+            11
+          ],
+          "false_admit": [
+            2,
+            8
+          ]
+        }
+      },
+      {
+        "transferred": 15,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 9,
+          "false_admit": 5,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 8.333333333333334,
+          "false_admit": 5.416666666666667,
+          "target_unresolved": 1.25
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            5,
+            11
+          ],
+          "false_admit": [
+            3,
+            8
+          ]
+        }
+      },
+      {
+        "transferred": 16,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 10,
+          "false_admit": 5,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 8.88888888888889,
+          "false_admit": 5.777777777777778,
+          "target_unresolved": 1.3333333333333333
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            6,
+            12
+          ],
+          "false_admit": [
+            3,
+            9
+          ]
+        }
+      },
+      {
+        "transferred": 17,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 10,
+          "false_admit": 6,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 9.444444444444445,
+          "false_admit": 6.138888888888889,
+          "target_unresolved": 1.4166666666666667
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            7,
+            12
+          ],
+          "false_admit": [
+            3,
+            9
+          ]
+        }
+      },
+      {
+        "transferred": 18,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 11,
+          "false_admit": 6,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 10.0,
+          "false_admit": 6.5,
+          "target_unresolved": 1.5
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            7,
+            13
+          ],
+          "false_admit": [
+            4,
+            9
+          ]
+        }
+      },
+      {
+        "transferred": 19,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 12,
+          "false_admit": 6,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 10.555555555555555,
+          "false_admit": 6.861111111111111,
+          "target_unresolved": 1.5833333333333333
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            8,
+            13
+          ],
+          "false_admit": [
+            4,
+            10
+          ]
+        }
+      },
+      {
+        "transferred": 20,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 13,
+          "false_admit": 6,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 11.11111111111111,
+          "false_admit": 7.222222222222222,
+          "target_unresolved": 1.6666666666666667
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            8,
+            14
+          ],
+          "false_admit": [
+            4,
+            10
+          ]
+        }
+      },
+      {
+        "transferred": 21,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 14,
+          "false_admit": 6,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 11.666666666666666,
+          "false_admit": 7.583333333333333,
+          "target_unresolved": 1.75
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            9,
+            15
+          ],
+          "false_admit": [
+            5,
+            10
+          ]
+        }
+      },
+      {
+        "transferred": 22,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 15,
+          "false_admit": 6,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 12.222222222222221,
+          "false_admit": 7.944444444444445,
+          "target_unresolved": 1.8333333333333333
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            9,
+            15
+          ],
+          "false_admit": [
+            5,
+            11
+          ]
+        }
+      },
+      {
+        "transferred": 23,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 15,
+          "false_admit": 7,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 12.777777777777779,
+          "false_admit": 8.305555555555555,
+          "target_unresolved": 1.9166666666666667
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            10,
+            16
+          ],
+          "false_admit": [
+            6,
+            11
+          ]
+        }
+      },
+      {
+        "transferred": 24,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 16,
+          "false_admit": 7,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 13.333333333333334,
+          "false_admit": 8.666666666666666,
+          "target_unresolved": 2.0
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            11,
+            16
+          ],
+          "false_admit": [
+            6,
+            11
+          ]
+        }
+      },
+      {
+        "transferred": 25,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 16.333333333333332,
+          "false_admit": 7.5,
+          "target_unresolved": 1.1666666666666667
+        },
+        "random_expected": {
+          "correct_admit": 13.88888888888889,
+          "false_admit": 9.027777777777779,
+          "target_unresolved": 2.0833333333333335
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            11,
+            17
+          ],
+          "false_admit": [
+            6,
+            12
+          ]
+        }
+      },
+      {
+        "transferred": 26,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 16.666666666666668,
+          "false_admit": 8.0,
+          "target_unresolved": 1.3333333333333333
+        },
+        "random_expected": {
+          "correct_admit": 14.444444444444445,
+          "false_admit": 9.38888888888889,
+          "target_unresolved": 2.1666666666666665
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            12,
+            17
+          ],
+          "false_admit": [
+            7,
+            12
+          ]
+        }
+      },
+      {
+        "transferred": 27,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 17.0,
+          "false_admit": 8.5,
+          "target_unresolved": 1.5
+        },
+        "random_expected": {
+          "correct_admit": 15.0,
+          "false_admit": 9.75,
+          "target_unresolved": 2.25
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            13,
+            18
+          ],
+          "false_admit": [
+            7,
+            12
+          ]
+        }
+      },
+      {
+        "transferred": 28,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 17.333333333333332,
+          "false_admit": 9.0,
+          "target_unresolved": 1.6666666666666665
+        },
+        "random_expected": {
+          "correct_admit": 15.555555555555555,
+          "false_admit": 10.11111111111111,
+          "target_unresolved": 2.3333333333333335
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            13,
+            18
+          ],
+          "false_admit": [
+            8,
+            12
+          ]
+        }
+      },
+      {
+        "transferred": 29,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 17.666666666666668,
+          "false_admit": 9.5,
+          "target_unresolved": 1.8333333333333335
+        },
+        "random_expected": {
+          "correct_admit": 16.11111111111111,
+          "false_admit": 10.472222222222221,
+          "target_unresolved": 2.4166666666666665
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            14,
+            18
+          ],
+          "false_admit": [
+            8,
+            13
+          ]
+        }
+      },
+      {
+        "transferred": 30,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 18.0,
+          "false_admit": 10.0,
+          "target_unresolved": 2.0
+        },
+        "random_expected": {
+          "correct_admit": 16.666666666666668,
+          "false_admit": 10.833333333333334,
+          "target_unresolved": 2.5
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            15,
+            19
+          ],
+          "false_admit": [
+            9,
+            13
+          ]
+        }
+      },
+      {
+        "transferred": 31,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 18.333333333333332,
+          "false_admit": 10.5,
+          "target_unresolved": 2.166666666666667
+        },
+        "random_expected": {
+          "correct_admit": 17.22222222222222,
+          "false_admit": 11.194444444444445,
+          "target_unresolved": 2.5833333333333335
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            15,
+            19
+          ],
+          "false_admit": [
+            9,
+            13
+          ]
+        }
+      },
+      {
+        "transferred": 32,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 18.666666666666668,
+          "false_admit": 11.0,
+          "target_unresolved": 2.333333333333333
+        },
+        "random_expected": {
+          "correct_admit": 17.77777777777778,
+          "false_admit": 11.555555555555555,
+          "target_unresolved": 2.6666666666666665
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            16,
+            20
+          ],
+          "false_admit": [
+            10,
+            13
+          ]
+        }
+      },
+      {
+        "transferred": 33,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 19.0,
+          "false_admit": 11.5,
+          "target_unresolved": 2.5
+        },
+        "random_expected": {
+          "correct_admit": 18.333333333333332,
+          "false_admit": 11.916666666666666,
+          "target_unresolved": 2.75
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            17,
+            20
+          ],
+          "false_admit": [
+            10,
+            13
+          ]
+        }
+      },
+      {
+        "transferred": 34,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 19.333333333333332,
+          "false_admit": 12.0,
+          "target_unresolved": 2.666666666666667
+        },
+        "random_expected": {
+          "correct_admit": 18.88888888888889,
+          "false_admit": 12.277777777777779,
+          "target_unresolved": 2.8333333333333335
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            18,
+            20
+          ],
+          "false_admit": [
+            11,
+            13
+          ]
+        }
+      },
+      {
+        "transferred": 35,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 19.666666666666668,
+          "false_admit": 12.5,
+          "target_unresolved": 2.833333333333333
+        },
+        "random_expected": {
+          "correct_admit": 19.444444444444443,
+          "false_admit": 12.63888888888889,
+          "target_unresolved": 2.9166666666666665
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            19,
+            20
+          ],
+          "false_admit": [
+            12,
+            13
+          ]
+        }
+      },
+      {
+        "transferred": 36,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 20,
+          "false_admit": 13,
+          "target_unresolved": 3
+        },
+        "random_expected": {
+          "correct_admit": 20.0,
+          "false_admit": 13.0,
+          "target_unresolved": 3.0
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            20,
+            20
+          ],
+          "false_admit": [
+            13,
+            13
+          ]
+        }
+      }
+    ],
+    "LQ": [
+      {
+        "transferred": 1,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 1,
+          "false_admit": 0,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 0.6111111111111112,
+          "false_admit": 0.3333333333333333,
+          "target_unresolved": 0.05555555555555555
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            1
+          ],
+          "false_admit": [
+            0,
+            1
+          ]
+        }
+      },
+      {
+        "transferred": 2,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 2,
+          "false_admit": 0,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 1.2222222222222223,
+          "false_admit": 0.6666666666666666,
+          "target_unresolved": 0.1111111111111111
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            2
+          ],
+          "false_admit": [
+            0,
+            2
+          ]
+        }
+      },
+      {
+        "transferred": 3,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 2,
+          "false_admit": 1,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 1.8333333333333333,
+          "false_admit": 1.0,
+          "target_unresolved": 0.16666666666666666
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            0,
+            3
+          ],
+          "false_admit": [
+            0,
+            3
+          ]
+        }
+      },
+      {
+        "transferred": 4,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 3,
+          "false_admit": 1,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 2.4444444444444446,
+          "false_admit": 1.3333333333333333,
+          "target_unresolved": 0.2222222222222222
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            1,
+            4
+          ],
+          "false_admit": [
+            0,
+            3
+          ]
+        }
+      },
+      {
+        "transferred": 5,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 4,
+          "false_admit": 1,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 3.0555555555555554,
+          "false_admit": 1.6666666666666667,
+          "target_unresolved": 0.2777777777777778
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            1,
+            5
+          ],
+          "false_admit": [
+            0,
+            4
+          ]
+        }
+      },
+      {
+        "transferred": 6,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 5,
+          "false_admit": 1,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 3.6666666666666665,
+          "false_admit": 2.0,
+          "target_unresolved": 0.3333333333333333
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            2,
+            6
+          ],
+          "false_admit": [
+            0,
+            4
+          ]
+        }
+      },
+      {
+        "transferred": 7,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 6,
+          "false_admit": 1,
+          "target_unresolved": 0
+        },
+        "random_expected": {
+          "correct_admit": 4.277777777777778,
+          "false_admit": 2.3333333333333335,
+          "target_unresolved": 0.3888888888888889
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            2,
+            6
+          ],
+          "false_admit": [
+            0,
+            5
+          ]
+        }
+      },
+      {
+        "transferred": 8,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 6,
+          "false_admit": 1,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 4.888888888888889,
+          "false_admit": 2.6666666666666665,
+          "target_unresolved": 0.4444444444444444
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            2,
+            7
+          ],
+          "false_admit": [
+            1,
+            5
+          ]
+        }
+      },
+      {
+        "transferred": 9,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 6,
+          "false_admit": 2,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 5.5,
+          "false_admit": 3.0,
+          "target_unresolved": 0.5
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            3,
+            8
+          ],
+          "false_admit": [
+            1,
+            5
+          ]
+        }
+      },
+      {
+        "transferred": 10,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 6,
+          "false_admit": 3,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 6.111111111111111,
+          "false_admit": 3.3333333333333335,
+          "target_unresolved": 0.5555555555555556
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            4,
+            9
+          ],
+          "false_admit": [
+            1,
+            6
+          ]
+        }
+      },
+      {
+        "transferred": 11,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 7,
+          "false_admit": 3,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 6.722222222222222,
+          "false_admit": 3.6666666666666665,
+          "target_unresolved": 0.6111111111111112
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            4,
+            9
+          ],
+          "false_admit": [
+            1,
+            6
+          ]
+        }
+      },
+      {
+        "transferred": 12,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 8,
+          "false_admit": 3,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 7.333333333333333,
+          "false_admit": 4.0,
+          "target_unresolved": 0.6666666666666666
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            5,
+            10
+          ],
+          "false_admit": [
+            1,
+            7
+          ]
+        }
+      },
+      {
+        "transferred": 13,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 9,
+          "false_admit": 3,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 7.944444444444445,
+          "false_admit": 4.333333333333333,
+          "target_unresolved": 0.7222222222222222
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            5,
+            11
+          ],
+          "false_admit": [
+            2,
+            7
+          ]
+        }
+      },
+      {
+        "transferred": 14,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 9,
+          "false_admit": 4,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 8.555555555555555,
+          "false_admit": 4.666666666666667,
+          "target_unresolved": 0.7777777777777778
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            6,
+            11
+          ],
+          "false_admit": [
+            2,
+            7
+          ]
+        }
+      },
+      {
+        "transferred": 15,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 10,
+          "false_admit": 4,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 9.166666666666666,
+          "false_admit": 5.0,
+          "target_unresolved": 0.8333333333333334
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            6,
+            12
+          ],
+          "false_admit": [
+            2,
+            8
+          ]
+        }
+      },
+      {
+        "transferred": 16,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 11,
+          "false_admit": 4,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 9.777777777777779,
+          "false_admit": 5.333333333333333,
+          "target_unresolved": 0.8888888888888888
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            7,
+            13
+          ],
+          "false_admit": [
+            3,
+            8
+          ]
+        }
+      },
+      {
+        "transferred": 17,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 11,
+          "false_admit": 5,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 10.38888888888889,
+          "false_admit": 5.666666666666667,
+          "target_unresolved": 0.9444444444444444
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            8,
+            13
+          ],
+          "false_admit": [
+            3,
+            8
+          ]
+        }
+      },
+      {
+        "transferred": 18,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 12,
+          "false_admit": 5,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 11.0,
+          "false_admit": 6.0,
+          "target_unresolved": 1.0
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            8,
+            14
+          ],
+          "false_admit": [
+            3,
+            9
+          ]
+        }
+      },
+      {
+        "transferred": 19,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 13,
+          "false_admit": 5,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 11.61111111111111,
+          "false_admit": 6.333333333333333,
+          "target_unresolved": 1.0555555555555556
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            9,
+            14
+          ],
+          "false_admit": [
+            4,
+            9
+          ]
+        }
+      },
+      {
+        "transferred": 20,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 14,
+          "false_admit": 5,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 12.222222222222221,
+          "false_admit": 6.666666666666667,
+          "target_unresolved": 1.1111111111111112
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            9,
+            15
+          ],
+          "false_admit": [
+            4,
+            9
+          ]
+        }
+      },
+      {
+        "transferred": 21,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 15,
+          "false_admit": 5,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 12.833333333333334,
+          "false_admit": 7.0,
+          "target_unresolved": 1.1666666666666667
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            10,
+            16
+          ],
+          "false_admit": [
+            4,
+            10
+          ]
+        }
+      },
+      {
+        "transferred": 22,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 16,
+          "false_admit": 5,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 13.444444444444445,
+          "false_admit": 7.333333333333333,
+          "target_unresolved": 1.2222222222222223
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            11,
+            16
+          ],
+          "false_admit": [
+            5,
+            10
+          ]
+        }
+      },
+      {
+        "transferred": 23,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 16,
+          "false_admit": 6,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 14.055555555555555,
+          "false_admit": 7.666666666666667,
+          "target_unresolved": 1.2777777777777777
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            11,
+            17
+          ],
+          "false_admit": [
+            5,
+            10
+          ]
+        }
+      },
+      {
+        "transferred": 24,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 17,
+          "false_admit": 6,
+          "target_unresolved": 1
+        },
+        "random_expected": {
+          "correct_admit": 14.666666666666666,
+          "false_admit": 8.0,
+          "target_unresolved": 1.3333333333333333
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            12,
+            17
+          ],
+          "false_admit": [
+            5,
+            11
+          ]
+        }
+      },
+      {
+        "transferred": 25,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 17.416666666666668,
+          "false_admit": 6.5,
+          "target_unresolved": 1.0833333333333333
+        },
+        "random_expected": {
+          "correct_admit": 15.277777777777779,
+          "false_admit": 8.333333333333334,
+          "target_unresolved": 1.3888888888888888
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            13,
+            18
+          ],
+          "false_admit": [
+            6,
+            11
+          ]
+        }
+      },
+      {
+        "transferred": 26,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 17.833333333333332,
+          "false_admit": 7.0,
+          "target_unresolved": 1.1666666666666667
+        },
+        "random_expected": {
+          "correct_admit": 15.88888888888889,
+          "false_admit": 8.666666666666666,
+          "target_unresolved": 1.4444444444444444
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            13,
+            18
+          ],
+          "false_admit": [
+            6,
+            11
+          ]
+        }
+      },
+      {
+        "transferred": 27,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 18.25,
+          "false_admit": 7.5,
+          "target_unresolved": 1.25
+        },
+        "random_expected": {
+          "correct_admit": 16.5,
+          "false_admit": 9.0,
+          "target_unresolved": 1.5
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            14,
+            19
+          ],
+          "false_admit": [
+            7,
+            11
+          ]
+        }
+      },
+      {
+        "transferred": 28,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 18.666666666666668,
+          "false_admit": 8.0,
+          "target_unresolved": 1.3333333333333333
+        },
+        "random_expected": {
+          "correct_admit": 17.11111111111111,
+          "false_admit": 9.333333333333334,
+          "target_unresolved": 1.5555555555555556
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            15,
+            20
+          ],
+          "false_admit": [
+            7,
+            11
+          ]
+        }
+      },
+      {
+        "transferred": 29,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 19.083333333333332,
+          "false_admit": 8.5,
+          "target_unresolved": 1.4166666666666667
+        },
+        "random_expected": {
+          "correct_admit": 17.72222222222222,
+          "false_admit": 9.666666666666666,
+          "target_unresolved": 1.6111111111111112
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            16,
+            20
+          ],
+          "false_admit": [
+            7,
+            12
+          ]
+        }
+      },
+      {
+        "transferred": 30,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 19.5,
+          "false_admit": 9.0,
+          "target_unresolved": 1.5
+        },
+        "random_expected": {
+          "correct_admit": 18.333333333333332,
+          "false_admit": 10.0,
+          "target_unresolved": 1.6666666666666667
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            16,
+            20
+          ],
+          "false_admit": [
+            8,
+            12
+          ]
+        }
+      },
+      {
+        "transferred": 31,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 19.916666666666668,
+          "false_admit": 9.5,
+          "target_unresolved": 1.5833333333333335
+        },
+        "random_expected": {
+          "correct_admit": 18.944444444444443,
+          "false_admit": 10.333333333333334,
+          "target_unresolved": 1.7222222222222223
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            17,
+            21
+          ],
+          "false_admit": [
+            8,
+            12
+          ]
+        }
+      },
+      {
+        "transferred": 32,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 20.333333333333332,
+          "false_admit": 10.0,
+          "target_unresolved": 1.6666666666666665
+        },
+        "random_expected": {
+          "correct_admit": 19.555555555555557,
+          "false_admit": 10.666666666666666,
+          "target_unresolved": 1.7777777777777777
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            18,
+            21
+          ],
+          "false_admit": [
+            9,
+            12
+          ]
+        }
+      },
+      {
+        "transferred": 33,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 20.75,
+          "false_admit": 10.5,
+          "target_unresolved": 1.75
+        },
+        "random_expected": {
+          "correct_admit": 20.166666666666668,
+          "false_admit": 11.0,
+          "target_unresolved": 1.8333333333333333
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            19,
+            22
+          ],
+          "false_admit": [
+            9,
+            12
+          ]
+        }
+      },
+      {
+        "transferred": 34,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 21.166666666666668,
+          "false_admit": 11.0,
+          "target_unresolved": 1.8333333333333335
+        },
+        "random_expected": {
+          "correct_admit": 20.77777777777778,
+          "false_admit": 11.333333333333334,
+          "target_unresolved": 1.8888888888888888
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            20,
+            22
+          ],
+          "false_admit": [
+            10,
+            12
+          ]
+        }
+      },
+      {
+        "transferred": 35,
+        "score_cutoff": false,
+        "outcomes": {
+          "correct_admit": 21.583333333333332,
+          "false_admit": 11.5,
+          "target_unresolved": 1.9166666666666665
+        },
+        "random_expected": {
+          "correct_admit": 21.38888888888889,
+          "false_admit": 11.666666666666666,
+          "target_unresolved": 1.9444444444444444
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            21,
+            22
+          ],
+          "false_admit": [
+            11,
+            12
+          ]
+        }
+      },
+      {
+        "transferred": 36,
+        "score_cutoff": true,
+        "outcomes": {
+          "correct_admit": 22,
+          "false_admit": 12,
+          "target_unresolved": 2
+        },
+        "random_expected": {
+          "correct_admit": 22.0,
+          "false_admit": 12.0,
+          "target_unresolved": 2.0
+        },
+        "random_middle_95_percent": {
+          "correct_admit": [
+            22,
+            22
+          ],
+          "false_admit": [
+            12,
+            12
+          ]
+        }
+      }
+    ]
+  },
+  "half_coverage": {
+    "transferred": 18,
+    "score_cutoff": true,
+    "outcomes": {
+      "correct_admit": 3,
+      "false_admit": 14,
+      "target_unresolved": 1
+    },
+    "random_expected": {
+      "correct_admit": 3.0,
+      "false_admit": 14.0,
+      "target_unresolved": 1.0
+    },
+    "random_middle_95_percent": {
+      "correct_admit": [
+        1,
+        5
+      ],
+      "false_admit": [
+        12,
+        16
+      ]
+    }
+  },
+  "half_random_admission_retention_tail": "3203/4774",
+  "first_majority": {
+    "transferred": 36,
+    "score_cutoff": true,
+    "outcomes": {
+      "correct_admit": 6,
+      "false_admit": 28,
+      "target_unresolved": 2
+    },
+    "random_expected": {
+      "correct_admit": 6.0,
+      "false_admit": 28.0,
+      "target_unresolved": 2.0
+    },
+    "random_middle_95_percent": {
+      "correct_admit": [
+        6,
+        6
+      ],
+      "false_admit": [
+        28,
+        28
+      ]
+    }
+  },
+  "same_domain": {
+    "families": [
+      "synergy/Harms_2024"
+    ],
+    "outcomes": {
+      "correct_admit": 1
+    }
+  }
+}

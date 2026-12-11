@@ -1,0 +1,768 @@
+{
+  "release": "d6c46f32bd0e325a64eafa9da6dd3bdb9db5579f",
+  "status_counts": {
+    "outside_topic_scope": 42,
+    "intervention_topic_candidate": 9,
+    "borderline_scope": 3
+  },
+  "largest_shortlisted_advance_count": 689,
+  "scope": "One reviewer manually screened the publication titles and recorded review criteria. Shortlist status does not confirm original screening-label provenance, record eligibility, license, review-family independence or unused status.",
+  "candidates": {
+    "Abgaz_2023": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 85,
+      "title": "Decomposition of Monolith Applications Into Microservices Architectures: A Systematic Review",
+      "doi": "https://doi.org/10.1109/tse.2023.3287297",
+      "upstream_data": {
+        "doi": "10.5281/zenodo.7899996",
+        "n_records": 733,
+        "n_records_included": 34
+      },
+      "criteria_git_blob": "237f3708d97a0b865918801b4550bec2173b329c",
+      "publication_git_blob": "d6f5dcd8bc04c9fa373cb57faf3d384c77d7c49c"
+    },
+    "Ali_2024": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 234,
+      "title": "Data-Driven Identification and Analysis of Waiting Times in Business Processes",
+      "doi": "https://doi.org/10.1007/s12599-024-00868-5",
+      "upstream_data": {
+        "doi": "10.5281/zenodo.10698027",
+        "n_records": 2140,
+        "n_records_included": 113
+      },
+      "criteria_git_blob": "b4fc969edaf793c692b83d51247422ef9d86acee",
+      "publication_git_blob": "7234490823a204dbe9c9a591a4c97063d3bc9903"
+    },
+    "Anmarkrud_2021": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 228,
+      "title": "The Role of Individual Differences in Sourcing: a Systematic Review",
+      "doi": "https://doi.org/10.1007/s10648-021-09640-7",
+      "upstream_data": {
+        "doi": "10.17605/OSF.IO/UYB7X",
+        "n_records": 2284,
+        "n_records_included": 64
+      },
+      "criteria_git_blob": "323202cac8bd2d9001e8007a09457aa20c65e982",
+      "publication_git_blob": "eaa402c474c0d597106f2417d61ff8e146d2708e"
+    },
+    "Appenzeller-Herzog_2019": {
+      "status": "intervention_topic_candidate",
+      "topic_note": "Effectiveness of four Wilson disease therapies. Topic eligible. Used in earlier course work.",
+      "advance_count": 146,
+      "title": "Comparative effectiveness of common therapies for Wilson disease: A systematic review and meta‐analysis of controlled studies",
+      "doi": "https://doi.org/10.1111/liv.14179",
+      "upstream_data": {
+        "doi": "10.5281/zenodo.3625931",
+        "n_records": 2897,
+        "n_records_included": 26
+      },
+      "criteria_git_blob": "c6a07d4d17a699d9893af3415fa0181567d5e55d",
+      "publication_git_blob": "d7b2c797f1e8a9f3e8f51c1a44036a7a6a68c0fd"
+    },
+    "Bakker-Jacobs_2022": {
+      "status": "borderline_scope",
+      "topic_note": "Scoping design, with controlled or baseline outcome measures for wound care interventions.",
+      "advance_count": 184,
+      "title": "Overview of Wound Care Interventions for Hospital and Community Care Nurses: A Systematic Scoping Review",
+      "doi": "https://doi.org/10.29011/2688-9501.101268",
+      "upstream_data": {
+        "url": "https://osf.io/qhk3v/",
+        "n_records": 2237,
+        "n_records_included": 22
+      },
+      "criteria_git_blob": "d5bcfe0836cf6ca4639e11dd56a2a6174e80ae7d",
+      "publication_git_blob": "84843aa2287aacfa511669ed77fef63ce57b672c"
+    },
+    "Boersma-van_Dam_2024": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 226,
+      "title": "The prevalence of posttraumatic stress disorder symptomatology and diagnosis in burn survivors: a systematic review and meta-analysis",
+      "doi": "https://doi.org/10.1080/17437199.2024.2423725",
+      "upstream_data": {
+        "doi": "https://osf.io/wjnbz/",
+        "n_records": 1961,
+        "n_records_included": 102
+      },
+      "criteria_git_blob": "a26b91fe376d0cc919d21e3fb3ba02303509953d",
+      "publication_git_blob": "dd300c7472bf504cce0523116c6d894faa328951"
+    },
+    "Brons_2024": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 128,
+      "title": "Machine Learning Methods to Personalize Persuasive Strategies in mHealth Interventions That Promote Physical Activity: Scoping Review and Categorization Overview",
+      "doi": "https://doi.org/10.2196/47774",
+      "upstream_data": {
+        "doi": "10.17605/OSF.IO/VJQ59",
+        "n_records": 275,
+        "n_records_included": 39
+      },
+      "criteria_git_blob": "859d8345b368e3311cdcf7246d2f78e1b495cfbc",
+      "publication_git_blob": "b1cd6c5d648c37f4388e652dcd3a92031f34d0a4"
+    },
+    "Burska_2023": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 362,
+      "title": "Type I interferon pathway assays in studies of rheumatic and musculoskeletal diseases: a systematic literature review informing EULAR points to consider",
+      "doi": "https://doi.org/10.1136/rmdopen-2022-002876",
+      "upstream_data": {
+        "doi": "10.17605/OSF.IO/T8KNJ",
+        "n_records": 8686,
+        "n_records_included": 275
+      },
+      "criteria_git_blob": "903a5c13817eb1553cc21edbbebb0a14112cc807",
+      "publication_git_blob": "898e80e7c4e8b493c066a749384e97f91db5aa64"
+    },
+    "Butink_2023": {
+      "status": "intervention_topic_candidate",
+      "topic_note": "Effectiveness of nonpharmacological interventions for work participation in rheumatic and musculoskeletal disease.",
+      "advance_count": 161,
+      "title": "Non-pharmacological interventions to promote work participation in people with rheumatic and musculoskeletal diseases: a systematic review and meta-analysis from the EULAR taskforce on healthy and sustainable work participation",
+      "doi": "https://doi.org/10.1136/rmdopen-2022-002903",
+      "upstream_data": {
+        "doi": "10.17605/OSF.IO/T8KNJ",
+        "n_records": 8089,
+        "n_records_included": 70
+      },
+      "criteria_git_blob": "20f499a200754bca2fc8963499859dd4f522beb5",
+      "publication_git_blob": "b0b53ca432f53dbcdc1de0917868d14e642f0334"
+    },
+    "Chakraborty_2023": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 200,
+      "title": "Modelling guidance in software engineering: a systematic literature review",
+      "doi": "https://doi.org/10.1007/s10270-023-01117-1",
+      "upstream_data": {
+        "doi": "10.5281/zenodo.7685694",
+        "n_records": 10771,
+        "n_records_included": 28
+      },
+      "criteria_git_blob": "076c4dcb4d9c2d805c95d35408ffbea3d83d8479",
+      "publication_git_blob": "ff51b5261d000cbf6e1507968191fa3fb4621a84"
+    },
+    "Chou_2003": {
+      "status": "intervention_topic_candidate",
+      "topic_note": "Efficacy and adverse events of long-acting opioids in chronic noncancer pain.",
+      "advance_count": 47,
+      "title": "Comparative efficacy and safety of long-acting oral opioids for chronic non-cancer pain: a systematic review",
+      "doi": "https://doi.org/10.1016/j.jpainsymman.2003.03.003",
+      "upstream_data": {
+        "url": "https://dmice.ohsu.edu/cohenaa/systematic-drug-class-review-data.html",
+        "n_records": 1866,
+        "n_records_included": 15
+      },
+      "criteria_git_blob": "7999ab4dcc537dab8b4a9897af4dae7e4e496479",
+      "publication_git_blob": "7120743cc2e0256b101ff5945ddb0b3010f4e221"
+    },
+    "Chueca_2023": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 245,
+      "title": "The consolidation of game software engineering: A systematic literature review of software engineering for industry-scale computer games",
+      "doi": "https://doi.org/10.1016/j.infsof.2023.107330",
+      "upstream_data": {
+        "doi": "10.5281/zenodo.8242657",
+        "n_records": 2764,
+        "n_records_included": 90
+      },
+      "criteria_git_blob": "69a8160f5fb9b6075f0ebb9a9091a38025b41ec5",
+      "publication_git_blob": "30c5b0a45f887e81c5cdab44f9589a9de4722011"
+    },
+    "Cinquin_2018": {
+      "status": "borderline_scope",
+      "topic_note": "Online learning accessibility for disabled people. Check whether the review estimates effects of a patient intervention.",
+      "advance_count": 83,
+      "title": "Online e-learning and cognitive disabilities: A systematic review",
+      "doi": "https://doi.org/10.1016/j.compedu.2018.12.004",
+      "upstream_data": {
+        "doi": "10.25340/R4/VB85L1",
+        "n_records": 908,
+        "n_records_included": 27
+      },
+      "criteria_git_blob": "e526aa1e93b85cfd02fd00ddf754a6a0b6cce442",
+      "publication_git_blob": "137ba1b6aa4ef2b4650e8cbd036c5d31d4ce7a89"
+    },
+    "Clark_2021": {
+      "status": "intervention_topic_candidate",
+      "topic_note": "Effects of orthographic intervention on word learning in pediatric clinical populations.",
+      "advance_count": 11,
+      "title": "Orthographic Support for Word Learning in Clinical Populations: A Systematic Review",
+      "doi": "https://doi.org/10.1044/2021_lshss-20-00123",
+      "upstream_data": {
+        "doi": "10.25340/R4/VB85L1",
+        "n_records": 801,
+        "n_records_included": 5
+      },
+      "criteria_git_blob": "1ab7bc532ad43b66b20eba6e40b015a4180794d1",
+      "publication_git_blob": "358491831c40d16af594cb53b1fdbb2949542d46"
+    },
+    "Deckers_2022": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 35,
+      "title": "Systematic literature review of domain-oriented specification techniques",
+      "doi": "https://doi.org/10.1016/j.jss.2022.111415",
+      "upstream_data": {
+        "doi": "10.5281/zenodo.6635964",
+        "n_records": 495,
+        "n_records_included": 17
+      },
+      "criteria_git_blob": "eba9d34e6ec3a90a72990c684e80ff91e8fd07da",
+      "publication_git_blob": "742abe4f1977f5269c381bff598a4137c50d73db"
+    },
+    "Dolinska_2022": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 168,
+      "title": "Accuracy and utility of blood and urine biomarkers for the noninvasive diagnosis of endometriosis: a systematic literature review and meta-analysis",
+      "doi": "https://doi.org/10.1016/j.xfnr.2022.12.001",
+      "upstream_data": {
+        "doi": "10.1016/j.xfnr.2022.12.001",
+        "n_records": 7833,
+        "n_records_included": 37
+      },
+      "criteria_git_blob": "253fdbf594704b766e114af199693a73ef85f04d",
+      "publication_git_blob": "2af2248f700b5feb23e0389606a768636fb5cc62"
+    },
+    "Endedijk_2021": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 357,
+      "title": "The Teacher’s Invisible Hand: A Meta-Analysis of the Relevance of Teacher–Student Relationship Quality for Peer Relationships and the Contribution of Student Behavior",
+      "doi": "https://doi.org/10.3102/00346543211051428",
+      "upstream_data": {
+        "doi": "10.17605/OSF.IO/UYB7X",
+        "n_records": 3907,
+        "n_records_included": 295
+      },
+      "criteria_git_blob": "d8be8ec9b06b9e0a6dc94fb1509310863a9faafc",
+      "publication_git_blob": "e04007e89032e63f6350b00906d85c905fd8529e"
+    },
+    "Filges_2018": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 267,
+      "title": "Small class sizes for improving student achievement in primary and secondary schools: a systematic review",
+      "doi": "https://doi.org/10.4073/csr.2018.10",
+      "upstream_data": {
+        "doi": "10.17605/OSF.IO/UYB7X",
+        "n_records": 6157,
+        "n_records_included": 138
+      },
+      "criteria_git_blob": "47fd9089988263c42a348572744fa72b07c02257",
+      "publication_git_blob": "2421af00878faddff42cbf34c8066358f96e2636"
+    },
+    "Filges_2022": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 439,
+      "title": "Service learning for improving academic success in students in grade K to 12: A systematic review",
+      "doi": "https://doi.org/10.1002/cl2.1210",
+      "upstream_data": {
+        "doi": "10.17605/OSF.IO/UYB7X",
+        "n_records": 4577,
+        "n_records_included": 28
+      },
+      "criteria_git_blob": "b182a662ba270855a2be65d5f570b00d1338a5d9",
+      "publication_git_blob": "fcb2fc528610410ef20a6a6265f9f559bac9c989"
+    },
+    "Fong_2021": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 196,
+      "title": "LASSI's great adventure: A meta-analysis of the Learning and Study Strategies Inventory and academic outcomes",
+      "doi": "https://doi.org/10.1016/j.edurev.2021.100407",
+      "upstream_data": {
+        "doi": "10.17605/OSF.IO/UYB7X",
+        "n_records": 1339,
+        "n_records_included": 119
+      },
+      "criteria_git_blob": "da78777e2acfeda3492a770d9f66e75c1f833afd",
+      "publication_git_blob": "88ab7b46331213c9bc9bce43e331d8f97af248b2"
+    },
+    "Giesen_2021": {
+      "status": "borderline_scope",
+      "topic_note": "Scoping design, with controlled or baseline outcome measures for pain interventions.",
+      "advance_count": 248,
+      "title": "Overview of Pain Interventions for Hospital and Community Care Nurses: A Systematic Scoping Review",
+      "doi": "https://doi.org/10.29011/26889501.101265",
+      "upstream_data": {
+        "url": "https://osf.io/gnyt4/",
+        "n_records": 4198,
+        "n_records_included": 43
+      },
+      "criteria_git_blob": "a9838fdbcecd696f4a49a3d8ffebd32e9066872d",
+      "publication_git_blob": "cc47ed90506a8a050f4d3bc112c0150182ff9fb3"
+    },
+    "Hanlon_2022": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 38,
+      "title": "Frailty in people with rheumatoid arthritis: a systematic review of observational studies",
+      "doi": "https://doi.org/10.12688/wellcomeopenres.17208.2",
+      "upstream_data": {
+        "doi": "10.5281/zenodo.6966157",
+        "n_records": 206,
+        "n_records_included": 16
+      },
+      "criteria_git_blob": "63653a7b52a40715b93eaf0fdca988627cd15522",
+      "publication_git_blob": "a74a6f66448a9cf0d68ddeecd28aba62e0353563"
+    },
+    "Harms_2024": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 142,
+      "title": "Planning cities with nature for sustainability transformations — a systematic review",
+      "doi": "https://doi.org/10.1186/s42854-024-00066-2",
+      "upstream_data": {
+        "doi": "10.5281/zenodo.8359022",
+        "n_records": 1548,
+        "n_records_included": 71
+      },
+      "criteria_git_blob": "9def6a7636860d3794c81dff8111d57d6668d4e7",
+      "publication_git_blob": "acf77f42eb26d7ba84281029ee88088b8a596ba2"
+    },
+    "Kapuka_2021": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 116,
+      "title": "Climate change impacts on ecosystems and adaptation options in nine countries in southern Africa: What do we know?",
+      "doi": "https://doi.org/10.1002/ecs2.3860",
+      "upstream_data": {
+        "doi": "10.5281/zenodo.5558905",
+        "n_records": 428,
+        "n_records_included": 28
+      },
+      "criteria_git_blob": "84bc889e8e268059a42e759bc45e6912145517db",
+      "publication_git_blob": "f6b17c5f776cfe009f9f71acd8d4414d6eb4f0ad"
+    },
+    "Lewowski_2021": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 163,
+      "title": "How far are we from reproducible research on code smell detection? A systematic literature review",
+      "doi": "https://doi.org/10.1016/j.infsof.2021.106783",
+      "upstream_data": {
+        "doi": "10.5281/zenodo.5647093",
+        "n_records": 1642,
+        "n_records_included": 45
+      },
+      "criteria_git_blob": "590d48e3951bc9b646553cfd7d61e3a8bba973e2",
+      "publication_git_blob": "048203e9e8813fd0105955bb8eafef307cd22206"
+    },
+    "Maciel_2024": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 189,
+      "title": "Adult insecure attachment styles and suicidality: A meta-analysis",
+      "doi": "https://doi.org/10.1080/07481187.2024.2419605",
+      "upstream_data": {
+        "url": "https://osf.io/e4pn9/",
+        "n_records": 987,
+        "n_records_included": 60
+      },
+      "criteria_git_blob": "08a8eb3ef7f8740a2311ca570a98fe63090a7eed",
+      "publication_git_blob": "e33cca2de059e6a9308af95cbe874bd6ce838401"
+    },
+    "Mejean_2024": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 198,
+      "title": "Climate change impacts increase economic inequality: evidence from a systematic literature review",
+      "doi": "https://doi.org/10.1088/1748-9326/ad376e",
+      "upstream_data": {
+        "url": "10.5281/zenodo.10894327",
+        "n_records": 1005,
+        "n_records_included": 127
+      },
+      "criteria_git_blob": "dd5e594211617d5ca1fcd530b8ad285a21a94157",
+      "publication_git_blob": "d8b47c7ec03bb60f84f329130761b1c3f5a2f51c"
+    },
+    "Monschau_2025": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 118,
+      "title": "Data from the IMPROVE Project: Labelling Decisions and Metadata from an Umbrella Review on Patient-Generated Health Data in Digital Health",
+      "doi": "https://doi.org/10.31234/osf.io/zg3sw_v1",
+      "upstream_data": {
+        "doi": "10.34894/EVYU9X",
+        "n_records": 11228,
+        "n_records_included": 72
+      },
+      "criteria_git_blob": "80089ff5a0527d86781c6ba0caa3e42d7ac1581c",
+      "publication_git_blob": "ef571d3860780d246400a5eafa2a66cdf8d833a5"
+    },
+    "Moran_2020": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 619,
+      "title": "Poor nutritional condition promotes high‐risk behaviours: a systematic review and meta‐analysis",
+      "doi": "https://doi.org/10.1111/brv.12655",
+      "upstream_data": {
+        "doi": "10.17605/OSF.IO/3TPHJ",
+        "n_records": 5244,
+        "n_records_included": 142
+      },
+      "criteria_git_blob": "6ecf168814997e9602c7d8ebaab59ed39f42550a",
+      "publication_git_blob": "6ea3610fbee1df6f449e2e6cfac8b17f7558e708"
+    },
+    "Noetel_2021": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 68,
+      "title": "Multimedia Design for Learning: An Overview of Reviews With Meta-Meta-Analysis",
+      "doi": "https://doi.org/10.3102/00346543211052329",
+      "upstream_data": {
+        "doi": "10.17605/OSF.IO/UYB7X",
+        "n_records": 1077,
+        "n_records_included": 29
+      },
+      "criteria_git_blob": "5b8314ecb632da7f2e3c8f4f9906a79eaf913a7c",
+      "publication_git_blob": "c3797082c315f1998ef5137e2a927b51090a747f"
+    },
+    "Oliveira_2021": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 88,
+      "title": "Impacts of Social and Emotional Learning Interventions for Teachers on Teachers' Outcomes: A Systematic Review With Meta-Analysis",
+      "doi": "https://doi.org/10.3389/fpsyg.2021.677217",
+      "upstream_data": {
+        "doi": "10.25340/R4/VB85L1",
+        "n_records": 568,
+        "n_records_included": 43
+      },
+      "criteria_git_blob": "fc37c68f53ee197b157a7c145e854477ea36bc1c",
+      "publication_git_blob": "96da87235a96ea8b4f4f24996f03ada211786c8d"
+    },
+    "Quevedo_2023": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 102,
+      "title": "Legal Natural Language Processing From 2015 to 2022: A Comprehensive Systematic Mapping Study of Advances and Applications",
+      "doi": "https://doi.org/10.1109/access.2023.3333946",
+      "upstream_data": {
+        "doi": "10.5281/zenodo.7626621",
+        "n_records": 455,
+        "n_records_included": 42
+      },
+      "criteria_git_blob": "e82f1a9b1597b270de19163056df57f921ba0017",
+      "publication_git_blob": "9a19d42db9795d42d1b37ebb91fe4928af5bdf40"
+    },
+    "Roberts_2021": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 123,
+      "title": "Understanding the Dynamics of Dosage Response: A Nonlinear Meta-Analysis of Recent Reading Interventions",
+      "doi": "https://doi.org/10.3102/00346543211051423",
+      "upstream_data": {
+        "doi": "10.17605/OSF.IO/UYB7X",
+        "n_records": 4304,
+        "n_records_included": 24
+      },
+      "criteria_git_blob": "7e3f7f04fb458ba10a68127559b5a197f9254cbd",
+      "publication_git_blob": "3be8f74af7fbe6d51f93f8c38534fdba107a1bb5"
+    },
+    "Ruggeri_2019": {
+      "status": "intervention_topic_candidate",
+      "topic_note": "Effects of motor and physical activity interventions in children with autism.",
+      "advance_count": 119,
+      "title": "The effect of motor and physical activity intervention on motor outcomes of children with autism spectrum disorder: A systematic review",
+      "doi": "https://doi.org/10.1177/1362361319885215",
+      "upstream_data": {
+        "doi": "10.25340/R4/VB85L1",
+        "n_records": 5532,
+        "n_records_included": 40
+      },
+      "criteria_git_blob": "11feac4d1b8d2380edb9ca8f9172f447206995a1",
+      "publication_git_blob": "5e77a8e991da2402100bfe28b1b5cc1b16d70e1d"
+    },
+    "Sanchez-Acedo_2023": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 270,
+      "title": "Metaverse and Extended Realities in Immersive Journalism: A Systematic Literature Review",
+      "doi": "https://doi.org/10.3390/mti7100096",
+      "upstream_data": {
+        "doi": "10.5281/zenodo.7973865",
+        "n_records": 892,
+        "n_records_included": 56
+      },
+      "criteria_git_blob": "f4d113c450a28ef46040fcaec6ae807a8f102988",
+      "publication_git_blob": "42c5269d935941be9b29bb8657ccf718179c9ca6"
+    },
+    "Sanchez-Gomez_2024": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 476,
+      "title": "How to Assess Oral Narrative Skills of Children and Adolescents with Intellectual Disabilities: A Systematic Review",
+      "doi": "https://doi.org/10.3390/bs14040308",
+      "upstream_data": {
+        "url": "https://osf.io/tg56j/",
+        "n_records": 1142,
+        "n_records_included": 22
+      },
+      "criteria_git_blob": "9b10bd00564375a6293e61e1841bcebf50d9aadf",
+      "publication_git_blob": "0f2a0dabd54c6060f21b884512292a20324893d8"
+    },
+    "Taschner_2024": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 775,
+      "title": "“Yes, I Can!” A Systematic Review and Meta-Analysis of Intervention Studies Promoting Teacher Self-Efficacy",
+      "doi": "https://doi.org/10.3102/00346543231221499",
+      "upstream_data": {
+        "doi": "10.17605/OSF.IO/UYB7X",
+        "n_records": 3830,
+        "n_records_included": 109
+      },
+      "criteria_git_blob": "6614174d2b31615c1c2e144410a2e82b6f6476ca",
+      "publication_git_blob": "5f21a5c46c8c0b4223efd69148dce0a347903813"
+    },
+    "Theobald_2021": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 184,
+      "title": "Self-regulated learning training programs enhance university students’ academic performance, self-regulated learning strategies, and motivation: A meta-analysis",
+      "doi": "https://doi.org/10.1016/j.cedpsych.2021.101976",
+      "upstream_data": {
+        "doi": "10.17605/OSF.IO/UYB7X",
+        "n_records": 351,
+        "n_records_included": 35
+      },
+      "criteria_git_blob": "52c69a24dd7d4d27162b44bd81ea4fc83dc54bc1",
+      "publication_git_blob": "85efa34da13a7ee8de64eb6a4b9261eb08cd845c"
+    },
+    "Toffalini_2021": {
+      "status": "intervention_topic_candidate",
+      "topic_note": "Effects of interventions on reading performance in people with dyslexia.",
+      "advance_count": 172,
+      "title": "Dyslexia treatment studies: A systematic review and suggestions on testing treatment efficacy with small effects and small samples",
+      "doi": "https://doi.org/10.3758/s13428-021-01549-x",
+      "upstream_data": {
+        "doi": "10.25340/R4/VB85L1",
+        "n_records": 725,
+        "n_records_included": 37
+      },
+      "criteria_git_blob": "dc9a5ca5ea9a0d0cb41fe32fbb8cb3c4c9b6d23e",
+      "publication_git_blob": "8607aa50928fb3992c9f57fd4ad75788caa6f2e9"
+    },
+    "Tumkaya_2018": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 136,
+      "title": "A systematic review of Drosophila short-term-memory genetics: Meta-analysis reveals robust reproducibility",
+      "doi": "https://doi.org/10.1016/j.neubiorev.2018.07.016",
+      "upstream_data": {
+        "doi": "10.5281/zenodo.1307117",
+        "n_records": 721,
+        "n_records_included": 52
+      },
+      "criteria_git_blob": "95aa69c12ed6641e024d49bb49ac44759eecd247",
+      "publication_git_blob": "2bc784df677580f2dd1d9c9f6240fdf17e65ae9a"
+    },
+    "Viguie_2020": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 518,
+      "title": "When adaptation increases energy demand: A systematic map of the literature",
+      "doi": "https://doi.org/10.1088/1748-9326/abc044",
+      "upstream_data": {
+        "doi": "10.5281/zenodo.4452046",
+        "n_records": 5985,
+        "n_records_included": 321
+      },
+      "criteria_git_blob": "1e4f978beb01ac433fa36b15773ee1e52405d310",
+      "publication_git_blob": "891d62092a0bc1038410072ef3079db39ee13ece"
+    },
+    "Walker_2018": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 764,
+      "title": "Human and animal evidence of potential transgenerational inheritance of health effects: An evidence map and state-of-the-science evaluation",
+      "doi": "https://doi.org/10.1016/j.envint.2017.12.032",
+      "upstream_data": {
+        "doi": "10.1186/s13643-016-0263-z",
+        "n_records": 47132,
+        "n_records_included": 762
+      },
+      "criteria_git_blob": "d1aa632b3fd0ac886cf8344e37936f67119661a5",
+      "publication_git_blob": "215e80de52324b4231178f29b0b5e04d2ceeea4c"
+    },
+    "Ward_2020": {
+      "status": "intervention_topic_candidate",
+      "topic_note": "Effects of ADHD-specific teacher training on pupil behavior and other outcomes.",
+      "advance_count": 38,
+      "title": "The Effects of ADHD Teacher Training Programs on Teachers and Pupils: A Systematic Review and Meta-Analysis",
+      "doi": "https://doi.org/10.1177/1087054720972801",
+      "upstream_data": {
+        "doi": "10.25340/R4/VB85L1",
+        "n_records": 1314,
+        "n_records_included": 26
+      },
+      "criteria_git_blob": "93f6df5b63752192eec33538d53abf07b244e2a6",
+      "publication_git_blob": "633cb6fc87037a702879fcfba8e9b84a72c437bf"
+    },
+    "Wijnen_2024": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 64,
+      "title": "Evaluating the impact of climate communication activities by scientists: what is known and necessary?",
+      "doi": "https://doi.org/10.5194/gc-7-91-2024",
+      "upstream_data": {
+        "doi": "10.5281/zenodo.13957522",
+        "n_records": 807,
+        "n_records_included": 7
+      },
+      "criteria_git_blob": "63afe0c15cc9ffce335ebb4f1dd8e10db9d8368b",
+      "publication_git_blob": "9c0594f81680c12215652afada21db2896d6ed29"
+    },
+    "Xu_2022": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 279,
+      "title": "A conducive learning environment in international higher education: A systematic review of research on students’ perspectives",
+      "doi": "https://doi.org/10.1016/j.edurev.2022.100474",
+      "upstream_data": {
+        "doi": "10.17605/OSF.IO/UYB7X",
+        "n_records": 3165,
+        "n_records_included": 62
+      },
+      "criteria_git_blob": "0b1542d33e6d5fe16b70ce5407bef4999adc7922",
+      "publication_git_blob": "5ea119c21a54bbe2dd70e8d9f79f8a97752e749a"
+    },
+    "Zakeri-Nasrabadi_2023a": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 383,
+      "title": "A Systematic Literature Review on the Code Smells Datasets and Validation Mechanisms",
+      "doi": "https://doi.org/10.1145/3596908",
+      "upstream_data": {
+        "doi": "10.5281/zenodo.7533578",
+        "n_records": 2202,
+        "n_records_included": 42
+      },
+      "criteria_git_blob": "73150ab51c9ea1bdf4b6f0edb486880a68bca77e",
+      "publication_git_blob": "d087631af98152b5ac2972e5c5d12afb968f0de9"
+    },
+    "Zakeri-Nasrabadi_2023b": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 556,
+      "title": "A systematic literature review on source code similarity measurement and clone detection: Techniques, applications, and challenges",
+      "doi": "https://doi.org/10.1016/j.jss.2023.111796",
+      "upstream_data": {
+        "doi": "10.5281/zenodo.7993619",
+        "n_records": 8771,
+        "n_records_included": 299
+      },
+      "criteria_git_blob": "e45c0fcf749fa31f22a7a36421f1b57b0ef5af85",
+      "publication_git_blob": "e423b3dd30915e7f87905ca2283228b250801e5c"
+    },
+    "Zanframundo_2022": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 400,
+      "title": "Defining anti-synthetase syndrome: a systematic literature review",
+      "doi": "https://doi.org/10.55563/clinexprheumatol/8xj0b9",
+      "upstream_data": {
+        "doi": "10.17605/OSF.IO/T8KNJ",
+        "n_records": 3723,
+        "n_records_included": 80
+      },
+      "criteria_git_blob": "0959c4fcfd60b0b19ed81b4b6a79a14e259fd008",
+      "publication_git_blob": "1080cc43d3bdaa6b8e42236ad580d48ec208564c"
+    },
+    "Zinsser_2022": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 90,
+      "title": "A Systematic Review of Early Childhood Exclusionary Discipline",
+      "doi": "https://doi.org/10.3102/00346543211070047",
+      "upstream_data": {
+        "doi": "10.17605/OSF.IO/UYB7X",
+        "n_records": 469,
+        "n_records_included": 20
+      },
+      "criteria_git_blob": "322e9b8cc1321884eb43c5276cf9ee0cb5aed3ca",
+      "publication_git_blob": "8a5ba5087d2e64a3af70e3447ff4b1d031b1ec60"
+    },
+    "van_Ballegooijen_2024": {
+      "status": "intervention_topic_candidate",
+      "topic_note": "Effects of psychotherapy on suicidal ideation and suicide attempts.",
+      "advance_count": 684,
+      "title": "Suicidal Ideation and Suicide Attempts After Direct or Indirect Psychotherapy",
+      "doi": "https://doi.org/10.1001/jamapsychiatry.2024.2854",
+      "upstream_data": {
+        "url": "https://zenodo.org/records/15063583",
+        "n_records": 8806,
+        "n_records_included": 182
+      },
+      "criteria_git_blob": "e612c8a3fe2ef123fa07cecda21eb5af346a9327",
+      "publication_git_blob": "7a5d1353a644e430ad7b4f8fe9e838ceb81653a6"
+    },
+    "van_Dis_2019": {
+      "status": "intervention_topic_candidate",
+      "topic_note": "Long-term clinical outcomes of cognitive behavioral therapy for anxiety disorders.",
+      "advance_count": 689,
+      "title": "Long-term Outcomes of Cognitive Behavioral Therapy for Anxiety-Related Disorders",
+      "doi": "https://doi.org/10.1001/jamapsychiatry.2019.3986",
+      "upstream_data": {
+        "url": "https://osf.io/4d9tu/",
+        "n_records": 9883,
+        "n_records_included": 72
+      },
+      "criteria_git_blob": "c5024308b517c783d4d7b47955836ff3347f8189",
+      "publication_git_blob": "aee8a4e96c9c50d32521fbb2e61821c62415e6d0"
+    },
+    "van_Hoorn_2020": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 351,
+      "title": "Risk factors in early life for developmental coordination disorder: a scoping review",
+      "doi": "https://doi.org/10.1111/dmcn.14781",
+      "upstream_data": {
+        "doi": "10.25340/R4/VB85L1",
+        "n_records": 3468,
+        "n_records_included": 38
+      },
+      "criteria_git_blob": "19628ed1530736aff04e35c03c63f45988415744",
+      "publication_git_blob": "d1d72c6def0f7afaa16dc29879216fb72260e535"
+    },
+    "van_de_Schoot_2025": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 568,
+      "title": "The hunt for the last relevant paper: blending the best of humans and AI",
+      "doi": "https://doi.org/10.1080/20008066.2025.2546214",
+      "upstream_data": {
+        "doi": "10.34894/CRE6ZC",
+        "n_records": 14764,
+        "n_records_included": 172
+      },
+      "criteria_git_blob": "58956251bddfebebe4f3a052d680d176dcbd9dbc",
+      "publication_git_blob": "d9eb2824cadc1ef45e2b47639cd0dc4739810175"
+    },
+    "van_der_Valk_2021": {
+      "status": "outside_topic_scope",
+      "topic_note": null,
+      "advance_count": 304,
+      "title": "Cross‐sectional relation of long‐term glucocorticoids in hair with anthropometric measurements and their possible determinants: A systematic review and meta‐analysis",
+      "doi": "https://doi.org/10.1111/obr.13376",
+      "upstream_data": {
+        "doi": "10.17605/OSF.IO/WDZH5",
+        "n_records": 774,
+        "n_records_included": 90
+      },
+      "criteria_git_blob": "3bb72ab7ff655f38af203d38be929c9979501e64",
+      "publication_git_blob": "b14cbfc56955284816305297fe4d66acaee02ad5"
+    }
+  }
+}

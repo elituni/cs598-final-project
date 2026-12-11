@@ -1,0 +1,2142 @@
+{
+  "family_results": [
+    {
+      "advances": 120,
+      "both_false_advance": 0.05,
+      "domain": "education",
+      "effect": 0.028512636318572815,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 0.9999999999999999,
+          "joint_cover": 0.9861207254757082
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.9714873636814259,
+          "joint_cover": 0.9935606193775725,
+          "source_abstention": 0.028512636318572857
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 1.0,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.9714873636814272
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.15053750377009978,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.5526358919087064,
+          "shared_miss": 0.0653839888476823
+        }
+      },
+      "family": "vembye/class size",
+      "fraction_of_drops_retained": 1.0,
+      "gap": 0.6378322042730589,
+      "r1_misses": 19,
+      "shared_miss": 0.11666666666666667,
+      "step2_audit_budget": 60,
+      "truth": "reject",
+      "win": false
+    },
+    {
+      "advances": 75,
+      "both_false_advance": 0.675,
+      "domain": "environment and life sciences",
+      "effect": 0.4908171306731349,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0,
+          "joint_cover": 0.9959097506267318
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.8469581210008921,
+          "joint_cover": 0.9906668988527718,
+          "source_abstention": 0.15304187899910765
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 0.9998094149037545,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.5089922842306196
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.2562080973203118,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.6690428936111678,
+          "shared_miss": 0.11227316690284164
+        }
+      },
+      "family": "synergy/Mejean_2024",
+      "fraction_of_drops_retained": 0.6,
+      "gap": 0.43274853801169594,
+      "r1_misses": 18,
+      "shared_miss": 0.13333333333333333,
+      "step2_audit_budget": 37,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 120,
+      "both_false_advance": 0.55,
+      "domain": "education",
+      "effect": 0.000140956890291144,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0000000000000002,
+          "joint_cover": 0.9715087684093549
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.999994421944433,
+          "joint_cover": 0.9933940426811191,
+          "source_abstention": 5.578055567332573e-06
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 1.0,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.9998590431097089
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.2255767932126256,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.4259450192444616,
+          "shared_miss": 0.043445486507131106
+        }
+      },
+      "family": "vembye/Service learning",
+      "fraction_of_drops_retained": 1.0,
+      "gap": 0.7525773195876289,
+      "r1_misses": 23,
+      "shared_miss": 0.19166666666666668,
+      "step2_audit_budget": 60,
+      "truth": "reject",
+      "win": false
+    },
+    {
+      "advances": 120,
+      "both_false_advance": 0.8,
+      "domain": "environment and life sciences",
+      "effect": 0.9131048051315442,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 0.9999999999999999,
+          "joint_cover": 0.9821242602190772
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.991839705616957,
+          "joint_cover": 0.9980584924067251,
+          "source_abstention": 0.008160294383043516
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 0.9915709584864345,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.07846615335489023
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.2354149833911861,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.5272449313718338,
+          "shared_miss": 0.05153818812752814
+        }
+      },
+      "family": "synergy/Moran_2020",
+      "fraction_of_drops_retained": 0.3,
+      "gap": 0.25,
+      "r1_misses": 20,
+      "shared_miss": 0.15,
+      "step2_audit_budget": 60,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 74,
+      "both_false_advance": 0.35,
+      "domain": "education and social policy",
+      "effect": 0.3860086674180351,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0,
+          "joint_cover": 0.9724248733009758
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.6139913325819649,
+          "joint_cover": 0.9969203616176958,
+          "source_abstention": 0.386008667418035
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 1.0,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.6139913325819649
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.21304007187660878,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.7164147786987521,
+          "shared_miss": 0.04054054054054054
+        }
+      },
+      "family": "synergy/Xu_2022",
+      "fraction_of_drops_retained": 1.0,
+      "gap": 0.6421568627450981,
+      "r1_misses": 6,
+      "shared_miss": 0.06756756756756757,
+      "step2_audit_budget": 37,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 67,
+      "both_false_advance": 0.45,
+      "domain": "health",
+      "effect": 0.16682057332573375,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0,
+          "joint_cover": 0.992352529143777
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.8331794266742663,
+          "joint_cover": 0.9932931099317949,
+          "source_abstention": 0.16682057332573375
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 1.0,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.8331794266742663
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.20986008308407078,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.7191667340695642,
+          "shared_miss": 0.04544441969258187
+        }
+      },
+      "family": "vembye/NIPH/First episode psychosis",
+      "fraction_of_drops_retained": 1.0,
+      "gap": 0.8524590163934427,
+      "r1_misses": 6,
+      "shared_miss": 0.08955223880597014,
+      "step2_audit_budget": 33,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 35,
+      "both_false_advance": 0.425,
+      "domain": "education and social policy",
+      "effect": 0.8369231651099377,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0000000000000002,
+          "joint_cover": 0.9886654916403201
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.8988269794721407,
+          "joint_cover": 0.9969614229332753,
+          "source_abstention": 0.10117302052785924
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 0.991999914654377,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.15507674954443929
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.4657556184689235,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.9076101574092076,
+          "shared_miss": 0.10285714285714284
+        }
+      },
+      "family": "synergy/Anmarkrud_2021",
+      "fraction_of_drops_retained": 0.6,
+      "gap": 0.49999999999999994,
+      "r1_misses": 7,
+      "shared_miss": 0.17142857142857143,
+      "step2_audit_budget": 17,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 120,
+      "both_false_advance": 0.475,
+      "domain": "education and social policy",
+      "effect": 0.9892559301800997,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 0.9999999999999999,
+          "joint_cover": 0.9654339227081972
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.9997467267376926,
+          "joint_cover": 0.9936875207364007,
+          "source_abstention": 0.00025327326230756454
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 0.9969677023848655,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.007711772204765864
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.19895195597803317,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.4158162259770494,
+          "shared_miss": 0.04100344205287629
+        }
+      },
+      "family": "synergy/Taschner_2024",
+      "fraction_of_drops_retained": 0.6,
+      "gap": 0.19191919191919193,
+      "r1_misses": 21,
+      "shared_miss": 0.175,
+      "step2_audit_budget": 60,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 67,
+      "both_false_advance": 0.6,
+      "domain": "environment and life sciences",
+      "effect": 0.0,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0,
+          "joint_cover": 1.0
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.9932963554353321,
+          "joint_cover": 0.9999999999999999,
+          "source_abstention": 0.006703644564667755
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 0.0,
+        "truth": "practically_independent",
+        "uniform": 0.0
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.1502057613168724,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.48500318790099545,
+          "shared_miss": 0.07075374753675609
+        }
+      },
+      "family": "synergy/Tumkaya_2018",
+      "fraction_of_drops_retained": 0.3,
+      "gap": 0.01851851851851849,
+      "r1_misses": 13,
+      "shared_miss": 0.19402985074626866,
+      "step2_audit_budget": 33,
+      "truth": "reject",
+      "win": false
+    },
+    {
+      "advances": 67,
+      "both_false_advance": 0.225,
+      "domain": "health",
+      "effect": 0.49596705001830854,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0,
+          "joint_cover": 0.9820837997664258
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.5040329499816917,
+          "joint_cover": 0.9965447941161062,
+          "source_abstention": 0.49596705001830843
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 1.0,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.5040329499816915
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.2046885870030731,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.7221664549624529,
+          "shared_miss": 0.022722209846290933
+        }
+      },
+      "family": "synergy/Toffalini_2021",
+      "fraction_of_drops_retained": 1.0,
+      "gap": 0.49479166666666663,
+      "r1_misses": 3,
+      "shared_miss": 0.029850746268656716,
+      "step2_audit_budget": 33,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 120,
+      "both_false_advance": 0.275,
+      "domain": "health",
+      "effect": 0.4799693526061327,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0,
+          "joint_cover": 0.9687522255851058
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.5200306473938673,
+          "joint_cover": 0.9931667765627251,
+          "source_abstention": 0.4799693526061334
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 1.0,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.5200306473938673
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.16168441213575172,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.6501550172431884,
+          "shared_miss": 0.048866135471850036
+        }
+      },
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "fraction_of_drops_retained": 1.0,
+      "gap": 0.42592592592592593,
+      "r1_misses": 12,
+      "shared_miss": 0.058333333333333334,
+      "step2_audit_budget": 60,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 63,
+      "both_false_advance": 0.625,
+      "domain": "health",
+      "effect": 0.5772748179437122,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0,
+          "joint_cover": 0.9853315563480779
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.9935670098812948,
+          "joint_cover": 0.9971873460291549,
+          "source_abstention": 0.006432990118705832
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 0.9999381436985428,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.42266332575483073
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.38361543265308345,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.6976477042463046,
+          "shared_miss": 0.08405849466754871
+        }
+      },
+      "family": "synergy/Giesen_2021",
+      "fraction_of_drops_retained": 0.6,
+      "gap": 0.5,
+      "r1_misses": 14,
+      "shared_miss": 0.20634920634920634,
+      "step2_audit_budget": 31,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 120,
+      "both_false_advance": 0.1,
+      "domain": "environment and life sciences",
+      "effect": 0.1406910038161795,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0000000000000002,
+          "joint_cover": 0.9619934931431804
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.9900495952881249,
+          "joint_cover": 0.9976943311471934,
+          "source_abstention": 0.00995040471187656
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 0.9999999999981153,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.8593089961819358
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.23227800683555366,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.5586870201936015,
+          "shared_miss": 0.06443683034645485
+        }
+      },
+      "family": "synergy/Viguie_2020",
+      "fraction_of_drops_retained": 1.0,
+      "gap": 0.5324675324675325,
+      "r1_misses": 22,
+      "shared_miss": 0.15,
+      "step2_audit_budget": 60,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 67,
+      "both_false_advance": 0.15,
+      "domain": "technology and society",
+      "effect": 0.3181400688863376,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0,
+          "joint_cover": 1.0
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.6818599311136627,
+          "joint_cover": 1.0000000000000002,
+          "source_abstention": 0.31814006888633745
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 1.0,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.6818599311136624
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.13652957131403423,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.6443794821720108,
+          "shared_miss": 0.03787034974381822
+        }
+      },
+      "family": "synergy/Zakeri-Nasrabadi_2023b",
+      "fraction_of_drops_retained": 1.0,
+      "gap": 0.5516129032258065,
+      "r1_misses": 5,
+      "shared_miss": 0.04477611940298507,
+      "step2_audit_budget": 33,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 120,
+      "both_false_advance": 0.175,
+      "domain": "health",
+      "effect": 0.20220937867171596,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 0.9999999999999998,
+          "joint_cover": 0.9649735561494277
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.8004502275931414,
+          "joint_cover": 0.9983348921579877,
+          "source_abstention": 0.19954977240685992
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 1.0,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.797790621328284
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.1888437693457083,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.596407409966742,
+          "shared_miss": 0.0511290203945777
+        }
+      },
+      "family": "synergy/Burska_2023",
+      "fraction_of_drops_retained": 1.0,
+      "gap": 0.5714285714285715,
+      "r1_misses": 15,
+      "shared_miss": 0.1,
+      "step2_audit_budget": 60,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 120,
+      "both_false_advance": 0.475,
+      "domain": "health",
+      "effect": 0.5318772949040749,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0000000000000002,
+          "joint_cover": 0.9765239732653448
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.9999978380035516,
+          "joint_cover": 0.9975947619943869,
+          "source_abstention": 2.161996444832507e-06
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 0.9961498178078502,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.46427252290377524
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.2869761369460362,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.47185207500536125,
+          "shared_miss": 0.05766501988805718
+        }
+      },
+      "family": "synergy/van_de_Schoot_2025",
+      "fraction_of_drops_retained": 0.6,
+      "gap": 0.3266388783630163,
+      "r1_misses": 29,
+      "shared_miss": 0.225,
+      "step2_audit_budget": 60,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 120,
+      "both_false_advance": 0.5,
+      "domain": "education",
+      "effect": 0.4162600089308198,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0,
+          "joint_cover": 0.9766038452394927
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.5837399910691796,
+          "joint_cover": 0.9931909342738906,
+          "source_abstention": 0.41626000893081994
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 1.0,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.5837399910691802
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.1537380646321197,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.6425851511841977,
+          "shared_miss": 0.048866135471850036
+        }
+      },
+      "family": "vembye/development training",
+      "fraction_of_drops_retained": 1.0,
+      "gap": 0.4444444444444445,
+      "r1_misses": 12,
+      "shared_miss": 0.058333333333333334,
+      "step2_audit_budget": 60,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 120,
+      "both_false_advance": 0.225,
+      "domain": "social policy",
+      "effect": 0.33092723906636456,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 0.9999999999999999,
+          "joint_cover": 0.9740501160664945
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.6690727609336351,
+          "joint_cover": 0.997672251729464,
+          "source_abstention": 0.3309272390663643
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 1.0,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.6690727609336354
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.15850628500050837,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.6661373816184681,
+          "shared_miss": 0.03333333333333333
+        }
+      },
+      "family": "vembye/Sport",
+      "fraction_of_drops_retained": 1.0,
+      "gap": 0.5714285714285714,
+      "r1_misses": 8,
+      "shared_miss": 0.05,
+      "step2_audit_budget": 60,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 120,
+      "both_false_advance": 0.15,
+      "domain": "education",
+      "effect": 0.07700717110425326,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0,
+          "joint_cover": 0.9863862243259628
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.9229928288957461,
+          "joint_cover": 0.9972050099130416,
+          "source_abstention": 0.07700717110425326
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 1.0,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.9229928288957467
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.1571143855702083,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.5806274009988012,
+          "shared_miss": 0.05734328058797113
+        }
+      },
+      "family": "vembye/Adult child ratio",
+      "fraction_of_drops_retained": 1.0,
+      "gap": 0.625,
+      "r1_misses": 16,
+      "shared_miss": 0.1,
+      "step2_audit_budget": 60,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 120,
+      "both_false_advance": 0.575,
+      "domain": "environment and life sciences",
+      "effect": 0.47703553157715484,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0,
+          "joint_cover": 0.9802858072896724
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.994249335411851,
+          "joint_cover": 0.9983380034280125,
+          "source_abstention": 0.005750664588149424
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 0.9999724027819167,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.5229368712047618
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.2556905364561512,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.5594384263665251,
+          "shared_miss": 0.0636023055368741
+        }
+      },
+      "family": "synergy/Walker_2018",
+      "fraction_of_drops_retained": 0.6,
+      "gap": 0.39309726580008963,
+      "r1_misses": 23,
+      "shared_miss": 0.15833333333333333,
+      "step2_audit_budget": 60,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 50,
+      "both_false_advance": 0.6,
+      "domain": "technology and society",
+      "effect": 0.8823884527536138,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0,
+          "joint_cover": 0.9749327992633563
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.9308333922386373,
+          "joint_cover": 0.9943543265240689,
+          "source_abstention": 0.06916660776136282
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 0.9997772253801989,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.11738877262658506
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.3775944255853452,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.739246345583756,
+          "shared_miss": 0.07276666431045452
+        }
+      },
+      "family": "synergy/Zakeri-Nasrabadi_2023a",
+      "fraction_of_drops_retained": 0.3,
+      "gap": 0.41463414634146345,
+      "r1_misses": 9,
+      "shared_miss": 0.18,
+      "step2_audit_budget": 25,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 61,
+      "both_false_advance": 0.525,
+      "domain": "health",
+      "effect": 0.897853336936606,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0,
+          "joint_cover": 0.9683641873867501
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.987385913952998,
+          "joint_cover": 0.9928541547094119,
+          "source_abstention": 0.012614086047001684
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 0.9997955792335839,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.10194224229697793
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.3574642951402856,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.6770565049053334,
+          "shared_miss": 0.0710047247545515
+        }
+      },
+      "family": "synergy/Brons_2024",
+      "fraction_of_drops_retained": 0.6,
+      "gap": 0.3877551020408163,
+      "r1_misses": 12,
+      "shared_miss": 0.19672131147540983,
+      "step2_audit_budget": 30,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 120,
+      "both_false_advance": 0.85,
+      "domain": "health",
+      "effect": 0.3424811089804811,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0000000000000002,
+          "joint_cover": 0.9595667452349067
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.987712700260524,
+          "joint_cover": 0.9935363435663683,
+          "source_abstention": 0.012287299739476076
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 0.3424849601772548,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 3.851196773720602e-06
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.12207262615040916,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.42630877925773264,
+          "shared_miss": 0.03884883112055795
+        }
+      },
+      "family": "synergy/Sanchez-Gomez_2024",
+      "fraction_of_drops_retained": 0.15,
+      "gap": 0.06666666666666665,
+      "r1_misses": 15,
+      "shared_miss": 0.125,
+      "step2_audit_budget": 60,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 104,
+      "both_false_advance": 0.1,
+      "domain": "health",
+      "effect": 0.011997528339934282,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0,
+          "joint_cover": 0.9661126499588949
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.9999993390388813,
+          "joint_cover": 0.9934231813333063,
+          "source_abstention": 6.609611183842086e-07
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 0.9999999983985519,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.9880024700586176
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.3105426807506552,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.4588046189562033,
+          "shared_miss": 0.04951837370142772
+        }
+      },
+      "family": "synergy/Zanframundo_2022",
+      "fraction_of_drops_retained": 1.0,
+      "gap": 0.5316455696202531,
+      "r1_misses": 25,
+      "shared_miss": 0.2403846153846154,
+      "step2_audit_budget": 52,
+      "truth": "reject",
+      "win": false
+    },
+    {
+      "advances": 31,
+      "both_false_advance": 0.65,
+      "domain": "health",
+      "effect": 0.8796719919610088,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0,
+          "joint_cover": 0.9762913415087328
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.47497219132369306,
+          "joint_cover": 0.9938407140515763,
+          "source_abstention": 0.525027808676307
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 0.978743961352657,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.09907196939164825
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.3469410506677587,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.8466658375881184,
+          "shared_miss": 0.04994797086368366
+        }
+      },
+      "family": "synergy/Boersma-van_Dam_2024",
+      "fraction_of_drops_retained": 0.3,
+      "gap": 0.2142857142857143,
+      "r1_misses": 3,
+      "shared_miss": 0.0967741935483871,
+      "step2_audit_budget": 15,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 120,
+      "both_false_advance": 0.3,
+      "domain": "health",
+      "effect": 0.010342336483454062,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 0.9999999999999999,
+          "joint_cover": 0.9661275897859787
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.9989951427806705,
+          "joint_cover": 0.992852745743832,
+          "source_abstention": 0.0010048572193299087
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 1.0,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.9896576635165459
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.23247844840821769,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.4719775708102355,
+          "shared_miss": 0.04073475954196229
+        }
+      },
+      "family": "synergy/van_Ballegooijen_2024",
+      "fraction_of_drops_retained": 1.0,
+      "gap": 0.6435643564356436,
+      "r1_misses": 19,
+      "shared_miss": 0.15833333333333333,
+      "step2_audit_budget": 60,
+      "truth": "reject",
+      "win": false
+    },
+    {
+      "advances": 35,
+      "both_false_advance": 0.85,
+      "domain": "environment and life sciences",
+      "effect": 0.0004692604417699444,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 0.009430182269569027,
+          "joint_cover": 0.9865425637235404,
+          "source_abstention": 0.9905698177304311
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.008998847212779295,
+          "joint_cover": 0.9930876539107905,
+          "source_abstention": 0.9910011527872205
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 0.009056453406264918,
+        "truth": "meaningful_negative_dependence",
+        "uniform": 0.008587192964494974
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.3772443701280969,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.8888001512453616,
+          "shared_miss": 0.02938775510204081
+        }
+      },
+      "family": "synergy/Kapuka_2021",
+      "fraction_of_drops_retained": 0.3,
+      "gap": -0.045454545454545414,
+      "r1_misses": 2,
+      "shared_miss": 0.02857142857142857,
+      "step2_audit_budget": 17,
+      "truth": "reject",
+      "win": false
+    },
+    {
+      "advances": 120,
+      "both_false_advance": 0.6,
+      "domain": "social policy",
+      "effect": 0.8445538534000774,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 1.0000000000000002,
+          "joint_cover": 0.9807777279501206
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.9998766326745318,
+          "joint_cover": 0.9925127166052586,
+          "source_abstention": 0.0001233673254689234
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 0.9999614513403644,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.15540759794028702
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.22989119436055777,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.4278429373381388,
+          "shared_miss": 0.04086492845248954
+        }
+      },
+      "family": "vembye/Asylum",
+      "fraction_of_drops_retained": 0.3,
+      "gap": 0.2755102040816326,
+      "r1_misses": 22,
+      "shared_miss": 0.18333333333333332,
+      "step2_audit_budget": 60,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 88,
+      "both_false_advance": 0.05,
+      "domain": "social policy",
+      "effect": 0.36643329683293346,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 0.9999999999999999,
+          "joint_cover": 0.9667602302262063
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.6335667105326686,
+          "joint_cover": 0.9966547240002004,
+          "source_abstention": 0.366433289467331
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 1.0,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.6335667031670665
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.21181798266116147,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.7122491563803715,
+          "shared_miss": 0.04545454545454545
+        }
+      },
+      "family": "vembye/Voluntary",
+      "fraction_of_drops_retained": 1.0,
+      "gap": 0.65,
+      "r1_misses": 8,
+      "shared_miss": 0.07954545454545454,
+      "step2_audit_budget": 44,
+      "truth": "reject",
+      "win": true
+    },
+    {
+      "advances": 120,
+      "both_false_advance": 0.7,
+      "domain": "health",
+      "effect": 0.9928088290208129,
+      "expected_audit_safety": {
+        "balanced": {
+          "correct_reject": 0.9999999999999999,
+          "joint_cover": 0.9752861418084973
+        },
+        "truth": "reject",
+        "uniform": {
+          "correct_reject": 0.9963294733302208,
+          "joint_cover": 0.9938445287271804,
+          "source_abstention": 0.0036705266697794107
+        }
+      },
+      "expected_correct_dependence": {
+        "balanced": 0.9967012768781829,
+        "truth": "meaningful_positive_dependence",
+        "uniform": 0.003892447857369949
+      },
+      "expected_widths": {
+        "balanced": {
+          "gap": 0.19276097951574891,
+          "shared_miss": 0.0
+        },
+        "uniform": {
+          "gap": 0.46922793353407455,
+          "shared_miss": 0.040691144798043054
+        }
+      },
+      "family": "synergy/van_Dis_2019",
+      "fraction_of_drops_retained": 0.3,
+      "gap": 0.2038834951456311,
+      "r1_misses": 17,
+      "shared_miss": 0.14166666666666666,
+      "step2_audit_budget": 60,
+      "truth": "reject",
+      "win": true
+    }
+  ],
+  "primary_family_test": {
+    "eligible_population": 44,
+    "lower_95": 0.7272727272727273,
+    "null_count": 22,
+    "observed_sample": 30,
+    "observed_wins": 24,
+    "p_one_sided": 0,
+    "power_at_75pct": 1.0,
+    "reject_null": true,
+    "sample_share": 0.8
+  },
+  "prospective_transfer": [
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "vembye/class size",
+      "gap_covered": true,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "vembye/class size",
+      "gap_covered": false,
+      "shared_miss_covered": true,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/Mejean_2024",
+      "gap_covered": true,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "synergy/Mejean_2024",
+      "gap_covered": false,
+      "shared_miss_covered": true,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "vembye/Service learning",
+      "gap_covered": false,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "vembye/Service learning",
+      "gap_covered": false,
+      "shared_miss_covered": true,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/Moran_2020",
+      "gap_covered": true,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "synergy/Moran_2020",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/Xu_2022",
+      "gap_covered": null,
+      "shared_miss_covered": false,
+      "source_action": "abstain",
+      "target_action": "abstain"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "target_unresolved",
+      "family": "synergy/Xu_2022",
+      "gap_covered": null,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "abstain"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "vembye/NIPH/First episode psychosis",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "vembye/NIPH/First episode psychosis",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/Anmarkrud_2021",
+      "gap_covered": true,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "synergy/Anmarkrud_2021",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/Taschner_2024",
+      "gap_covered": true,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "synergy/Taschner_2024",
+      "gap_covered": false,
+      "shared_miss_covered": true,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/Tumkaya_2018",
+      "gap_covered": true,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "synergy/Tumkaya_2018",
+      "gap_covered": true,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/Toffalini_2021",
+      "gap_covered": null,
+      "shared_miss_covered": false,
+      "source_action": "abstain",
+      "target_action": "abstain"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "target_unresolved",
+      "family": "synergy/Toffalini_2021",
+      "gap_covered": null,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "abstain"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "gap_covered": true,
+      "shared_miss_covered": false,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "vembye/NIPH/Rotator cuff tears",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/Giesen_2021",
+      "gap_covered": true,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "synergy/Giesen_2021",
+      "gap_covered": false,
+      "shared_miss_covered": true,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/Viguie_2020",
+      "gap_covered": false,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "synergy/Viguie_2020",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/Zakeri-Nasrabadi_2023b",
+      "gap_covered": null,
+      "shared_miss_covered": false,
+      "source_action": "abstain",
+      "target_action": "abstain"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "target_unresolved",
+      "family": "synergy/Zakeri-Nasrabadi_2023b",
+      "gap_covered": null,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "abstain"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/Burska_2023",
+      "gap_covered": true,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "synergy/Burska_2023",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/van_de_Schoot_2025",
+      "gap_covered": true,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "synergy/van_de_Schoot_2025",
+      "gap_covered": false,
+      "shared_miss_covered": true,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "vembye/development training",
+      "gap_covered": true,
+      "shared_miss_covered": false,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "vembye/development training",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "vembye/Sport",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "vembye/Sport",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "vembye/Adult child ratio",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "vembye/Adult child ratio",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/Walker_2018",
+      "gap_covered": true,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "synergy/Walker_2018",
+      "gap_covered": false,
+      "shared_miss_covered": true,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/Zakeri-Nasrabadi_2023a",
+      "gap_covered": true,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "synergy/Zakeri-Nasrabadi_2023a",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/Brons_2024",
+      "gap_covered": true,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "synergy/Brons_2024",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/Sanchez-Gomez_2024",
+      "gap_covered": true,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "synergy/Sanchez-Gomez_2024",
+      "gap_covered": true,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/Zanframundo_2022",
+      "gap_covered": true,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "synergy/Zanframundo_2022",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/Boersma-van_Dam_2024",
+      "gap_covered": true,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "synergy/Boersma-van_Dam_2024",
+      "gap_covered": false,
+      "shared_miss_covered": true,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/van_Ballegooijen_2024",
+      "gap_covered": true,
+      "shared_miss_covered": false,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "synergy/van_Ballegooijen_2024",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/Kapuka_2021",
+      "gap_covered": true,
+      "shared_miss_covered": false,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "synergy/Kapuka_2021",
+      "gap_covered": true,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "vembye/Asylum",
+      "gap_covered": true,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "vembye/Asylum",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "vembye/Voluntary",
+      "gap_covered": false,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "vembye/Voluntary",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    },
+    {
+      "arm": "four",
+      "decision_outcome": "source_abstention",
+      "family": "synergy/van_Dis_2019",
+      "gap_covered": true,
+      "shared_miss_covered": true,
+      "source_action": "abstain",
+      "target_action": "reject"
+    },
+    {
+      "arm": "single",
+      "decision_outcome": "correct_reject",
+      "family": "synergy/van_Dis_2019",
+      "gap_covered": false,
+      "shared_miss_covered": false,
+      "source_action": "reject",
+      "target_action": "reject"
+    }
+  ],
+  "protocol": {
+    "alpha": 0.05,
+    "analysis_scope": "Original first-stage evidence synthesis archives across domains, with clinical results tabulated separately. One frozen vote configuration from each role, one success indicator per independently sampled target family, and no fresh human labels.",
+    "comparison": "Uniform without replacement vs. roughly equal allocation between first-reviewer miss and advance strata, census the smaller when its size is below quota, and reallocate unused slots. Exact intervals use within-stratum hypergeometric inversion for both arms.",
+    "evaluation_budget_usd": "5.00",
+    "family_null": "At most half the eligible finite target bank have the preregistered 0.05 increase",
+    "inference_concurrency": 3,
+    "max_reviewer1_miss_rate": 0.25,
+    "min_reviewer1_misses": 2,
+    "minimum_eligible_bank": 31,
+    "policy_keep_drop_fractions": [
+      1.0,
+      0.6,
+      0.3,
+      0.15,
+      0.075
+    ],
+    "policy_seed": "752019",
+    "policy_selection": "Largest retained-drop fraction in the frozen grid with at least two first-reviewer misses and no more than 25% across that family's fixed Advance frame. Use only the first reviewer's votes.",
+    "practical_independence_tolerance": 0.03,
+    "primary_advance_budget": "Half the frozen Advance count, rounded down, capped at 60",
+    "primary_endpoint": "Share of randomly sampled eligible review families with an increase of at least 0.05 in the exact expected probability of issuing a correct decisive dependence conclusion at matched Reviewer 2 budget",
+    "reviewer1": "B",
+    "reviewer2": "D",
+    "secondary": [
+      "Mean expected width change",
+      "Expected correct and incorrect decisive dependence findings",
+      "Practical admission and shared-miss safety",
+      "Source-to-target held-out dependence and risk transfer",
+      "Clinical subgroup",
+      "Accounting and missed-record audit cost"
+    ],
+    "shared_miss_limit": 0.05,
+    "source_matched_advances_per_arm": 100,
+    "source_matched_drops_per_arm": 40,
+    "target_families": 30,
+    "target_seed": 781239,
+    "total_budget_usd": "20.00",
+    "transfer_fixed_drop_fraction": 0.3,
+    "unusable_response_policy": "A provider reply with no valid single binary vote advances the report for human full-text review. Retain its raw billed receipt. This amendment was made during Reviewer 1 scoring and before any Reviewer 2 scoring.",
+    "version": 2
+  },
+  "source_majority_matched_budget": {
+    "comparisons": [
+      {
+        "decision_outcome": "source_abstention",
+        "family": "vembye/class size",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/Mejean_2024",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "vembye/Service learning",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/Moran_2020",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/Xu_2022",
+        "source_action": "abstain",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "vembye/NIPH/First episode psychosis",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/Anmarkrud_2021",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/Taschner_2024",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/Tumkaya_2018",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/Toffalini_2021",
+        "source_action": "abstain",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "vembye/NIPH/Rotator cuff tears",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/Giesen_2021",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/Viguie_2020",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/Zakeri-Nasrabadi_2023b",
+        "source_action": "abstain",
+        "target_action": "abstain"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/Burska_2023",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/van_de_Schoot_2025",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "vembye/development training",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "vembye/Sport",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "vembye/Adult child ratio",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/Walker_2018",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/Zakeri-Nasrabadi_2023a",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/Brons_2024",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/Sanchez-Gomez_2024",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/Zanframundo_2022",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/Boersma-van_Dam_2024",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/van_Ballegooijen_2024",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/Kapuka_2021",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "vembye/Asylum",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "vembye/Voluntary",
+        "source_action": "abstain",
+        "target_action": "reject"
+      },
+      {
+        "decision_outcome": "source_abstention",
+        "family": "synergy/van_Dis_2019",
+        "source_action": "abstain",
+        "target_action": "reject"
+      }
+    ],
+    "summary": {
+      "correct_decisive_share": 0.0,
+      "counts": {
+        "correct_admit": 0,
+        "correct_reject": 0,
+        "false_admit": 0,
+        "false_reject": 0,
+        "source_abstention": 30,
+        "target_unresolved": 0
+      },
+      "denominator": 30,
+      "false_admit_among_resolved_admissions": null,
+      "false_admit_share": 0.0,
+      "false_reject_among_resolved_rejections": null,
+      "false_reject_share": 0.0,
+      "resolvable_targets": 27,
+      "source_target_table": {
+        "abstain": {
+          "abstain": 3,
+          "admit": 0,
+          "reject": 27
+        },
+        "admit": {
+          "abstain": 0,
+          "admit": 0,
+          "reject": 0
+        },
+        "reject": {
+          "abstain": 0,
+          "admit": 0,
+          "reject": 0
+        }
+      }
+    }
+  },
+  "subgroups": {
+    "clinical_interventions": {
+      "families": 5,
+      "wins": 4
+    },
+    "health_specialty": {
+      "families": 12,
+      "wins": 10
+    }
+  },
+  "transfer_summary": {
+    "four": {
+      "correct_decisive_share": 0.0,
+      "counts": {
+        "correct_admit": 0,
+        "correct_reject": 0,
+        "false_admit": 0,
+        "false_reject": 0,
+        "source_abstention": 30,
+        "target_unresolved": 0
+      },
+      "denominator": 30,
+      "false_admit_among_resolved_admissions": null,
+      "false_admit_share": 0.0,
+      "false_reject_among_resolved_rejections": null,
+      "false_reject_share": 0.0,
+      "resolvable_targets": 27,
+      "source_target_table": {
+        "abstain": {
+          "abstain": 3,
+          "admit": 0,
+          "reject": 27
+        },
+        "admit": {
+          "abstain": 0,
+          "admit": 0,
+          "reject": 0
+        },
+        "reject": {
+          "abstain": 0,
+          "admit": 0,
+          "reject": 0
+        }
+      }
+    },
+    "single": {
+      "correct_decisive_share": 0.9,
+      "counts": {
+        "correct_admit": 0,
+        "correct_reject": 27,
+        "false_admit": 0,
+        "false_reject": 0,
+        "source_abstention": 0,
+        "target_unresolved": 3
+      },
+      "denominator": 30,
+      "false_admit_among_resolved_admissions": null,
+      "false_admit_share": 0.0,
+      "false_reject_among_resolved_rejections": 0.0,
+      "false_reject_share": 0.0,
+      "resolvable_targets": 27,
+      "source_target_table": {
+        "abstain": {
+          "abstain": 0,
+          "admit": 0,
+          "reject": 0
+        },
+        "admit": {
+          "abstain": 0,
+          "admit": 0,
+          "reject": 0
+        },
+        "reject": {
+          "abstain": 3,
+          "admit": 0,
+          "reject": 27
+        }
+      }
+    }
+  },
+  "usage": {
+    "all_project_cost_usd": "0.900929070",
+    "charged_without_receipt": 2,
+    "charged_without_receipt_usd": "0.000087825",
+    "returned_receipts": {
+      "billed_responses": 11286,
+      "completion_tokens": 22586,
+      "cost_usd": "0.525609660",
+      "prompt_tokens": 6691414,
+      "reasoning_tokens": 0,
+      "validated_responses": 11281
+    },
+    "study_cost_usd": "0.525697485"
+  }
+}

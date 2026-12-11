@@ -1,0 +1,117 @@
+{
+  "development_results": {
+    "cardiac": {
+      "B/conservative": {
+        "advances": 25,
+        "correct_drops": 15,
+        "drops": 20,
+        "misses": 11
+      },
+      "B/original": {
+        "advances": 25,
+        "correct_drops": 19,
+        "drops": 20,
+        "misses": 19
+      },
+      "D/conservative": {
+        "advances": 25,
+        "correct_drops": 17,
+        "drops": 20,
+        "misses": 12
+      },
+      "D/original": {
+        "advances": 25,
+        "correct_drops": 20,
+        "drops": 20,
+        "misses": 17
+      }
+    },
+    "ivm": {
+      "B/conservative": {
+        "advances": 25,
+        "correct_drops": 8,
+        "drops": 20,
+        "misses": 3
+      },
+      "B/original": {
+        "advances": 25,
+        "correct_drops": 18,
+        "drops": 20,
+        "misses": 4
+      },
+      "D/conservative": {
+        "advances": 25,
+        "correct_drops": 19,
+        "drops": 20,
+        "misses": 3
+      },
+      "D/original": {
+        "advances": 25,
+        "correct_drops": 20,
+        "drops": 20,
+        "misses": 6
+      }
+    },
+    "lpvr": {
+      "B/conservative": {
+        "advances": 25,
+        "correct_drops": 4,
+        "drops": 20,
+        "misses": 0
+      },
+      "B/original": {
+        "advances": 25,
+        "correct_drops": 16,
+        "drops": 20,
+        "misses": 5
+      },
+      "D/conservative": {
+        "advances": 25,
+        "correct_drops": 19,
+        "drops": 20,
+        "misses": 7
+      },
+      "D/original": {
+        "advances": 25,
+        "correct_drops": 19,
+        "drops": 20,
+        "misses": 20
+      }
+    },
+    "ssri": {
+      "B/conservative": {
+        "advances": 25,
+        "correct_drops": 16,
+        "drops": 20,
+        "misses": 3
+      },
+      "B/original": {
+        "advances": 25,
+        "correct_drops": 20,
+        "drops": 20,
+        "misses": 5
+      },
+      "D/conservative": {
+        "advances": 25,
+        "correct_drops": 20,
+        "drops": 20,
+        "misses": 3
+      },
+      "D/original": {
+        "advances": 25,
+        "correct_drops": 20,
+        "drops": 20,
+        "misses": 4
+      }
+    }
+  },
+  "scope": "Development records previously used in Task 10 or 11.",
+  "usage": {
+    "billed_responses": 360,
+    "completion_tokens": 720,
+    "cost_usd": "0.022405895",
+    "prompt_tokens": 287388,
+    "reasoning_tokens": 0,
+    "validated_responses": 360
+  }
+}

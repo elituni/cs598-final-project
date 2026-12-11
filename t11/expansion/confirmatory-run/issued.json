@@ -1,0 +1,1734 @@
+{
+  "certificates": {
+    "four": {
+      "component_tail_alpha": 0.00078125,
+      "confidence": 0.95,
+      "independence_on_advances": {
+        "after_reviewer1_correct": {
+          "empty_group_possible": false,
+          "estimate": 0.5465116279069767,
+          "interval": [
+            0.32401560772344723,
+            0.7094971824504432
+          ]
+        },
+        "after_reviewer1_error": {
+          "empty_group_possible": false,
+          "estimate": 0.8571428571428571,
+          "interval": [
+            0.16294604445974062,
+            0.9712200372222347
+          ]
+        },
+        "estimate": 0.3106312292358804,
+        "interval": [
+          -0.5465511379907027,
+          0.6472044294987874
+        ],
+        "reason": "interval reaches a tolerance boundary",
+        "status": "inconclusive"
+      },
+      "metrics": {
+        "both_drop": {
+          "false_advance": {
+            "estimate": 0.725,
+            "interval": [
+              0.29375,
+              0.93125
+            ],
+            "limit": 0.3,
+            "population": 1,
+            "status": "inconclusive"
+          },
+          "false_exclusion": {
+            "estimate": 0.12,
+            "interval": [
+              0.041176470588235294,
+              0.3424533523086654
+            ],
+            "limit": 0.05,
+            "population": 1,
+            "status": "inconclusive"
+          }
+        },
+        "reviewer1": {
+          "false_advance": {
+            "estimate": 0.725,
+            "interval": [
+              0.26875,
+              0.93125
+            ],
+            "limit": null,
+            "population": 1,
+            "status": "descriptive"
+          },
+          "false_exclusion": {
+            "estimate": 0.14,
+            "interval": [
+              0.051324320050600884,
+              0.45512729285262493
+            ],
+            "limit": null,
+            "population": 1,
+            "status": "descriptive"
+          }
+        },
+        "reviewer2": {
+          "false_advance": {
+            "estimate": 0.05,
+            "interval": [
+              0.0125,
+              0.675
+            ],
+            "limit": 0.2,
+            "population": 1,
+            "status": "inconclusive"
+          },
+          "false_exclusion": {
+            "estimate": 0.59,
+            "interval": [
+              0.3215211891208096,
+              0.7253241619228337
+            ],
+            "limit": 0.1,
+            "population": 1,
+            "status": "fail"
+          }
+        }
+      },
+      "pair": {
+        "reviewer1": "B",
+        "reviewer2": "D"
+      },
+      "per_review": {
+        "synergy/Chakraborty_2023": {
+          "both_drop_paired_risk_differences": {
+            "reviewer1": {
+              "false_advance_change": {
+                "estimate": 0.0,
+                "interval": [
+                  0.0,
+                  0.375
+                ],
+                "population": 40
+              },
+              "false_exclusion_change": {
+                "estimate": -0.04,
+                "interval": [
+                  -0.12903225806451613,
+                  -0.03225806451612903
+                ]
+              }
+            },
+            "reviewer2": {
+              "false_advance_change": {
+                "estimate": 0.6,
+                "interval": [
+                  0.225,
+                  0.875
+                ],
+                "population": 40
+              },
+              "false_exclusion_change": {
+                "estimate": -0.08,
+                "interval": [
+                  -0.1935483870967742,
+                  -0.06451612903225806
+                ]
+              }
+            }
+          },
+          "component_tail_alpha": 0.003125,
+          "confidence": 0.95,
+          "dependence_on_drops": {
+            "after_reviewer1_correct": {
+              "empty_group_possible": false,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.8823529411764706
+              ]
+            },
+            "after_reviewer1_error": {
+              "empty_group_possible": false,
+              "estimate": 0.25,
+              "interval": [
+                0.05405405405405406,
+                0.7272727272727273
+              ]
+            },
+            "estimate": 0.25,
+            "interval": [
+              -0.8282988871224165,
+              0.7272727272727273
+            ],
+            "reason": "no prespecified tolerance",
+            "status": "inconclusive"
+          },
+          "design": "paired_srs",
+          "independence_on_advances": {
+            "after_reviewer1_correct": {
+              "empty_group_possible": false,
+              "estimate": 0.08333333333333333,
+              "interval": [
+                0.06666666666666667,
+                0.2
+              ]
+            },
+            "after_reviewer1_error": {
+              "empty_group_possible": false,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.75
+              ]
+            },
+            "estimate": -0.08333333333333333,
+            "interval": [
+              -0.2,
+              0.6833333333333333
+            ],
+            "reason": "interval reaches a tolerance boundary",
+            "status": "inconclusive"
+          },
+          "independence_tolerance": 0.03,
+          "joint_false_exclusion_on_advances": {
+            "excess_at_observed_marginals": -0.0032,
+            "expected_at_independence": 0.0032,
+            "observed_rate_estimate": 0.0
+          },
+          "metrics": {
+            "both_drop": {
+              "archive_fraction_excluded": 0.11267605633802817,
+              "false_advance": {
+                "estimate": 0.8,
+                "interval": [
+                  0.4,
+                  0.95
+                ],
+                "limit": 0.3,
+                "population": 40,
+                "status": "fail"
+              },
+              "false_exclusion": {
+                "estimate": 0.0,
+                "interval": [
+                  0.0,
+                  0.0967741935483871
+                ],
+                "limit": 0.05,
+                "population": 31,
+                "status": "inconclusive"
+              }
+            },
+            "reviewer1": {
+              "archive_fraction_excluded": 0.13014084507042253,
+              "false_advance": {
+                "estimate": 0.8,
+                "interval": [
+                  0.275,
+                  0.95
+                ],
+                "limit": null,
+                "population": 40,
+                "status": "descriptive"
+              },
+              "false_exclusion": {
+                "estimate": 0.04,
+                "interval": [
+                  0.03225806451612903,
+                  0.16129032258064516
+                ],
+                "limit": null,
+                "population": 31,
+                "status": "descriptive"
+              }
+            },
+            "reviewer2": {
+              "archive_fraction_excluded": 0.4856338028169014,
+              "false_advance": {
+                "estimate": 0.2,
+                "interval": [
+                  0.05,
+                  0.725
+                ],
+                "limit": 0.2,
+                "population": 40,
+                "status": "inconclusive"
+              },
+              "false_exclusion": {
+                "estimate": 0.08,
+                "interval": [
+                  0.06451612903225806,
+                  0.1935483870967742
+                ],
+                "limit": 0.1,
+                "population": 31,
+                "status": "inconclusive"
+              }
+            }
+          },
+          "pair": {
+            "reviewer1": "B",
+            "reviewer2": "D"
+          },
+          "paired_counts": {
+            "Drop": {
+              "DD": {
+                "archive_count_interval": [
+                  2,
+                  24
+                ],
+                "archive_estimate": 8.0,
+                "observed": 2
+              },
+              "DK": {
+                "archive_count_interval": [
+                  0,
+                  15
+                ],
+                "archive_estimate": 0.0,
+                "observed": 0
+              },
+              "KD": {
+                "archive_count_interval": [
+                  9,
+                  35
+                ],
+                "archive_estimate": 24.0,
+                "observed": 6
+              },
+              "KK": {
+                "archive_count_interval": [
+                  2,
+                  24
+                ],
+                "archive_estimate": 8.0,
+                "observed": 2
+              }
+            },
+            "Keep": {
+              "DD": {
+                "archive_count_interval": [
+                  0,
+                  3
+                ],
+                "archive_estimate": 0.0,
+                "observed": 0
+              },
+              "DK": {
+                "archive_count_interval": [
+                  1,
+                  4
+                ],
+                "archive_estimate": 1.24,
+                "observed": 1
+              },
+              "KD": {
+                "archive_count_interval": [
+                  2,
+                  6
+                ],
+                "archive_estimate": 2.48,
+                "observed": 2
+              },
+              "KK": {
+                "archive_count_interval": [
+                  24,
+                  28
+                ],
+                "archive_estimate": 27.28,
+                "observed": 22
+              }
+            }
+          },
+          "population": {
+            "Drop": 40,
+            "Keep": 31
+          },
+          "reference_endpoint": "archived title-and-abstract advancement to full text",
+          "rescue": {
+            "estimate": 1.0,
+            "interval": [
+              0.25,
+              1.0
+            ],
+            "observed": 1,
+            "observed_reviewer1_misses": 1
+          },
+          "schema_version": 1,
+          "scope": "fixed operating point",
+          "uncertainty_scope": "sampling of the named finite archive and frozen reviewer outputs"
+        },
+        "synergy/Fong_2021": {
+          "both_drop_paired_risk_differences": {
+            "reviewer1": {
+              "false_advance_change": {
+                "estimate": 0.0,
+                "interval": [
+                  0.0,
+                  0.375
+                ],
+                "population": 40
+              },
+              "false_exclusion_change": {
+                "estimate": -0.0,
+                "interval": [
+                  -0.13725490196078433,
+                  -0.0
+                ]
+              }
+            },
+            "reviewer2": {
+              "false_advance_change": {
+                "estimate": 0.8,
+                "interval": [
+                  0.4,
+                  0.95
+                ],
+                "population": 40
+              },
+              "false_exclusion_change": {
+                "estimate": -0.32,
+                "interval": [
+                  -0.5294117647058824,
+                  -0.17647058823529413
+                ]
+              }
+            }
+          },
+          "component_tail_alpha": 0.003125,
+          "confidence": 0.95,
+          "dependence_on_drops": {
+            "after_reviewer1_correct": {
+              "empty_group_possible": false,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.8823529411764706
+              ]
+            },
+            "after_reviewer1_error": {
+              "empty_group_possible": false,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.4838709677419355
+              ]
+            },
+            "estimate": 0.0,
+            "interval": [
+              -0.8823529411764706,
+              0.4838709677419355
+            ],
+            "reason": "no prespecified tolerance",
+            "status": "inconclusive"
+          },
+          "design": "paired_srs",
+          "independence_on_advances": {
+            "after_reviewer1_correct": {
+              "empty_group_possible": false,
+              "estimate": 0.4,
+              "interval": [
+                0.20930232558139536,
+                0.6428571428571429
+              ]
+            },
+            "after_reviewer1_error": {
+              "empty_group_possible": false,
+              "estimate": 1.0,
+              "interval": [
+                0.4166666666666667,
+                1.0
+              ]
+            },
+            "estimate": 0.6,
+            "interval": [
+              -0.22619047619047622,
+              0.7906976744186046
+            ],
+            "reason": "interval reaches a tolerance boundary",
+            "status": "inconclusive"
+          },
+          "independence_tolerance": 0.03,
+          "joint_false_exclusion_on_advances": {
+            "excess_at_observed_marginals": 0.09599999999999999,
+            "expected_at_independence": 0.104,
+            "observed_rate_estimate": 0.19999999999999998
+          },
+          "metrics": {
+            "both_drop": {
+              "archive_fraction_excluded": 0.19999999999999998,
+              "false_advance": {
+                "estimate": 0.8,
+                "interval": [
+                  0.4,
+                  0.95
+                ],
+                "limit": 0.3,
+                "population": 40,
+                "status": "fail"
+              },
+              "false_exclusion": {
+                "estimate": 0.19999999999999998,
+                "interval": [
+                  0.09803921568627451,
+                  0.39215686274509803
+                ],
+                "limit": 0.05,
+                "population": 51,
+                "status": "fail"
+              }
+            },
+            "reviewer1": {
+              "archive_fraction_excluded": 0.19999999999999998,
+              "false_advance": {
+                "estimate": 0.8,
+                "interval": [
+                  0.4,
+                  0.95
+                ],
+                "limit": null,
+                "population": 40,
+                "status": "descriptive"
+              },
+              "false_exclusion": {
+                "estimate": 0.19999999999999998,
+                "interval": [
+                  0.09803921568627451,
+                  0.5294117647058824
+                ],
+                "limit": null,
+                "population": 51,
+                "status": "descriptive"
+              }
+            },
+            "reviewer2": {
+              "archive_fraction_excluded": 0.7309890109890109,
+              "false_advance": {
+                "estimate": 0.0,
+                "interval": [
+                  0.0,
+                  0.55
+                ],
+                "limit": 0.2,
+                "population": 40,
+                "status": "inconclusive"
+              },
+              "false_exclusion": {
+                "estimate": 0.52,
+                "interval": [
+                  0.27450980392156865,
+                  0.7058823529411765
+                ],
+                "limit": 0.1,
+                "population": 51,
+                "status": "fail"
+              }
+            }
+          },
+          "pair": {
+            "reviewer1": "B",
+            "reviewer2": "D"
+          },
+          "paired_counts": {
+            "Drop": {
+              "DD": {
+                "archive_count_interval": [
+                  2,
+                  24
+                ],
+                "archive_estimate": 8.0,
+                "observed": 2
+              },
+              "DK": {
+                "archive_count_interval": [
+                  0,
+                  15
+                ],
+                "archive_estimate": 0.0,
+                "observed": 0
+              },
+              "KD": {
+                "archive_count_interval": [
+                  16,
+                  38
+                ],
+                "archive_estimate": 32.0,
+                "observed": 8
+              },
+              "KK": {
+                "archive_count_interval": [
+                  0,
+                  15
+                ],
+                "archive_estimate": 0.0,
+                "observed": 0
+              }
+            },
+            "Keep": {
+              "DD": {
+                "archive_count_interval": [
+                  5,
+                  20
+                ],
+                "archive_estimate": 10.2,
+                "observed": 5
+              },
+              "DK": {
+                "archive_count_interval": [
+                  0,
+                  7
+                ],
+                "archive_estimate": 0.0,
+                "observed": 0
+              },
+              "KD": {
+                "archive_count_interval": [
+                  9,
+                  27
+                ],
+                "archive_estimate": 16.32,
+                "observed": 8
+              },
+              "KK": {
+                "archive_count_interval": [
+                  15,
+                  34
+                ],
+                "archive_estimate": 24.48,
+                "observed": 12
+              }
+            }
+          },
+          "population": {
+            "Drop": 40,
+            "Keep": 51
+          },
+          "reference_endpoint": "archived title-and-abstract advancement to full text",
+          "rescue": {
+            "estimate": 0.0,
+            "interval": [
+              0.0,
+              0.5833333333333333
+            ],
+            "observed": 0,
+            "observed_reviewer1_misses": 5
+          },
+          "schema_version": 1,
+          "scope": "fixed operating point",
+          "uncertainty_scope": "sampling of the named finite archive and frozen reviewer outputs"
+        },
+        "synergy/van_Hoorn_2020": {
+          "both_drop_paired_risk_differences": {
+            "reviewer1": {
+              "false_advance_change": {
+                "estimate": 0.0,
+                "interval": [
+                  0.0,
+                  0.375
+                ],
+                "population": 40
+              },
+              "false_exclusion_change": {
+                "estimate": -0.04,
+                "interval": [
+                  -0.25,
+                  -0.008333333333333333
+                ]
+              }
+            },
+            "reviewer2": {
+              "false_advance_change": {
+                "estimate": 0.6,
+                "interval": [
+                  0.225,
+                  0.875
+                ],
+                "population": 40
+              },
+              "false_exclusion_change": {
+                "estimate": -0.8,
+                "interval": [
+                  -0.9416666666666667,
+                  -0.55
+                ]
+              }
+            }
+          },
+          "component_tail_alpha": 0.003125,
+          "confidence": 0.95,
+          "dependence_on_drops": {
+            "after_reviewer1_correct": {
+              "empty_group_possible": false,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.75
+              ]
+            },
+            "after_reviewer1_error": {
+              "empty_group_possible": false,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.625
+              ]
+            },
+            "estimate": 0.0,
+            "interval": [
+              -0.75,
+              0.625
+            ],
+            "reason": "no prespecified tolerance",
+            "status": "inconclusive"
+          },
+          "design": "paired_srs",
+          "independence_on_advances": {
+            "after_reviewer1_correct": {
+              "empty_group_possible": false,
+              "estimate": 0.9090909090909092,
+              "interval": [
+                0.6407766990291263,
+                0.9826086956521739
+              ]
+            },
+            "after_reviewer1_error": {
+              "empty_group_possible": false,
+              "estimate": 0.6666666666666667,
+              "interval": [
+                0.0625,
+                0.9736842105263158
+              ]
+            },
+            "estimate": -0.24242424242424243,
+            "interval": [
+              -0.9201086956521739,
+              0.33290751149718956
+            ],
+            "reason": "interval reaches a tolerance boundary",
+            "status": "inconclusive"
+          },
+          "independence_tolerance": 0.03,
+          "joint_false_exclusion_on_advances": {
+            "excess_at_observed_marginals": -0.025599999999999984,
+            "expected_at_independence": 0.10559999999999999,
+            "observed_rate_estimate": 0.08
+          },
+          "metrics": {
+            "both_drop": {
+              "archive_fraction_excluded": 0.16,
+              "false_advance": {
+                "estimate": 0.6,
+                "interval": [
+                  0.225,
+                  0.875
+                ],
+                "limit": 0.3,
+                "population": 40,
+                "status": "inconclusive"
+              },
+              "false_exclusion": {
+                "estimate": 0.08,
+                "interval": [
+                  0.016666666666666666,
+                  0.30833333333333335
+                ],
+                "limit": 0.05,
+                "population": 120,
+                "status": "inconclusive"
+              }
+            },
+            "reviewer1": {
+              "archive_fraction_excluded": 0.19,
+              "false_advance": {
+                "estimate": 0.6,
+                "interval": [
+                  0.225,
+                  0.875
+                ],
+                "limit": null,
+                "population": 40,
+                "status": "descriptive"
+              },
+              "false_exclusion": {
+                "estimate": 0.11999999999999998,
+                "interval": [
+                  0.025,
+                  0.43333333333333335
+                ],
+                "limit": null,
+                "population": 120,
+                "status": "descriptive"
+              }
+            },
+            "reviewer2": {
+              "archive_fraction_excluded": 0.9099999999999999,
+              "false_advance": {
+                "estimate": 0.0,
+                "interval": [
+                  0.0,
+                  0.65
+                ],
+                "limit": 0.2,
+                "population": 40,
+                "status": "inconclusive"
+              },
+              "false_exclusion": {
+                "estimate": 0.88,
+                "interval": [
+                  0.5666666666666667,
+                  0.975
+                ],
+                "limit": 0.1,
+                "population": 120,
+                "status": "fail"
+              }
+            }
+          },
+          "pair": {
+            "reviewer1": "B",
+            "reviewer2": "D"
+          },
+          "paired_counts": {
+            "Drop": {
+              "DD": {
+                "archive_count_interval": [
+                  5,
+                  31
+                ],
+                "archive_estimate": 16.0,
+                "observed": 4
+              },
+              "DK": {
+                "archive_count_interval": [
+                  0,
+                  15
+                ],
+                "archive_estimate": 0.0,
+                "observed": 0
+              },
+              "KD": {
+                "archive_count_interval": [
+                  9,
+                  35
+                ],
+                "archive_estimate": 24.0,
+                "observed": 6
+              },
+              "KK": {
+                "archive_count_interval": [
+                  0,
+                  15
+                ],
+                "archive_estimate": 0.0,
+                "observed": 0
+              }
+            },
+            "Keep": {
+              "DD": {
+                "archive_count_interval": [
+                  2,
+                  37
+                ],
+                "archive_estimate": 9.6,
+                "observed": 2
+              },
+              "DK": {
+                "archive_count_interval": [
+                  1,
+                  30
+                ],
+                "archive_estimate": 4.8,
+                "observed": 1
+              },
+              "KD": {
+                "archive_count_interval": [
+                  66,
+                  113
+                ],
+                "archive_estimate": 96.0,
+                "observed": 20
+              },
+              "KK": {
+                "archive_count_interval": [
+                  2,
+                  37
+                ],
+                "archive_estimate": 9.6,
+                "observed": 2
+              }
+            }
+          },
+          "population": {
+            "Drop": 40,
+            "Keep": 120
+          },
+          "reference_endpoint": "archived title-and-abstract advancement to full text",
+          "rescue": {
+            "estimate": 0.33333333333333326,
+            "interval": [
+              0.02631578947368418,
+              0.9375
+            ],
+            "observed": 1,
+            "observed_reviewer1_misses": 3
+          },
+          "schema_version": 1,
+          "scope": "fixed operating point",
+          "uncertainty_scope": "sampling of the named finite archive and frozen reviewer outputs"
+        },
+        "vembye/TF": {
+          "both_drop_paired_risk_differences": {
+            "reviewer1": {
+              "false_advance_change": {
+                "estimate": 0.0,
+                "interval": [
+                  0.0,
+                  0.375
+                ],
+                "population": 40
+              },
+              "false_exclusion_change": {
+                "estimate": -0.0,
+                "interval": [
+                  -0.18333333333333332,
+                  -0.0
+                ]
+              }
+            },
+            "reviewer2": {
+              "false_advance_change": {
+                "estimate": 0.7,
+                "interval": [
+                  0.3,
+                  0.925
+                ],
+                "population": 40
+              },
+              "false_exclusion_change": {
+                "estimate": -0.6799999999999999,
+                "interval": [
+                  -0.8666666666666667,
+                  -0.425
+                ]
+              }
+            }
+          },
+          "component_tail_alpha": 0.003125,
+          "confidence": 0.95,
+          "dependence_on_drops": {
+            "after_reviewer1_correct": {
+              "empty_group_possible": false,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.8333333333333334
+              ]
+            },
+            "after_reviewer1_error": {
+              "empty_group_possible": false,
+              "estimate": 0.0,
+              "interval": [
+                0.0,
+                0.5555555555555556
+              ]
+            },
+            "estimate": 0.0,
+            "interval": [
+              -0.8333333333333334,
+              0.5555555555555556
+            ],
+            "reason": "no prespecified tolerance",
+            "status": "inconclusive"
+          },
+          "design": "paired_srs",
+          "independence_on_advances": {
+            "after_reviewer1_correct": {
+              "empty_group_possible": false,
+              "estimate": 0.85,
+              "interval": [
+                0.5425531914893617,
+                0.9719626168224299
+              ]
+            },
+            "after_reviewer1_error": {
+              "empty_group_possible": false,
+              "estimate": 1.0,
+              "interval": [
+                0.2413793103448276,
+                1.0
+              ]
+            },
+            "estimate": 0.15000000000000002,
+            "interval": [
+              -0.7305833064776023,
+              0.45744680851063835
+            ],
+            "reason": "interval reaches a tolerance boundary",
+            "status": "inconclusive"
+          },
+          "independence_tolerance": 0.03,
+          "joint_false_exclusion_on_advances": {
+            "excess_at_observed_marginals": 0.023999999999999994,
+            "expected_at_independence": 0.17600000000000002,
+            "observed_rate_estimate": 0.2
+          },
+          "metrics": {
+            "both_drop": {
+              "archive_fraction_excluded": 0.225,
+              "false_advance": {
+                "estimate": 0.7,
+                "interval": [
+                  0.3,
+                  0.925
+                ],
+                "limit": 0.3,
+                "population": 40,
+                "status": "inconclusive"
+              },
+              "false_exclusion": {
+                "estimate": 0.2,
+                "interval": [
+                  0.058333333333333334,
+                  0.45
+                ],
+                "limit": 0.05,
+                "population": 120,
+                "status": "fail"
+              }
+            },
+            "reviewer1": {
+              "archive_fraction_excluded": 0.225,
+              "false_advance": {
+                "estimate": 0.7,
+                "interval": [
+                  0.3,
+                  0.925
+                ],
+                "limit": null,
+                "population": 40,
+                "status": "descriptive"
+              },
+              "false_exclusion": {
+                "estimate": 0.2,
+                "interval": [
+                  0.058333333333333334,
+                  0.55
+                ],
+                "limit": null,
+                "population": 120,
+                "status": "descriptive"
+              }
+            },
+            "reviewer2": {
+              "archive_fraction_excluded": 0.9099999999999999,
+              "false_advance": {
+                "estimate": 0.0,
+                "interval": [
+                  0.0,
+                  0.625
+                ],
+                "limit": 0.2,
+                "population": 40,
+                "status": "inconclusive"
+              },
+              "false_exclusion": {
+                "estimate": 0.88,
+                "interval": [
+                  0.48333333333333334,
+                  0.975
+                ],
+                "limit": 0.1,
+                "population": 120,
+                "status": "fail"
+              }
+            }
+          },
+          "pair": {
+            "reviewer1": "B",
+            "reviewer2": "D"
+          },
+          "paired_counts": {
+            "Drop": {
+              "DD": {
+                "archive_count_interval": [
+                  3,
+                  28
+                ],
+                "archive_estimate": 12.0,
+                "observed": 3
+              },
+              "DK": {
+                "archive_count_interval": [
+                  0,
+                  15
+                ],
+                "archive_estimate": 0.0,
+                "observed": 0
+              },
+              "KD": {
+                "archive_count_interval": [
+                  12,
+                  37
+                ],
+                "archive_estimate": 28.0,
+                "observed": 7
+              },
+              "KK": {
+                "archive_count_interval": [
+                  0,
+                  15
+                ],
+                "archive_estimate": 0.0,
+                "observed": 0
+              }
+            },
+            "Keep": {
+              "DD": {
+                "archive_count_interval": [
+                  7,
+                  54
+                ],
+                "archive_estimate": 24.0,
+                "observed": 5
+              },
+              "DK": {
+                "archive_count_interval": [
+                  0,
+                  22
+                ],
+                "archive_estimate": 0.0,
+                "observed": 0
+              },
+              "KD": {
+                "archive_count_interval": [
+                  51,
+                  104
+                ],
+                "archive_estimate": 81.6,
+                "observed": 17
+              },
+              "KK": {
+                "archive_count_interval": [
+                  3,
+                  43
+                ],
+                "archive_estimate": 14.4,
+                "observed": 3
+              }
+            }
+          },
+          "population": {
+            "Drop": 40,
+            "Keep": 120
+          },
+          "reference_endpoint": "archived title-and-abstract advancement to full text",
+          "rescue": {
+            "estimate": 0.0,
+            "interval": [
+              0.0,
+              0.7586206896551724
+            ],
+            "observed": 0,
+            "observed_reviewer1_misses": 5
+          },
+          "schema_version": 1,
+          "scope": "fixed operating point",
+          "uncertainty_scope": "sampling of the named finite archive and frozen reviewer outputs"
+        }
+      },
+      "rescue_estimate": 0.14285714285714285,
+      "rescue_interval": [
+        0.02877996277776532,
+        0.8370539555402594
+      ],
+      "scope": "fixed operating point",
+      "stratum_observed": {
+        "synergy/Chakraborty_2023": {
+          "Drop": {
+            "DD": 2,
+            "KD": 6,
+            "KK": 2
+          },
+          "Keep": {
+            "DK": 1,
+            "KD": 2,
+            "KK": 22
+          }
+        },
+        "synergy/Fong_2021": {
+          "Drop": {
+            "DD": 2,
+            "KD": 8
+          },
+          "Keep": {
+            "DD": 5,
+            "KD": 8,
+            "KK": 12
+          }
+        },
+        "synergy/van_Hoorn_2020": {
+          "Drop": {
+            "DD": 4,
+            "KD": 6
+          },
+          "Keep": {
+            "DD": 2,
+            "DK": 1,
+            "KD": 20,
+            "KK": 2
+          }
+        },
+        "vembye/TF": {
+          "Drop": {
+            "DD": 3,
+            "KD": 7
+          },
+          "Keep": {
+            "DD": 5,
+            "KD": 17,
+            "KK": 3
+          }
+        }
+      },
+      "stratum_populations": {
+        "synergy/Chakraborty_2023": {
+          "Drop": 40,
+          "Keep": 31
+        },
+        "synergy/Fong_2021": {
+          "Drop": 40,
+          "Keep": 51
+        },
+        "synergy/van_Hoorn_2020": {
+          "Drop": 40,
+          "Keep": 120
+        },
+        "vembye/TF": {
+          "Drop": 40,
+          "Keep": 120
+        }
+      },
+      "stratum_proportion_regions": {
+        "Drop": {
+          "synergy/Chakraborty_2023": {
+            "DD": [
+              0.2,
+              0.05,
+              0.65
+            ],
+            "DK": [
+              0.0,
+              0.0,
+              0.425
+            ],
+            "KD": [
+              0.6,
+              0.2,
+              0.9
+            ],
+            "KK": [
+              0.2,
+              0.05,
+              0.65
+            ]
+          },
+          "synergy/Fong_2021": {
+            "DD": [
+              0.2,
+              0.05,
+              0.65
+            ],
+            "DK": [
+              0.0,
+              0.0,
+              0.425
+            ],
+            "KD": [
+              0.8,
+              0.35,
+              0.95
+            ],
+            "KK": [
+              0.0,
+              0.0,
+              0.425
+            ]
+          },
+          "synergy/van_Hoorn_2020": {
+            "DD": [
+              0.4,
+              0.1,
+              0.8
+            ],
+            "DK": [
+              0.0,
+              0.0,
+              0.425
+            ],
+            "KD": [
+              0.6,
+              0.2,
+              0.9
+            ],
+            "KK": [
+              0.0,
+              0.0,
+              0.425
+            ]
+          },
+          "vembye/TF": {
+            "DD": [
+              0.3,
+              0.075,
+              0.725
+            ],
+            "DK": [
+              0.0,
+              0.0,
+              0.425
+            ],
+            "KD": [
+              0.7,
+              0.275,
+              0.925
+            ],
+            "KK": [
+              0.0,
+              0.0,
+              0.425
+            ]
+          }
+        },
+        "Keep": {
+          "synergy/Chakraborty_2023": {
+            "DD": [
+              0.0,
+              0.0,
+              0.0967741935483871
+            ],
+            "DK": [
+              0.04,
+              0.03225806451612903,
+              0.16129032258064516
+            ],
+            "KD": [
+              0.08,
+              0.06451612903225806,
+              0.1935483870967742
+            ],
+            "KK": [
+              0.88,
+              0.7419354838709677,
+              0.9032258064516129
+            ]
+          },
+          "synergy/Fong_2021": {
+            "DD": [
+              0.2,
+              0.09803921568627451,
+              0.43137254901960786
+            ],
+            "DK": [
+              0.0,
+              0.0,
+              0.17647058823529413
+            ],
+            "KD": [
+              0.32,
+              0.1568627450980392,
+              0.5490196078431373
+            ],
+            "KK": [
+              0.48,
+              0.27450980392156865,
+              0.6862745098039216
+            ]
+          },
+          "synergy/van_Hoorn_2020": {
+            "DD": [
+              0.08,
+              0.016666666666666666,
+              0.35
+            ],
+            "DK": [
+              0.04,
+              0.008333333333333333,
+              0.2916666666666667
+            ],
+            "KD": [
+              0.8,
+              0.5083333333333333,
+              0.95
+            ],
+            "KK": [
+              0.08,
+              0.016666666666666666,
+              0.35
+            ]
+          },
+          "vembye/TF": {
+            "DD": [
+              0.2,
+              0.05,
+              0.49166666666666664
+            ],
+            "DK": [
+              0.0,
+              0.0,
+              0.21666666666666667
+            ],
+            "KD": [
+              0.68,
+              0.39166666666666666,
+              0.8916666666666667
+            ],
+            "KK": [
+              0.12,
+              0.025,
+              0.4
+            ]
+          }
+        }
+      },
+      "stratum_sample_sizes": {
+        "synergy/Chakraborty_2023": {
+          "Drop": 10,
+          "Keep": 25
+        },
+        "synergy/Fong_2021": {
+          "Drop": 10,
+          "Keep": 25
+        },
+        "synergy/van_Hoorn_2020": {
+          "Drop": 10,
+          "Keep": 25
+        },
+        "vembye/TF": {
+          "Drop": 10,
+          "Keep": 25
+        }
+      },
+      "weighted_proportion_regions": {
+        "Drop": {
+          "DD": [
+            0.275,
+            0.06875,
+            0.70625
+          ],
+          "DK": [
+            0.0,
+            0.0,
+            0.425
+          ],
+          "KD": [
+            0.675,
+            0.25625,
+            0.91875
+          ],
+          "KK": [
+            0.05,
+            0.0125,
+            0.48125
+          ]
+        },
+        "Keep": {
+          "DD": [
+            0.12,
+            0.041176470588235294,
+            0.3424533523086654
+          ],
+          "DK": [
+            0.02,
+            0.01014784946236559,
+            0.21152356103731815
+          ],
+          "KD": [
+            0.47,
+            0.2803447185325743,
+            0.6460586654016446
+          ],
+          "KK": [
+            0.39,
+            0.26452798861480076,
+            0.5848750790638836
+          ]
+        }
+      },
+      "weights": "equal among reviews with that class"
+    },
+    "single": {
+      "both_drop_paired_risk_differences": {
+        "reviewer1": {
+          "false_advance_change": {
+            "estimate": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "population": 40
+          },
+          "false_exclusion_change": {
+            "estimate": -0.0,
+            "interval": [
+              -0.016666666666666666,
+              -0.0
+            ]
+          }
+        },
+        "reviewer2": {
+          "false_advance_change": {
+            "estimate": 0.7,
+            "interval": [
+              0.7,
+              0.7
+            ],
+            "population": 40
+          },
+          "false_exclusion_change": {
+            "estimate": -0.85,
+            "interval": [
+              -0.875,
+              -0.8083333333333333
+            ]
+          }
+        }
+      },
+      "component_tail_alpha": 0.00625,
+      "confidence": 0.95,
+      "dependence_on_drops": {
+        "after_reviewer1_correct": {
+          "empty_group_possible": false,
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "after_reviewer1_error": {
+          "empty_group_possible": false,
+          "estimate": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "estimate": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ],
+        "reason": "no prespecified tolerance",
+        "status": "inconclusive"
+      },
+      "design": "paired_srs",
+      "independence_on_advances": {
+        "after_reviewer1_correct": {
+          "empty_group_possible": false,
+          "estimate": 0.913978494623656,
+          "interval": [
+            0.8738738738738738,
+            0.9292035398230089
+          ]
+        },
+        "after_reviewer1_error": {
+          "empty_group_possible": false,
+          "estimate": 1.0,
+          "interval": [
+            0.7777777777777778,
+            1.0
+          ]
+        },
+        "estimate": 0.08602150537634401,
+        "interval": [
+          -0.15142576204523106,
+          0.12612612612612617
+        ],
+        "reason": "interval reaches a tolerance boundary",
+        "status": "inconclusive"
+      },
+      "independence_tolerance": 0.03,
+      "joint_false_exclusion_on_advances": {
+        "excess_at_observed_marginals": 0.005599999999999994,
+        "expected_at_independence": 0.06440000000000001,
+        "observed_rate_estimate": 0.07
+      },
+      "metrics": {
+        "both_drop": {
+          "archive_fraction_excluded": 0.1275,
+          "false_advance": {
+            "estimate": 0.7,
+            "interval": [
+              0.7,
+              0.7
+            ],
+            "limit": 0.3,
+            "population": 40,
+            "status": "fail"
+          },
+          "false_exclusion": {
+            "estimate": 0.07,
+            "interval": [
+              0.058333333333333334,
+              0.10833333333333334
+            ],
+            "limit": 0.05,
+            "population": 120,
+            "status": "fail"
+          }
+        },
+        "reviewer1": {
+          "archive_fraction_excluded": 0.1275,
+          "false_advance": {
+            "estimate": 0.7,
+            "interval": [
+              0.7,
+              0.7
+            ],
+            "limit": null,
+            "population": 40,
+            "status": "descriptive"
+          },
+          "false_exclusion": {
+            "estimate": 0.07,
+            "interval": [
+              0.058333333333333334,
+              0.125
+            ],
+            "limit": null,
+            "population": 120,
+            "status": "descriptive"
+          }
+        },
+        "reviewer2": {
+          "archive_fraction_excluded": 0.9400000000000001,
+          "false_advance": {
+            "estimate": 0.0,
+            "interval": [
+              0.0,
+              0.0
+            ],
+            "limit": 0.2,
+            "population": 40,
+            "status": "pass"
+          },
+          "false_exclusion": {
+            "estimate": 0.92,
+            "interval": [
+              0.8666666666666667,
+              0.9333333333333333
+            ],
+            "limit": 0.1,
+            "population": 120,
+            "status": "fail"
+          }
+        }
+      },
+      "pair": {
+        "reviewer1": "B",
+        "reviewer2": "D"
+      },
+      "paired_counts": {
+        "Drop": {
+          "DD": {
+            "archive_count_interval": [
+              12,
+              12
+            ],
+            "archive_estimate": 12,
+            "observed": 12
+          },
+          "DK": {
+            "archive_count_interval": [
+              0,
+              0
+            ],
+            "archive_estimate": 0,
+            "observed": 0
+          },
+          "KD": {
+            "archive_count_interval": [
+              28,
+              28
+            ],
+            "archive_estimate": 28,
+            "observed": 28
+          },
+          "KK": {
+            "archive_count_interval": [
+              0,
+              0
+            ],
+            "archive_estimate": 0,
+            "observed": 0
+          }
+        },
+        "Keep": {
+          "DD": {
+            "archive_count_interval": [
+              7,
+              13
+            ],
+            "archive_estimate": 8.4,
+            "observed": 7
+          },
+          "DK": {
+            "archive_count_interval": [
+              0,
+              2
+            ],
+            "archive_estimate": 0.0,
+            "observed": 0
+          },
+          "KD": {
+            "archive_count_interval": [
+              97,
+              105
+            ],
+            "archive_estimate": 102.0,
+            "observed": 85
+          },
+          "KK": {
+            "archive_count_interval": [
+              8,
+              14
+            ],
+            "archive_estimate": 9.6,
+            "observed": 8
+          }
+        }
+      },
+      "population": {
+        "Drop": 40,
+        "Keep": 120
+      },
+      "reference_endpoint": "archived title-and-abstract advancement to full text",
+      "rescue": {
+        "estimate": 0.0,
+        "interval": [
+          0.0,
+          0.2222222222222222
+        ],
+        "observed": 0,
+        "observed_reviewer1_misses": 7
+      },
+      "schema_version": 1,
+      "scope": "fixed operating point",
+      "uncertainty_scope": "sampling of the named finite archive and frozen reviewer outputs"
+    }
+  },
+  "frames_sha256": "cd337ab5e93be17eab66574ac52dfc19e9c38613209d0be37bd3d79aafe09d92",
+  "selection_sha256": "f7ae470e7dbe7ebc85bedc7c444c4aac573144f54d58c619874d0b376bb8ded9",
+  "source_majority": {
+    "action": "abstain",
+    "all_source_actions": {
+      "synergy/Chakraborty_2023": "abstain",
+      "synergy/Fong_2021": "reject",
+      "synergy/van_Hoorn_2020": "abstain",
+      "vembye/TF": "reject"
+    }
+  },
+  "source_samples_sha256": "640fc00052cc35899582fe7c923ce0516f47e02795165dbe9a342ec0d569f590",
+  "source_votes_sha256": "e9ce561de84670155a0d01628e30ae32bab33b261706ee4f3f9aa98e6a08fe81"
+}

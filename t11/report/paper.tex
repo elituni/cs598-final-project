@@ -1,0 +1,125 @@
+\documentclass[11pt]{article}
+\usepackage{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{balance}
+
+\title{When Does a Screening Certificate Transfer?\protect\\
+A Matched Comparison of Single- and Multi-Review Sources}
+\author{Brian Yun Wang \\ University of Illinois Urbana-Champaign}
+
+\input{results-data}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Predeployment screening certificates can estimate error and dependence between two blinded AI reviewers from archived human decisions. A bound for one archive leaves open whether the same decision is justified on a different review. We compare two source designs at a fixed record budget and score their admit, reject, and abstain decisions against whole held-out reviews. The revised method averages joint vote proportions across reviews within each human decision class, retaining finite-archive uncertainty from each sampled stratum. In four controlled scenarios the census certifier recovered the intended decisions. With 114 sampled source records, the multi-review design abstained in every controlled draw, including on an echoing pair. \hostedabstract{} A six-model historical replay on 12 held-out CLEF subsets shows the same tension between decisiveness and false admissions. We report the evidence needed to scale the comparison and distinguish source confidence from transfer to a new review.
+\end{abstract}
+
+\section{Introduction}
+Two independent screenings can protect a systematic review from losing evidence before full-text assessment. If both screeners drop a report, the review team may never assess its full text. Adding a second model provides little protection when it repeats the first model's errors. Agreement rates calculated mostly on irrelevant records give limited information about this failure.
+
+We study a predeployment certifier for a fixed ordered model pair. Given existing human title-and-abstract labels, it estimates individual errors, shared misses, and conditional association between reviewers. A practical deployment question is whether a certificate issued on past review data supports the same decision on a new protocol. Our primary comparison tests whether spreading a fixed source budget across archived reviews changes the proportion of correct decisive calls on a held-out review.
+
+An earlier experiment exposed two different failure modes. A local Qwen3.5-4B and GPT-6 Luna pairing had positive conditional dependence on the lopinavir--ritonavir and ivermectin archives. Luna repeated all four first-reviewer misses on the source and both first-reviewer misses on ivermectin. Qwen missed no expert Advances on Raynaud acupuncture and SSRIs, leaving the conditional comparison undefined. The difference between shared errors and insufficient evidence motivates preserving abstention as an explicit decision.
+
+We make three contributions. First, we implement a multi-review source estimator with uncertainty carried forward from review-by-label strata. Second, we test the certifier using known error patterns, new hosted votes, and an external archived replay. Third, we audit what public screening archives provide for confirmatory transfer. The evaluation concerns a certifier's decisions while the underlying screening configurations remain fixed.
+
+\input{related-work}
+
+\input{certificate}
+
+\subsection{Several source reviews}
+The multi-review source defines a finite mixture. For human label $y$ let $p_{ryc}$ denote the proportion of class $y$ in review $r$ with joint vote cell $c$. Set $p_{yc}=|R_y|^{-1}\sum_{r\in R_y}p_{ryc}$, where $R_y$ contains the source reviews with that reference class. Derive error rates and the conditional gap from these weighted cells. Averaging the conditional gaps directly would describe a different quantity. Because the mixture may change how often particular kinds of borderline report occur, we show results for each component review.
+
+For each sampled review-by-label stratum, construct the same hypergeometric cell bounds used for the single-review procedure. Allocate the error budget across all uncertain cells and their tails. Take the weighted sums of the cell bounds and project them to the rates and difference of conditional rates. The bound is conservative because extreme corners of the cell intervals need not be jointly attainable. Comparing a one-review census of Advances with several smaller within-review samples can improve topic coverage while reducing the ability to make a decisive call.
+
+\subsection{Decision and reference}
+An \emph{admit} decision requires a supported 5\% cap on the two models' shared false-exclusion rate and supported practical independence within $\pm$3 percentage points. A \emph{reject} decision requires support for a violation of either condition. The remaining decision is \emph{abstain}. A zero or possibly zero first-reviewer-miss group leaves independence unresolved. The Reviewer~2 and pair false-advance limits are recorded separately. These cutoffs define the research outcome and are fixed before scoring.
+
+We issue the single- and multi-review decisions before using target votes. On targets we apply the same decision rules to held-out votes and reference labels. The two admission checks depend only on expert Advances, so a target Advance census gives their exact risk and gap for those votes when the conditioning groups exist. We also report false advances with their sampled uncertainty. Matching decisive source and target actions counts as a correct decision. All planned comparisons enter the denominator, including abstentions and unresolved targets. Wrong admissions and rejections are retained separately.
+
+\section{Evaluation design}
+\subsection{Historical starting point}
+The original corpus uses public intervention-review exports with separate first-stage labels \citep{guo2024,sandner2024}. Four archives supplied 137 eligible Advances and 144 randomly sampled Drops. The first reviewer used Qwen3.5-4B at Q4\_K\_M with a native binary-vote interface, and the second used GPT-6 Luna in fresh packets. We label archived Qwen--Luna evidence separately from the hosted experiment. The current hosted panel uses a new blind inference run.
+
+In the earlier matched-workload replay, native Qwen and the agreement policy took the same decisions. They excluded an estimated 18.5\% of the source archive and about 8\% of each initial target. Confidence gating and quotation rules changed the screening policy, motivating our decision to fix it for the new experiment. The historical run logged 195,385 local Qwen prompt tokens and 679,438 Luna input tokens, with 21,774 Luna output tokens across recorded attempts. It spent no paid API credits and collected no new expert labels. Staff time was unmeasured.
+
+\subsection{Controlled archives}
+The held-out model panel may produce too few admissions or rejections to verify the decision rule. We therefore construct finite archives with exact known vote cells. In the independent low-error case, each model misses 10\% of expert Advances, the shared miss rate is 1\%, and the gap is zero. In a higher-error independent case each misses 30\%, yielding 9\% shared misses. In the echo case each misses 10\%, and their decisions coincide. The fourth case has zero first-reviewer misses. We compare complete censuses and 1,000 seeded matched-budget draws per case. Source populations have 1,000, 500, 1,000, and 2,000 records per class, with unequal sampling rates across strata. A separate shifted target pairs the low-error independent source with the echoing target while holding each model's marginal miss rate fixed.
+
+\subsection{Four-model pilot}
+The four OpenRouter models are (A) Qwen3.5-35B-A3B on Darkbloom, (B) Gemma 3 27B on DeepInfra, (C) Llama 3.3 70B on DeepInfra Turbo, and (D) Mistral Small 3.2 24B on DeepInfra. The fixed ordering generates six ordered pairs. Each model receives the review criteria, a title and abstract, and an opaque ID. Reference labels and peer votes stay local. Model replies contain one binary vote per report.
+
+Both source designs use 78 expert Advances and 36 Drops. The single-review design contains all 78 eligible lopinavir--ritonavir Advances and its 36 archived random Drops. The multi-review design samples Advances in quotas of 25, 24, 4, and 25 from lopinavir--ritonavir, ivermectin, Raynaud acupuncture, and SSRIs, respectively, and nine random Drops from each review's original random sample. We score 281 unique source records per model and reuse predictions across arms. A secondary larger-budget arm uses all 281 records. A strict-majority baseline takes the decisive position of at least three of four review-specific certificates computed from the same 114 multi-review records.
+
+Separate held-out reviews come from Guo et al.'s original screening export. The cardiac-surgery analgesia intervention review contains 340 eligible Advances and 11,432 eligible Drops. The clinical LLM scoping review contains 16 and 2,803, respectively. A single shared miss puts that small target above the 5\% cap. Each target contributes all eligible Advances and 400 randomly chosen Drops. We filter missing title or abstract, ambiguous normalized titles, and detectable cross-role title or registry matches. The samples and published criteria are frozen by hash. The two topics share a release, and the scoping review broadens the pilot's topic scope beyond interventions.
+
+\subsection{Historical CLEF sensitivity}
+A separate archival replay checks whether the controlled result can occur with independently recorded model votes. We use 626 frozen, balanced records and six models from the second CLEF replication of \citet{quinelen2026}. The panel is Claude Haiku 5.5, Claude Sonnet 5.5, DeepSeek V4.1 Flash, DeepSeek V4 Pro, Gemini 3.5 Flash Lite, and GPT-6 Luna. Each record has a distinct PMID within the replication and complete votes for the panel. The labels are the released CLEF abstract-relevance judgments. These judgments are reconstructed from cited studies and a rerun search \citep{kanoulas2019}. We evaluate the archived subsets as finite frames and keep this analysis outside the original-label pilot.
+
+A label-only split selects an anchor with the largest number of archived Advances and breaks ties by review ID. Three other source reviews are selected with a fixed seed before opening votes. The single source uses 20 Advances and 20 Drops. The four-review source draws five per class per review. The same 12 other reviews and 15 pairs yield 180 comparisons per source design. This is a fixed-split sensitivity analysis, with six archived model configurations, smaller source quotas, and convenience targets.
+
+\section{Results}
+\subsection{Initial inference and configuration change}
+In a 32-comparison development check, eight votes changed from four-report batches to single-report calls. Qwen changed four of eight, Gemma and Mistral each changed two, and Llama changed zero. Identical-batch repeats changed one vote. A revised preflight used 40 individually scored development records per model. Eight repeats per model produced 32 matching decisions. We then used one report per request for the hosted pilot. This removes variation from which other records appear in the same request. Repeat results are limited to those development records and configurations.
+
+\subsection{Known-answer decisions}
+\controlresults{}
+At the full census size both designs admitted the independent low-error pair, rejected the independent high-error and echoing pairs, and abstained with no first-reviewer errors. At the matched pilot budget, the single source often rejected the echo pair and seldom rejected the high-error independent pair. The multi-review source abstained in every simulated sample. For each scenario separately, zero decisive calls in 1,000 draws gives a one-sided 95\% binomial upper bound of about 0.3\% on the probability of a decisive call under that simulation. Both designs abstained for the truly independent low-error pair. The source-to-target shift gave an exact independent source a false admission on a target with perfect echoing. This is a change in the error association across reviews.
+
+\subsection{Hosted pilot and historical transfer}
+\hostedbody{}
+\IfFileExists{hosted-shared-miss.pdf}{%
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{hosted-shared-miss.pdf}
+\caption{Shared false-exclusion rates by ordered model pair. Horizontal intervals cover source archive sampling uncertainty. The triangles and diamonds are target census rates among the 340 cardiac and 16 clinical LLM expert Advances.}
+\label{fig:shared-miss}
+\end{figure*}
+}{}
+The historical multi-review source replay for the original Qwen--Luna pair changed the source decision from conclusive positive dependence on lopinavir--ritonavir to inconclusive dependence at the matched budget. The estimated gaps were 54.1 and 59.6 points, respectively. The multi-review interval spanned approximately $[-26.5,66.9]$ points. The 281-record secondary mixture supported positive dependence with an exact 60.4-point gap among the eligible archived Advances. The change illustrates the influence of sampling and source budget on the availability of a conclusion.
+
+\subsection{External sensitivity}
+\clefresults{}
+The replay shows why the report tracks false admissions as well as coverage. The multi-review certificate avoided false admissions by abstaining on all 180 comparisons. Its correct decisive share also fell relative to the anchor certificate. The anchor's own evidence described its released subset accurately. Its calls often reversed on the targets. The individual target subsets were balanced by construction and most contain only 20 Advances, so their census gaps can turn on very few misses.
+
+\section{Insights and limitations}
+\paragraph{Coverage versus precision.} A source mixture represents more review topics. At the same budget it can leave each stratum too sparse for an informative gap. The key sample size for the first conditional rate is the number of expert Advances missed by Reviewer~1. Additional expert Drops improve false-advance precision and do not supply these misses.
+
+\paragraph{Source inference and predictive inference.} A 95\% source confidence region controls sampling uncertainty for the named archive or mixture. It has no design-based probability statement for an unseen review. New teams, subjects, or timelines can change the kinds of papers that are difficult to screen. Even exact source and target rates can disagree. The correct unit for studying this transfer is a review family, with related updates and overlapping studies kept together. Model pairs that share the same targets also share causes of screening errors.
+
+\paragraph{Archive and prediction limits.} Public labels can reflect undocumented screening practices. Duplicate matching by title or trial identifier can miss related reports. Public records could have appeared in model pretraining. Assumptions also include the stability of each frozen model configuration and its bibliographic inputs. These sources of error are distinct from finite sampling and are not included in the stated source coverage.
+
+\paragraph{Human effort.} The method reuses archived screening decisions. It does not require experts to relabel the target set for this experiment. It does require skills and time for obtaining archives, checking provenance, linking records, and interpreting the results. \hostedeffort{} A live workflow evaluation would additionally record staff time to address abstentions and escalations.
+
+\section{Confirmatory study feasibility}
+The confirmatory plan calls for a randomly selected bank of 60 review families, with stage, topic, team, text availability, and evidence provenance checked before drawing. The v4.0 public SYNERGY+ inventory contains 119 entries, including 54 with both complete first-stage classes in the release \citep{synergyplus2026}. Those 54 sum to 13,834 released Advances, with a maximum of 775 in one entry. A manual topic screen found nine clinical intervention candidates and three borderline reviews, with a maximum of 689 Advances. Original labels, text eligibility, prior use, and family overlap can further reduce those counts. A separate Dutch guideline archive publishes 14 first-stage question datasets, totaling 173 positive methodologist labels with at most 45 in one question \citep{harmsen2024}. Scope and family linkage still need checking. The public EULAR workbooks target final inclusion or leave the optional first-stage field blank \citep{bischof2026}. The Hamel export is access-restricted \citep{hamel2020}. The audited public data fall short of the planned 60 eligible held-out families and the matched single-source quota of 12,000 Advances.
+
+Power depends on both source and target sample sizes. For one prespecified shared-miss claim, about 300 sampled Advances yield 85\% power for a one-sided test of the 5\% limit if the true rate is 2\%. For a 95\% interval entirely inside the three-point gap band, the approximate 80\% benchmark is 12,000 Advances when both miss rates are 10\% and the true gap is zero. It increases to approximately 22,000 when Reviewer~1 misses 5\% and Reviewer~2 still misses 10\%. These sample-based benchmarks can increase under simultaneous stratified bounds. A smaller census still gives exact rates for its finite archive.
+
+For the paired transfer estimand, let $D_r$ be one review family's difference between the two source designs' correct decisive shares across the fixed panel. The variability of $D_r$ and the effect worth detecting determine the number of families. For example, if its standard deviation is 0.20, a normal planning approximation at 5\% two-sided size and 80\% power gives about 126 families for a five-point effect or about 32 for a ten-point effect. If the standard deviation is 0.30, the corresponding estimates rise to 283 and 71. Two pilot reviews cannot reliably estimate this variance. A significantly different transfer result cannot be inferred solely from the number of model pairs.
+
+A future confirmatory study can use a separate development bank to select a fixed panel spanning plausible admissions, rejections, and uncertain cases. Archive eligibility and review-family grouping should be frozen before drawing evaluation reviews. Random sampling of whole families can support inference about average transfer within that bank. A prediction statement for a future family outside it requires assumptions linking the bank and the new protocol, such as exchangeability. Both source designs should be evaluated against the same observed target evidence.
+
+\section{Conclusion}
+At a fixed budget of 114 scored records, the single- and four-review certificates agreed on every hosted decision. In the historical CLEF replay, the four-review design abstained on more comparisons, reducing both false admissions and correct decisive calls. The controlled source-to-target shift showed that a valid source certificate can admit a pair that echoes errors in the target. Estimating how often the certificate transfers across intervention review families requires a larger stage-verified bank and a prespecified paired analysis.
+
+\section*{C11 criterion crosswalk}
+\paragraph{C11.1 Improvement.} The matched source iteration, known-answer checks, and fixed-panel held-out evaluation test the change proposed after the single-review study.
+\paragraph{C11.2 Conclusions.} The results show which decisions transferred in the observed reviews, how abstention affected coverage, and what additional data a confirmatory claim would require.
+\paragraph{C11.3 Final report.} The paper presents the method, experiments, related work, and limitations together for outside readers.
+\paragraph{C11.4 Reproducibility.} Frozen splits, prompts, model settings, votes, and billing records support the replays below.
+
+\section*{Reproducibility}
+The accompanying Python package preserves review-bank counts, source and target splits, model configurations, billing records, and saved model votes. Inference uses temperature~0, at most 48 completion tokens, and no provider fallback. Source and target inputs have separate bibliographic packets and label files, and the runner verifies input fingerprints. The archived votes and deterministic scripts reproduce the controlled results, matched comparison, and external replay without requesting new outputs from the models. The project README identifies every replay and report generator.
+
+\balance
+\input{references}
+\end{document}
