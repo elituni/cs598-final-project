@@ -4,11 +4,11 @@ The primary validation compares balanced and uniform audits of an archived, expe
 
 ## 1. Set up the published release
 
-Clone the Task 11 branch with an account that can read the private GitHub repository. Run the remaining commands from the checkout root. The verified environment used Python 3.14.10 on Linux. The pinned NumPy and SciPy packages support Python 3.11 or newer. Use the verified Python version if exact JSON comparisons differ across environments.
+Clone the main branch with an account that can read the private GitHub repository. Run the remaining commands from the checkout root. The verified environment used Python 3.14.10 on Linux. The pinned NumPy and SciPy packages support Python 3.11 or newer. Use the verified Python version if exact JSON comparisons differ across environments.
 
 ```sh
-git clone --single-branch --branch task11-final https://github.com/elituni/task10-certifier.git
-cd task10-certifier
+git clone --single-branch --branch main https://github.com/elituni/cs598-final-project.git
+cd cs598-final-project
 git rev-parse HEAD
 python3 -m venv .venv
 . .venv/bin/activate
